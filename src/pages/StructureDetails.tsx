@@ -1,15 +1,18 @@
 import {
   AlertTriangle,
+  ChevronsDownUp,
+  ChevronsUpDown,
   Layers,
-  List,
-  MousePointer,
-  Navigation,
+  // List,
+  // MousePointer,
+  // Navigation,
   // ArrowRight,
   // CheckCircle,
   // Clock,
   // FileText,
-  // XCircle,
+  XCircle,
 } from 'lucide-react';
+import { useState } from 'react';
 import { Layout } from '@/components/Layout';
 import { MetricCard } from '@/components/MetricCard';
 // import { Link } from 'react-router-dom';
@@ -17,7 +20,7 @@ import { MetricCard } from '@/components/MetricCard';
 // import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Progress } from '@/components/ui/progress';
+// import { Progress } from '@/components/ui/progress';
 import {
   formatNumber,
   getAccuracy,
@@ -31,6 +34,8 @@ import {
 
 export default function StructureDetails() {
   const reportRawData = window.REPORT_DATA;
+  const [expand, setExpand] = useState(false);
+
   const issues = getStructureIssues(reportRawData);
   const accuracy = getAccuracy(reportRawData);
   const readability = getReadability(reportRawData);
@@ -121,18 +126,21 @@ export default function StructureDetails() {
           color: 'text-critical',
           bgColor: 'bg-critical/10',
           variant: 'destructive' as const,
+          icon: XCircle,
         };
       case 'bad':
         return {
           color: 'text-warning',
           bgColor: 'bg-warning/10',
           variant: 'secondary' as const,
+          icon: AlertTriangle,
         };
       default:
         return {
           color: 'text-muted-foreground',
           bgColor: 'bg-muted/10',
           variant: 'outline' as const,
+          icon: AlertTriangle,
         };
     }
   };
@@ -307,8 +315,9 @@ export default function StructureDetails() {
           </CardHeader>
           <CardContent>
             <div className="space-y-4">
-              {structureData.issues.map((issue, index) => {
+              {structureData.issues.slice(0, expand ? -1 : 5).map((issue, index) => {
                 const config = getSeverityConfig(issue.severity);
+                const Icon = config.icon;
 
                 return (
                   <div
@@ -316,6 +325,7 @@ export default function StructureDetails() {
                     className="border border-border rounded-lg p-4 hover:shadow-soft transition-shadow">
                     <div className="space-y-2">
                       <div className="flex items-center space-x-3">
+                        <Icon className={`h-4 w-4 ${config.color}`} />
                         <Badge variant="outline" className="text-xs">
                           {issue.type}
                         </Badge>
@@ -334,6 +344,19 @@ export default function StructureDetails() {
                   </div>
                 );
               })}
+              {structureData.issues.length > 5 ? (
+                <div className="flex justify-center !-mb-2">
+                  {expand ? (
+                    <div className="hover:scale-75 cursor-pointer transition-all" onClick={() => setExpand(!expand)}>
+                      <ChevronsDownUp className="w-5 h-5" />
+                    </div>
+                  ) : (
+                    <div className="hover:scale-125 cursor-pointer transition-all" onClick={() => setExpand(!expand)}>
+                      <ChevronsUpDown className="w-5 h-5" />
+                    </div>
+                  )}
+                </div>
+              ) : null}
             </div>
 
             {/* <div className="mt-6 pt-4 border-t border-border">

@@ -1,5 +1,7 @@
 import {
   AlertTriangle,
+  ChevronsDownUp,
+  ChevronsUpDown,
   // ArrowRight,
   // CheckCircle,
   // Code,
@@ -8,6 +10,7 @@ import {
   Shield,
   XCircle,
 } from 'lucide-react';
+import { useState } from 'react';
 // import { Link } from 'react-router-dom';
 import { Layout } from '@/components/Layout';
 import { MetricCard } from '@/components/MetricCard';
@@ -28,6 +31,7 @@ import {
 
 export default function AccuracyDetails() {
   const reportRawData = window.REPORT_DATA;
+  const [expand, setExpand] = useState(false);
   const codeSample = getCodeSample(reportRawData);
   const accuracy = getAccuracy(reportRawData);
   const readability = getReadability(reportRawData);
@@ -97,13 +101,6 @@ export default function AccuracyDetails() {
           variant: 'secondary' as const,
           icon: AlertTriangle,
         };
-      case 'minor':
-        return {
-          color: 'text-info',
-          bgColor: 'bg-info/10',
-          variant: 'outline' as const,
-          icon: AlertTriangle,
-        };
       default:
         return {
           color: 'text-muted-foreground',
@@ -134,7 +131,7 @@ export default function AccuracyDetails() {
         </div>
 
         {/* Metrics Overview */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {accuracyData.metrics.map((metric) => {
             const Icon = metric.icon;
             return (
@@ -166,7 +163,7 @@ export default function AccuracyDetails() {
             </CardHeader>
             <CardContent>
               <div className="space-y-4">
-                {accuracyData.issues.map((issue, index) => {
+                {accuracyData.issues.slice(0, expand ? -1 : 5).map((issue, index) => {
                   const config = getSeverityConfig(issue.severity);
                   const Icon = config.icon;
 
@@ -205,6 +202,19 @@ export default function AccuracyDetails() {
                     </div>
                   );
                 })}
+                {accuracyData.issues.length > 5 ? (
+                  <div className="flex justify-center !-mb-2">
+                    {expand ? (
+                      <div className="hover:scale-75 cursor-pointer transition-all" onClick={() => setExpand(!expand)}>
+                        <ChevronsDownUp className="w-5 h-5" />
+                      </div>
+                    ) : (
+                      <div className="hover:scale-125 cursor-pointer transition-all" onClick={() => setExpand(!expand)}>
+                        <ChevronsUpDown className="w-5 h-5" />
+                      </div>
+                    )}
+                  </div>
+                ) : null}
               </div>
 
               {/* <div className="mt-6 pt-4 border-t border-border">

@@ -233,7 +233,7 @@ export default function Dashboard() {
                       variant="ghost"
                       size="sm"
                       asChild
-                      className="w-full group-hover:bg-primary/10 transition-colors">
+                      className="w-full group-hover:bg-primary transition-colors group-hover:text-white">
                       <Link to={`/${dimension.key}`} className="flex items-center justify-center space-x-2">
                         <span className="text-sm font-medium">View Details</span>
                         <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
@@ -297,7 +297,7 @@ export default function Dashboard() {
             <CardContent className="space-y-4 relative z-10">
               {reportData.issues.map((issue, index) => (
                 <div
-                  key={index}
+                  key={`${issue.description}_${index}`}
                   className="flex items-center justify-between p-4 rounded-xl glass-card hover:shadow-card transition-all group/item">
                   <div className="flex items-center space-x-4">
                     <Badge variant={getIssueVariant(issue)} className="min-w-fit font-medium">
