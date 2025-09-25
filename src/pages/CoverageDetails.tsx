@@ -298,14 +298,14 @@ export default function CoverageDetails() {
               })}
             </div>
             
-            <div className="mt-6 pt-4 border-t border-border">
+            {/* <div className="mt-6 pt-4 border-t border-border">
               <Button asChild>
                 <Link to="/recommendations">
                   View Improvement Recommendations
                   <ArrowRight className="h-4 w-4 ml-2" />
                 </Link>
               </Button>
-            </div>
+            </div> */}
           </CardContent>
         </Card>
       </div>
