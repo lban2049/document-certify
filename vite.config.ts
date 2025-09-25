@@ -1,20 +1,34 @@
-import { defineConfig } from "vite";
-import react from "@vitejs/plugin-react-swc";
-import path from "path";
-import { componentTagger } from "lovable-tagger";
-import { viteSingleFile } from "vite-plugin-singlefile"
-
+import react from '@vitejs/plugin-react-swc';
+import { componentTagger } from 'lovable-tagger';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { defineConfig } from 'vite';
+import { viteSingleFile } from 'vite-plugin-singlefile';
 
 // https://vitejs.dev/config/
-export default defineConfig(({ mode }) => ({
-  server: {
-    host: "::",
-    port: 8080,
-  },
-  plugins: [react(), mode === "development" && componentTagger(), viteSingleFile()].filter(Boolean),
-  resolve: {
-    alias: {
-      "@": path.resolve(__dirname, "./src"),
+export default defineConfig(async ({ mode }) => {
+  const reportData = await fs.readFile('./template/integrity-report.json', 'utf-8');
+  return {
+    server: {
+      host: '::',
+      port: 8080,
     },
-  },
-}));
+    plugins: [
+      //
+      react(),
+      viteSingleFile(),
+      mode === 'development' && componentTagger(),
+      mode === 'development' && {
+        name: 'inject-report-data',
+        transformIndexHtml(html: string) {
+          return html.replace('__REPORT_DATA__', reportData.trim());
+        },
+      },
+    ].filter(Boolean),
+    resolve: {
+      alias: {
+        '@': path.resolve(__dirname, './src'),
+      },
+    },
+  };
+});
