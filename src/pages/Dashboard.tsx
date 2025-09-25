@@ -233,7 +233,7 @@ export default function Dashboard() {
                       variant="ghost"
                       size="sm"
                       asChild
-                      className="w-full group-hover:bg-primary transition-colors group-hover:text-white">
+                      className="w-full hover:bg-primary transition-colors hover:text-white">
                       <Link to={`/${dimension.key}`} className="flex items-center justify-center space-x-2">
                         <span className="text-sm font-medium">View Details</span>
                         <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />

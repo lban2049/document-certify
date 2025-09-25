@@ -139,7 +139,7 @@ export default function ReadabilityDetails() {
         </div>
 
         {/* Metrics Overview */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {readabilityData.metrics.map((metric) => {
             // const Icon = metric.icon;
             return (

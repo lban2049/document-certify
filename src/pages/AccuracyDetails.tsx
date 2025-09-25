@@ -32,6 +32,7 @@ import {
 export default function AccuracyDetails() {
   const reportRawData = window.REPORT_DATA;
   const [expand, setExpand] = useState(false);
+  
   const codeSample = getCodeSample(reportRawData);
   const accuracy = getAccuracy(reportRawData);
   const readability = getReadability(reportRawData);

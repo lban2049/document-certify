@@ -89,13 +89,13 @@ export function Layout({ children, score = 0 }: LayoutProps) {
                   className={cn(
                     'flex items-center space-x-3 px-6 py-3 rounded-xl border-2 border-transparent transition-all duration-300 relative overflow-hidden group',
                     isActive && 'bg-gradient-primary text-white shadow-glow border-primary/20',
-                    !isActive && 'hover:bg-gradient-card hover:shadow-card hover:border-border/50 hover:-translate-y-1',
+                    !isActive && 'hover:shadow-card hover:bg-primary/90 hover:text-white',
                   )}>
                   <Link to={item.path}>
-                    <div className="absolute inset-0 bg-gradient-primary opacity-0 group-hover:opacity-10 transition-opacity"></div>
+                    {/* <div className="absolute inset-0 bg-gradient-primary opacity-0 group-hover:opacity-10 transition-opacity"></div> */}
                     <Icon
                       className={cn(
-                        'h-4 w-4 transition-transform group-hover:scale-110',
+                        'h-4 w-4 transition-transform group-hover:scale-110 group-hover:text-white',
                         isActive ? 'text-white' : item.color,
                       )}
                     />
