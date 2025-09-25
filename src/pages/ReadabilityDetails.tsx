@@ -248,14 +248,16 @@ export default function ReadabilityDetails() {
                     key={`${issue.description}_${index}`}
                     className="border border-border rounded-lg p-4 hover:shadow-soft transition-shadow">
                     <div className="space-y-3">
-                      <div className="flex items-center space-x-3">
-                        <Icon className={`h-4 w-4 ${config.color}`} />
-                        <Badge variant="outline" className="text-xs">
-                          {issue.type}
-                        </Badge>
-                        <Badge variant={config.variant} className="text-xs">
-                          {issue.severity}
-                        </Badge>
+                      <div className="flex flex-col md:flex-row md:space-x-3 space-y-3 md:space-y-0">
+                        <div className="flex items-center space-x-3">
+                          <Icon className={`h-4 w-4 ${config.color}`} />
+                          <Badge variant="outline" className="text-xs">
+                            {issue.type}
+                          </Badge>
+                          <Badge variant={config.variant} className="text-xs">
+                            {issue.severity}
+                          </Badge>
+                        </div>
                         <h3 className="font-medium text-foreground">{issue.title}</h3>
                       </div>
 

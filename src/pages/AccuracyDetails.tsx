@@ -32,7 +32,7 @@ import {
 export default function AccuracyDetails() {
   const reportRawData = window.REPORT_DATA;
   const [expand, setExpand] = useState(false);
-  
+
   const codeSample = getCodeSample(reportRawData);
   const accuracy = getAccuracy(reportRawData);
   const readability = getReadability(reportRawData);
@@ -170,16 +170,22 @@ export default function AccuracyDetails() {
 
                   return (
                     <div
-                      key={`${issue.message}_${index}`}
+                      key={`${issue.description}_${index}`}
                       className="border border-border rounded-lg p-4 hover:shadow-soft transition-shadow">
                       <div className="flex items-start justify-between space-x-4">
                         <div className="flex-1 space-y-2">
-                          <div className="flex items-center space-x-3">
-                            <Icon className={`h-4 w-4 ${config.color}`} />
-                            <Badge variant={config.variant} className="text-xs">
-                              {issue.severity === 'error' ? 'Error' : issue.severity === 'warning' ? 'Warning' : 'Info'}
-                            </Badge>
-                            <h3 className="font-medium text-foreground">{issue.title}</h3>
+                          <div className="flex flex-col md:flex-row md:space-x-3 space-y-3 md:space-y-0">
+                            <div className="flex items-center space-x-3">
+                              <Icon className={`h-4 w-4 ${config.color}`} />
+                              <Badge variant={config.variant} className="text-xs">
+                                {issue.severity === 'error'
+                                  ? 'Error'
+                                  : issue.severity === 'warning'
+                                  ? 'Warning'
+                                  : 'Info'}
+                              </Badge>
+                            </div>
+                            <h3 className="font-medium text-foreground pl-7 md:pl-0">{issue.title}</h3>
                           </div>
 
                           <p className="text-sm text-muted-foreground pl-7">{issue.description}</p>

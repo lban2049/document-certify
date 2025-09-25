@@ -87,7 +87,7 @@ export function Layout({ children, score = 0 }: LayoutProps) {
                   size="sm"
                   asChild
                   className={cn(
-                    'flex items-center space-x-3 px-6 py-3 rounded-xl border-2 border-transparent transition-all duration-300 relative overflow-hidden group',
+                    'flex items-center space-x-3 px-6 py-3 rounded-xl border-2 border-transparent transition-all duration-300 relative group',
                     isActive && 'bg-gradient-primary text-white shadow-glow border-primary/20',
                     !isActive && 'hover:shadow-card hover:bg-primary/90 hover:text-white',
                   )}>
