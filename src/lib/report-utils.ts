@@ -197,7 +197,7 @@ export function getReadabilityMetrics(report) {
       ),
       target: 80,
       unit: '%',
-      description: 'Readability',
+      description: 'Language clarity, grammar, spelling, and fluency',
     },
     {
       name: 'Coherence',
@@ -208,7 +208,7 @@ export function getReadabilityMetrics(report) {
       ),
       target: 80,
       unit: '%',
-      description: 'Coherence',
+      description: 'Logical flow, transitions, and absence of contradictions',
     },
     {
       name: 'Content Quality',
@@ -219,7 +219,7 @@ export function getReadabilityMetrics(report) {
       ),
       target: 80,
       unit: '%',
-      description: 'Content Quality',
+      description: 'Coverage, accuracy, examples, and actionable detail relative to the plan',
     },
     {
       name: 'Translation Quality',
@@ -230,7 +230,7 @@ export function getReadabilityMetrics(report) {
       ),
       target: 80,
       unit: '%',
-      description: 'Translation Quality',
+      description: 'Fidelity, terminology, and fluency versus source',
     },
     {
       name: 'Consistency',
@@ -241,7 +241,7 @@ export function getReadabilityMetrics(report) {
       ),
       target: 80,
       unit: '%',
-      description: 'Consistency',
+      description: 'Terminology, style, formatting, and references',
     },
     {
       name: 'Purpose Alignment',
@@ -252,7 +252,7 @@ export function getReadabilityMetrics(report) {
       ),
       target: 80,
       unit: '%',
-      description: 'Purpose Alignment',
+      description: 'Relevance to user-selected purposes',
     },
     {
       name: 'Audience Alignment',
@@ -263,7 +263,7 @@ export function getReadabilityMetrics(report) {
       ),
       target: 80,
       unit: '%',
-      description: 'Audience Alignment',
+      description: 'Tone, assumptions, and artifacts for target persona(s)',
     },
     {
       name: 'Knowledge Level Alignment',
@@ -274,7 +274,7 @@ export function getReadabilityMetrics(report) {
       ),
       target: 80,
       unit: '%',
-      description: 'Knowledge Level Alignment',
+      description: 'Depth versus reader expertise',
     },
   ];
 }
@@ -321,7 +321,7 @@ export function getStructureMetrics(report) {
       ),
       target: 80,
       unit: '%',
-      description: 'Navigability',
+      description: 'Link accuracy, anchor availability, and cross-reference integrity',
     },
     {
       name: 'Purpose Coverage',
@@ -332,7 +332,7 @@ export function getStructureMetrics(report) {
       ),
       target: 80,
       unit: '%',
-      description: 'Purpose Coverage',
+      description: 'Evaluate every selected purpose, paying special attention to declared priorities',
     },
     {
       name: 'Audience Coverage',
@@ -343,7 +343,7 @@ export function getStructureMetrics(report) {
       ),
       target: 80,
       unit: '%',
-      description: 'Audience Coverage',
+      description: 'Review each audience group defined in the repo configuration or user request',
     },
     {
       name: 'Depth Coverage',
@@ -354,7 +354,7 @@ export function getStructureMetrics(report) {
       ),
       target: 80,
       unit: '%',
-      description: 'Translation Quality',
+      description: 'Check both depth alignment and structural hygiene',
     },
   ];
 }

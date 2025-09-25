@@ -167,7 +167,7 @@ export default function StructureDetails() {
               <Layers className="h-8 w-8 text-structure" />
               <span>Structure Assessment</span>
             </h1>
-            <p className="text-muted-foreground mt-2">文档组织结构和导航体验分析</p>
+            <p className="text-muted-foreground mt-2">Document organization and navigation experience analysis</p>
           </div>
 
           <div className="text-right">
