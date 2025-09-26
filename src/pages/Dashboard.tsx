@@ -38,13 +38,11 @@ export default function Dashboard({ reportData: reportRawData }: { reportData: o
 
   let attentionIssues = getAttentionIssues(reportRawData);
   attentionIssues = attentionIssues
-    // .filter((x) => ['terrible'].includes(x.level?.toLowerCase()) || ['error'].includes(x.severity))
+    // .filter((x) => ['critical'].includes(x.level) || ['error'].includes(x.severity))
     .slice(0, 4);
 
   let outstandingHighlights = getOutstandingHighlights(reportRawData);
-  outstandingHighlights = outstandingHighlights
-    .filter((x) => ['excellent'].includes(x.level?.toLowerCase()))
-    .slice(0, 4);
+  outstandingHighlights = outstandingHighlights.filter((x) => ['excellent'].includes(x.level)).slice(0, 4);
 
   const reportData = {
     overallScore: calculateWeightedScore,
@@ -107,8 +105,9 @@ export default function Dashboard({ reportData: reportRawData }: { reportData: o
     ],
     issues: attentionIssues.map((x) => {
       return {
-        type: (x.level || x.severity).toLowerCase(),
+        type: x.level,
         description: x.description || x.message,
+        file: x.fileName,
       };
     }),
     // [
@@ -146,10 +145,10 @@ export default function Dashboard({ reportData: reportRawData }: { reportData: o
   const integrityLevel = getIntegrityLevel(calculateWeightedScore);
 
   function getIssueVariant(issue) {
-    if (['terrible', 'error'].includes(issue.type)) {
+    if (['critical', 'error'].includes(issue.type)) {
       return 'destructive';
     }
-    if (['bad', 'warning'].includes(issue.type)) {
+    if (['minor', 'warning'].includes(issue.type)) {
       return 'secondary';
     }
     return 'outline';
@@ -157,9 +156,9 @@ export default function Dashboard({ reportData: reportRawData }: { reportData: o
   function getIssueLabel(issue) {
     const labelMap = {
       error: 'Error',
-      terrible: 'Terrible',
+      critical: 'Critical',
       warning: 'Warning',
-      bad: 'Bad',
+      minor: 'Minor',
     };
     return labelMap[issue.type] || 'Info';
   }
@@ -302,9 +301,16 @@ export default function Dashboard({ reportData: reportRawData }: { reportData: o
                     <Badge variant={getIssueVariant(issue)} className="min-w-fit font-medium">
                       {getIssueLabel(issue)}
                     </Badge>
-                    <span className="text-sm font-medium text-foreground group-hover/item:text-primary transition-colors">
-                      {issue.description}
-                    </span>
+                    <div>
+                      <span className="text-sm font-medium text-foreground group-hover/item:text-primary transition-colors">
+                        {issue.description}
+                      </span>
+                      {issue.file ? (
+                        <div className="flex items-center space-x-4 text-xs text-muted-foreground">
+                          <span>📁 {issue.file}</span>
+                        </div>
+                      ) : null}
+                    </div>
                   </div>
                   {/* <div className="text-right">
                     <div className="text-lg font-bold text-foreground">{issue.count}</div>

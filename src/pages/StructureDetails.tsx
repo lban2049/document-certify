@@ -71,6 +71,7 @@ export default function StructureDetails({ reportData: reportRawData }: { report
         description: x.description,
         line: x.line,
         severity: x.level,
+        file: x.fileName,
       };
     }),
     // clickPaths: [
@@ -119,15 +120,15 @@ export default function StructureDetails({ reportData: reportRawData }: { report
   };
 
   const getSeverityConfig = (severity: string) => {
-    switch (severity?.toLowerCase()) {
-      case 'terrible':
+    switch (severity) {
+      case 'critical':
         return {
           color: 'text-critical',
           bgColor: 'bg-critical/10',
           variant: 'destructive' as const,
           icon: XCircle,
         };
-      case 'bad':
+      case 'minor':
         return {
           color: 'text-warning',
           bgColor: 'bg-warning/10',
@@ -163,6 +164,20 @@ export default function StructureDetails({ reportData: reportRawData }: { report
   //       return { color: 'text-muted-foreground', variant: 'outline' as const };
   //   }
   // };
+
+  const severityLabels = {
+    critical: 'Critical',
+    minor: 'Minor',
+    meets: 'Meets',
+    good: 'Good',
+    excellent: 'Excellent',
+  };
+  const dimensionLabels = {
+    navigability: 'Navigability',
+    purposeCoverage: 'Purpose Coverage',
+    audienceCoverage: 'Audience Coverage',
+    depthCoverage: 'Depth Coverage',
+  };
 
   return (
     <Layout score={calculateWeightedScore}>
@@ -327,10 +342,10 @@ export default function StructureDetails({ reportData: reportRawData }: { report
                       <div className="flex items-center space-x-3">
                         <Icon className={`h-4 w-4 ${config.color}`} />
                         <Badge variant="outline" className="text-xs">
-                          {issue.type}
+                          {dimensionLabels[issue.type]}
                         </Badge>
                         <Badge variant={config.variant} className="text-xs">
-                          {issue.severity}
+                          {severityLabels[issue.severity]}
                         </Badge>
                       </div>
 
@@ -338,7 +353,7 @@ export default function StructureDetails({ reportData: reportRawData }: { report
 
                       {/* <div className="flex items-center space-x-4 text-xs text-muted-foreground">
                         <span>📁 {issue.file}</span>
-                        <span>📍 第 {issue.line} 行</span>
+                        <span>📍 Line {issue.line}</span>
                       </div> */}
                     </div>
                   </div>

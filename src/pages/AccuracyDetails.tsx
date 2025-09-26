@@ -81,6 +81,7 @@ export default function AccuracyDetails({ reportData: reportRawData }: { reportD
         description: `${x.source}: ${x.rule}`,
         line: `${x.line}:${x.column}`,
         severity: x.severity,
+        file: x.fileName,
       };
     }),
   };

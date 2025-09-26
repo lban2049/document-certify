@@ -109,8 +109,10 @@ export function getDetails(report) {
   const details = [];
   details.push(...structureEvaluation.results.details);
   documentEvaluations.results.forEach((x) => {
-    details.push(...x.documentEvaluation.details);
-    details.push(...x.codeEvaluation.details);
+    const docPath = x.path;
+    const fileName = `${docPath.replace(/^\//, '').replace(/\//g, '-')}.md`;
+    details.push(...x.documentEvaluation.details.map((x) => ({ ...x, fileName })));
+    details.push(...x.codeEvaluation.details.map((x) => ({ ...x, fileName })));
   });
   return details;
 }
@@ -120,7 +122,9 @@ export function getCodeEvaluationDetails(report) {
 
   const details = [];
   documentEvaluations.results.forEach((x) => {
-    details.push(...x.codeEvaluation.details);
+    const docPath = x.path;
+    const fileName = `${docPath.replace(/^\//, '').replace(/\//g, '-')}.md`;
+    details.push(...x.codeEvaluation.details.map((x) => ({ ...x, fileName })));
   });
   const list = details.filter((x) => ['error', 'warning'].includes(x.severity));
   list.sort((a, b) => {
@@ -170,7 +174,7 @@ export function getReadabilityDetails(report) {
 
 export function getReadabilityIssues(report) {
   const details = getReadabilityDetails(report);
-  return details.filter((x) => ['bad', 'terrible'].includes(x.level));
+  return details.filter((x) => ['minor', 'critical'].includes(x.level));
 }
 
 export function getReadabilityMetrics(report) {
@@ -289,7 +293,7 @@ export function getStructureDetails(report) {
 
 export function getStructureIssues(report) {
   const details = getStructureDetails(report);
-  return details.filter((x) => ['bad', 'terrible'].includes(x.level));
+  return details.filter((x) => ['minor', 'critical'].includes(x.level));
 }
 
 export function getStructureMetrics(report) {

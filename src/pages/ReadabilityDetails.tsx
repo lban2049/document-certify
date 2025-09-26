@@ -59,6 +59,7 @@ export default function ReadabilityDetails({ reportData: reportRawData }: { repo
         description: x.description,
         line: x.line,
         severity: x.level,
+        file: x.fileName,
       };
     }),
     // improvements: [
@@ -84,15 +85,15 @@ export default function ReadabilityDetails({ reportData: reportRawData }: { repo
   };
 
   const getSeverityConfig = (severity: string) => {
-    switch (severity?.toLowerCase()) {
-      case 'terrible':
+    switch (severity) {
+      case 'critical':
         return {
           color: 'text-critical',
           bgColor: 'bg-critical/10',
           variant: 'destructive' as const,
           icon: XCircle,
         };
-      case 'bad':
+      case 'minor':
         return {
           color: 'text-warning',
           bgColor: 'bg-warning/10',
@@ -115,6 +116,25 @@ export default function ReadabilityDetails({ reportData: reportRawData }: { repo
     if (score >= 40) return 'warning';
     return 'critical';
   }
+
+  const severityLabels = {
+    critical: 'Critical',
+    minor: 'Minor',
+    meets: 'Meets',
+    good: 'Good',
+    excellent: 'Excellent',
+  };
+
+  const dimensionLabels = {
+    readability: 'Readability',
+    coherence: 'Coherence',
+    contentQuality: 'Content Quality',
+    translationQuality: 'Translation Quality',
+    consistency: 'Consistency',
+    purposeAlignment: 'Purpose Alignment',
+    audienceAlignment: 'Audience Alignment',
+    knowledgeLevelAlignment: 'Knowledge Level Alignment',
+  };
 
   return (
     <Layout score={calculateWeightedScore}>
@@ -252,10 +272,10 @@ export default function ReadabilityDetails({ reportData: reportRawData }: { repo
                         <div className="flex items-center space-x-3">
                           <Icon className={`h-4 w-4 ${config.color}`} />
                           <Badge variant="outline" className="text-xs">
-                            {issue.type}
+                            {dimensionLabels[issue.type]}
                           </Badge>
                           <Badge variant={config.variant} className="text-xs">
-                            {issue.severity}
+                            {severityLabels[issue.severity]}
                           </Badge>
                         </div>
                         <h3 className="font-medium text-foreground">{issue.title}</h3>
@@ -263,10 +283,10 @@ export default function ReadabilityDetails({ reportData: reportRawData }: { repo
 
                       <p className="text-sm text-muted-foreground">{issue.description}</p>
 
-                      {/* <div className="flex items-center space-x-4 text-xs text-muted-foreground">
+                      <div className="flex items-center space-x-4 text-xs text-muted-foreground">
                         {issue.file ? <span>📁 {issue.file}</span> : null}
-                        <span>📍 Line {issue.line}</span>
-                      </div> */}
+                        {/* <span>📍 Line {issue.line}</span> */}
+                      </div>
 
                       {issue.suggestion ? (
                         <div className="bg-info/5 rounded-md p-3 border-l-4 border-info">
