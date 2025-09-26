@@ -10,8 +10,17 @@ export interface ReportData {
   payload?: Record<string, unknown>;
 }
 
+export interface ReportConfig {
+  baseline?: number;
+  scale?: number;
+  accuracyWeight?: number;
+  readabilityWeight?: number;
+  structureWeight?: number;
+}
+
 declare global {
   interface Window {
     REPORT_DATA?: ReportData | null;
+    REPORT_CONFIG?: ReportConfig | null;
   }
 }

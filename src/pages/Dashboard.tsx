@@ -27,8 +27,7 @@ import {
   getStructure,
 } from '@/lib/report-utils';
 
-export default function Dashboard() {
-  const reportRawData = window.REPORT_DATA;
+export default function Dashboard({ reportData: reportRawData }: { reportData: object }) {
   const accuracy = getAccuracy(reportRawData);
   const readability = getReadability(reportRawData);
   const structure = getStructure(reportRawData);

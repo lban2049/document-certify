@@ -32,8 +32,7 @@ import {
 
 // Mock data for structure metrics
 
-export default function StructureDetails() {
-  const reportRawData = window.REPORT_DATA;
+export default function StructureDetails({ reportData: reportRawData }: { reportData: object }) {
   const [expand, setExpand] = useState(false);
 
   const issues = getStructureIssues(reportRawData);

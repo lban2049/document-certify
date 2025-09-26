@@ -29,8 +29,7 @@ import {
 
 // Mock data for accuracy metrics
 
-export default function AccuracyDetails() {
-  const reportRawData = window.REPORT_DATA;
+export default function AccuracyDetails({ reportData: reportRawData }: { reportData: object }) {
   const [expand, setExpand] = useState(false);
 
   const codeSample = getCodeSample(reportRawData);

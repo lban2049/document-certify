@@ -1,7 +1,7 @@
-import react from '@vitejs/plugin-react-swc';
-import { componentTagger } from 'lovable-tagger';
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import react from '@vitejs/plugin-react-swc';
+import { componentTagger } from 'lovable-tagger';
 import { defineConfig } from 'vite';
 import { viteSingleFile } from 'vite-plugin-singlefile';
 
@@ -21,7 +21,7 @@ export default defineConfig(async ({ mode }) => {
       mode === 'development' && {
         name: 'inject-report-data',
         transformIndexHtml(html: string) {
-          return html.replace('__REPORT_DATA__', reportData.trim());
+          return html.replace('window.__REPORT_DATA__', reportData.trim());
         },
       },
     ].filter(Boolean),

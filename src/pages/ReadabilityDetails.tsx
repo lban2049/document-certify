@@ -30,8 +30,7 @@ import {
 
 // Mock data for readability metrics
 
-export default function ReadabilityDetails() {
-  const reportRawData = window.REPORT_DATA;
+export default function ReadabilityDetails({ reportData: reportRawData }: { reportData: object }) {
   const [expand, setExpand] = useState(false);
 
   const issues = getReadabilityIssues(reportRawData);

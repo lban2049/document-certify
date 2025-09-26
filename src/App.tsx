@@ -13,30 +13,31 @@ import StructureDetails from './pages/StructureDetails';
 
 const queryClient = new QueryClient();
 
-const App = () => (
-  <QueryClientProvider client={queryClient}>
-    <TooltipProvider>
-      <Toaster />
-      <Sonner />
-      <HashRouter>
-        <Routes>
-          {window.REPORT_DATA ? (
-            <>
-              <Route path="/" element={<Dashboard />} />
-              <Route path="/accuracy" element={<AccuracyDetails />} />
-              <Route path="/readability" element={<ReadabilityDetails />} />
-              <Route path="/structure" element={<StructureDetails />} />
-            </>
-          ) : null}
+export default function App() {
+  const reportData = window.REPORT_DATA;
+  return (
+    <QueryClientProvider client={queryClient}>
+      <TooltipProvider>
+        <Toaster />
+        <Sonner />
+        <HashRouter>
+          <Routes>
+            {reportData ? (
+              <>
+                <Route path="/" element={<Dashboard reportData={reportData} />} />
+                <Route path="/accuracy" element={<AccuracyDetails reportData={reportData} />} />
+                <Route path="/readability" element={<ReadabilityDetails reportData={reportData} />} />
+                <Route path="/structure" element={<StructureDetails reportData={reportData} />} />
+              </>
+            ) : null}
 
-          {/* <Route path="/coverage" element={<CoverageDetails />} /> */}
-          {/* <Route path="/recommendations" element={<Recommendations />} /> */}
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </HashRouter>
-    </TooltipProvider>
-  </QueryClientProvider>
-);
-
-export default App;
+            {/* <Route path="/coverage" element={<CoverageDetails />} /> */}
+            {/* <Route path="/recommendations" element={<Recommendations />} /> */}
+            {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </HashRouter>
+      </TooltipProvider>
+    </QueryClientProvider>
+  );
+}

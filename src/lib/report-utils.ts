@@ -1,3 +1,5 @@
+import { config } from '@/lib/config';
+
 const levelMap = {
   good: 11,
   excellent: 12,
@@ -8,10 +10,11 @@ const levelMap = {
   error: 2,
 };
 
-const baseline = 70;
+const baseline = config.baseline;
+const scale = config.scale;
 
 export function formatNumber(num) {
-  return Math.round(num * 10) / 10;
+  return Math.min(Math.max(0, Math.round(num * 10) / 10), 100);
 }
 
 function getDocumentCodeScore(item) {
@@ -37,7 +40,7 @@ export function getCodeSample(report) {
 }
 export function getAccuracy(report) {
   return {
-    weight: 40,
+    weight: config.accuracyWeight,
     score: getCodeSample(report).score,
   };
 }
@@ -68,7 +71,7 @@ export function getReadability(report) {
   const metric = getReadabilityMetrics(report);
 
   return {
-    weight: 30,
+    weight: config.readabilityWeight,
     score: formatNumber(metric.reduce((acc, cur) => acc + cur.score, 0) / metric.length),
   };
 }
@@ -88,7 +91,7 @@ export function getStructure(report) {
   const metric = getStructureMetrics(report);
 
   return {
-    weight: 30,
+    weight: config.structureWeight,
     score: formatNumber(metric.reduce((acc, cur) => acc + cur.score, 0) / metric.length),
   };
 }
@@ -191,10 +194,7 @@ export function getReadabilityMetrics(report) {
     {
       name: 'Readability',
       key: 'readability',
-      score: Math.min(
-        100,
-        readabilityList.reduce((acc, cur) => acc + cur.delta / 2, baseline),
-      ),
+      score: formatNumber(readabilityList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
       unit: '%',
       description: 'Language clarity, grammar, spelling, and fluency',
@@ -202,10 +202,7 @@ export function getReadabilityMetrics(report) {
     {
       name: 'Coherence',
       key: 'coherence',
-      score: Math.min(
-        100,
-        coherenceList.reduce((acc, cur) => acc + cur.delta / 2, baseline),
-      ),
+      score: formatNumber(coherenceList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
       unit: '%',
       description: 'Logical flow, transitions, and absence of contradictions',
@@ -213,10 +210,7 @@ export function getReadabilityMetrics(report) {
     {
       name: 'Content Quality',
       key: 'contentQuality',
-      score: Math.min(
-        100,
-        contentQualityList.reduce((acc, cur) => acc + cur.delta / 2, baseline),
-      ),
+      score: formatNumber(contentQualityList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
       unit: '%',
       description: 'Coverage, accuracy, examples, and actionable detail relative to the plan',
@@ -224,10 +218,7 @@ export function getReadabilityMetrics(report) {
     {
       name: 'Translation Quality',
       key: 'translationQuality',
-      score: Math.min(
-        100,
-        translationQualityList.reduce((acc, cur) => acc + cur.delta / 2, baseline),
-      ),
+      score: formatNumber(translationQualityList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
       unit: '%',
       description: 'Fidelity, terminology, and fluency versus source',
@@ -235,10 +226,7 @@ export function getReadabilityMetrics(report) {
     {
       name: 'Consistency',
       key: 'consistency',
-      score: Math.min(
-        100,
-        consistencyList.reduce((acc, cur) => acc + cur.delta / 2, baseline),
-      ),
+      score: formatNumber(consistencyList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
       unit: '%',
       description: 'Terminology, style, formatting, and references',
@@ -246,10 +234,7 @@ export function getReadabilityMetrics(report) {
     {
       name: 'Purpose Alignment',
       key: 'purposeAlignment',
-      score: Math.min(
-        100,
-        purposeAlignmentList.reduce((acc, cur) => acc + cur.delta / 2, baseline),
-      ),
+      score: formatNumber(purposeAlignmentList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
       unit: '%',
       description: 'Relevance to user-selected purposes',
@@ -257,10 +242,7 @@ export function getReadabilityMetrics(report) {
     {
       name: 'Audience Alignment',
       key: 'audienceAlignment',
-      score: Math.min(
-        100,
-        audienceAlignmentList.reduce((acc, cur) => acc + cur.delta / 2, baseline),
-      ),
+      score: formatNumber(audienceAlignmentList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
       unit: '%',
       description: 'Tone, assumptions, and artifacts for target persona(s)',
@@ -268,10 +250,7 @@ export function getReadabilityMetrics(report) {
     {
       name: 'Knowledge Level Alignment',
       key: 'knowledgeLevelAlignment',
-      score: Math.min(
-        100,
-        knowledgeLevelAlignmentList.reduce((acc, cur) => acc + cur.delta / 2, baseline),
-      ),
+      score: formatNumber(knowledgeLevelAlignmentList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
       unit: '%',
       description: 'Depth versus reader expertise',
@@ -315,10 +294,7 @@ export function getStructureMetrics(report) {
     {
       name: 'Navigability',
       key: 'navigability',
-      score: Math.min(
-        100,
-        navigabilityList.reduce((acc, cur) => acc + cur.delta / 2, baseline),
-      ),
+      score: formatNumber(navigabilityList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
       unit: '%',
       description: 'Link accuracy, anchor availability, and cross-reference integrity',
@@ -326,10 +302,7 @@ export function getStructureMetrics(report) {
     {
       name: 'Purpose Coverage',
       key: 'purposeCoverage',
-      score: Math.min(
-        100,
-        purposeCoverageList.reduce((acc, cur) => acc + cur.delta / 2, baseline),
-      ),
+      score: formatNumber(purposeCoverageList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
       unit: '%',
       description: 'Evaluate every selected purpose, paying special attention to declared priorities',
@@ -337,10 +310,7 @@ export function getStructureMetrics(report) {
     {
       name: 'Audience Coverage',
       key: 'audienceCoverage',
-      score: Math.min(
-        100,
-        audienceCoverageList.reduce((acc, cur) => acc + cur.delta / 2, baseline),
-      ),
+      score: formatNumber(audienceCoverageList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
       unit: '%',
       description: 'Review each audience group defined in the repo configuration or user request',
@@ -348,10 +318,7 @@ export function getStructureMetrics(report) {
     {
       name: 'Depth Coverage',
       key: 'depthCoverage',
-      score: Math.min(
-        100,
-        depthCoverageList.reduce((acc, cur) => acc + cur.delta / 2, baseline),
-      ),
+      score: formatNumber(depthCoverageList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
       unit: '%',
       description: 'Check both depth alignment and structural hygiene',
