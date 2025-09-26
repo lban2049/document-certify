@@ -75,7 +75,7 @@ export function Layout({ children, score = 0 }: LayoutProps) {
       {/* Navigation */}
       <nav className="glass-card border-b-0 border-t border-border/50">
         <div className="container mx-auto px-6">
-          <div className="flex space-x-1 overflow-x-auto py-2 md:justify-start justify-around">
+          <div className="flex space-x-2 overflow-x-auto py-2 md:justify-start justify-around">
             {navigationItems.map((item) => {
               const isActive = location.pathname === item.path;
               const Icon = item.icon;
@@ -87,7 +87,7 @@ export function Layout({ children, score = 0 }: LayoutProps) {
                   size="sm"
                   asChild
                   className={cn(
-                    'flex items-center space-x-3 px-6 py-3 rounded-xl border-2 border-transparent transition-all duration-300 relative group',
+                    'flex items-center space-x-3 px-6 py-3 rounded-xl border-0 border-transparent transition-all duration-300 relative group',
                     isActive && 'bg-gradient-primary text-white shadow-glow border-primary/20',
                     !isActive && 'hover:shadow-card hover:bg-primary/90 hover:text-white',
                   )}>
