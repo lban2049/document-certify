@@ -152,7 +152,8 @@ export default function ReadabilityDetails({ reportData: reportRawData }: { repo
                 // trend={metric.trend}
                 description={metric.description}
                 // icon={<Icon className="h-4 w-4" />}
-                showProgress={metric.unit === '%'}
+                // showProgress={metric.unit === '%'}
+                showProgress={false}
               />
             );
           })}

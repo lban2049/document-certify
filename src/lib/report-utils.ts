@@ -196,7 +196,7 @@ export function getReadabilityMetrics(report) {
       key: 'readability',
       score: formatNumber(readabilityList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
-      unit: '%',
+      unit: '',
       description: 'Language clarity, grammar, spelling, and fluency',
     },
     {
@@ -204,7 +204,7 @@ export function getReadabilityMetrics(report) {
       key: 'coherence',
       score: formatNumber(coherenceList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
-      unit: '%',
+      unit: '',
       description: 'Logical flow, transitions, and absence of contradictions',
     },
     {
@@ -212,7 +212,7 @@ export function getReadabilityMetrics(report) {
       key: 'contentQuality',
       score: formatNumber(contentQualityList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
-      unit: '%',
+      unit: '',
       description: 'Coverage, accuracy, examples, and actionable detail relative to the plan',
     },
     {
@@ -220,7 +220,7 @@ export function getReadabilityMetrics(report) {
       key: 'translationQuality',
       score: formatNumber(translationQualityList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
-      unit: '%',
+      unit: '',
       description: 'Fidelity, terminology, and fluency versus source',
     },
     {
@@ -228,7 +228,7 @@ export function getReadabilityMetrics(report) {
       key: 'consistency',
       score: formatNumber(consistencyList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
-      unit: '%',
+      unit: '',
       description: 'Terminology, style, formatting, and references',
     },
     {
@@ -236,7 +236,7 @@ export function getReadabilityMetrics(report) {
       key: 'purposeAlignment',
       score: formatNumber(purposeAlignmentList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
-      unit: '%',
+      unit: '',
       description: 'Relevance to user-selected purposes',
     },
     {
@@ -244,7 +244,7 @@ export function getReadabilityMetrics(report) {
       key: 'audienceAlignment',
       score: formatNumber(audienceAlignmentList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
-      unit: '%',
+      unit: '',
       description: 'Tone, assumptions, and artifacts for target persona(s)',
     },
     {
@@ -252,7 +252,7 @@ export function getReadabilityMetrics(report) {
       key: 'knowledgeLevelAlignment',
       score: formatNumber(knowledgeLevelAlignmentList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
-      unit: '%',
+      unit: '',
       description: 'Depth versus reader expertise',
     },
   ];
@@ -296,7 +296,7 @@ export function getStructureMetrics(report) {
       key: 'navigability',
       score: formatNumber(navigabilityList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
-      unit: '%',
+      unit: '',
       description: 'Link accuracy, anchor availability, and cross-reference integrity',
     },
     {
@@ -304,7 +304,7 @@ export function getStructureMetrics(report) {
       key: 'purposeCoverage',
       score: formatNumber(purposeCoverageList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
-      unit: '%',
+      unit: '',
       description: 'Evaluate every selected purpose, paying special attention to declared priorities',
     },
     {
@@ -312,7 +312,7 @@ export function getStructureMetrics(report) {
       key: 'audienceCoverage',
       score: formatNumber(audienceCoverageList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
-      unit: '%',
+      unit: '',
       description: 'Review each audience group defined in the repo configuration or user request',
     },
     {
@@ -320,7 +320,7 @@ export function getStructureMetrics(report) {
       key: 'depthCoverage',
       score: formatNumber(depthCoverageList.reduce((acc, cur) => acc + cur.delta * scale, baseline)),
       target: 80,
-      unit: '%',
+      unit: '',
       description: 'Check both depth alignment and structural hygiene',
     },
   ];

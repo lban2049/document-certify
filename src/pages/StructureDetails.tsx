@@ -201,7 +201,8 @@ export default function StructureDetails({ reportData: reportRawData }: { report
                 // trend={metric.trend}
                 description={metric.description}
                 // icon={<Icon className="h-4 w-4" />}
-                showProgress={metric.unit === '%'}
+                // showProgress={metric.unit === '%'}
+                showProgress={false}
               />
               // <Card key={metric.key} className="shadow-soft">
               //   <CardHeader className="pb-3">

@@ -142,7 +142,7 @@ export default function AccuracyDetails({ reportData: reportRawData }: { reportD
                 status={metric.status}
                 description={metric.description}
                 icon={<Icon className="h-4 w-4" />}
-                showProgress
+                showProgress={false}
                 maxValue={metric.target}
               />
             );

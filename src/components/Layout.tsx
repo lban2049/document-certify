@@ -55,12 +55,12 @@ export function Layout({ children, score = 0 }: LayoutProps) {
           <div className="flex items-center justify-between">
             <div className="space-y-2">
               <h1 className="text-3xl font-bold gradient-text">Documentation Quality Assessment Report</h1>
-              <p className="text-sm text-muted-foreground flex items-center space-x-2">
+              <div className="text-sm text-muted-foreground flex items-center space-x-2">
                 <div className="w-2 h-2 bg-gradient-primary rounded-full animate-pulse"></div>
                 <span>
                   Comprehensive Project Documentation Quality Analysis - {new Date().toLocaleDateString('en-US')}
                 </span>
-              </p>
+              </div>
             </div>
             <div className="hidden md:flex items-center space-x-4">
               <div className="text-right">
@@ -75,7 +75,7 @@ export function Layout({ children, score = 0 }: LayoutProps) {
       {/* Navigation */}
       <nav className="glass-card border-b-0 border-t border-border/50">
         <div className="container mx-auto px-6">
-          <div className="flex space-x-1 overflow-x-auto py-2">
+          <div className="flex space-x-1 overflow-x-auto py-2 md:justify-start justify-around">
             {navigationItems.map((item) => {
               const isActive = location.pathname === item.path;
               const Icon = item.icon;
@@ -99,7 +99,7 @@ export function Layout({ children, score = 0 }: LayoutProps) {
                         isActive ? 'text-white' : item.color,
                       )}
                     />
-                    <span className="whitespace-nowrap font-medium relative z-10">{item.label}</span>
+                    <span className="hidden md:inline whitespace-nowrap font-medium relative z-10">{item.label}</span>
                   </Link>
                 </Button>
               );
