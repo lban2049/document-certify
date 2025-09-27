@@ -50,22 +50,30 @@ export function Layout({ children, score = 0 }: LayoutProps) {
       </div>
 
       {/* Header */}
-      <header className="glass-card border-b-0 sticky top-0 z-40 backdrop-blur-xl">
-        <div className="container mx-auto px-6 py-6">
+      <header className="border-b-0 sticky top-0 z-40">
+        <div className="container mx-auto py-4 md:py-6">
           <div className="flex items-center justify-between">
-            <div className="space-y-2">
-              <h1 className="text-3xl font-bold gradient-text">Documentation Quality Assessment Report</h1>
-              <div className="text-sm text-muted-foreground flex items-center space-x-2">
-                <div className="w-2 h-2 bg-gradient-primary rounded-full animate-pulse"></div>
-                <span>
-                  Comprehensive Project Documentation Quality Analysis - {new Date().toLocaleDateString('en-US')}
-                </span>
-              </div>
+            <div className="flex flex-col md:flex-row items-start md:items-center gap-2 md:gap-6">
+              <img
+                alt="logo"
+                className="h-10 md:h-15"
+                src="https://docsmith.aigne.io/.well-known/service/blocklet/logo-rect"></img>
+              {/* <div className="space-y-2">
+                <h1 className="text-2xl md:text-3xl font-bold gradient-text">
+                  Documentation Quality Assessment Report
+                </h1>
+                <div className="text-sm text-muted-foreground flex items-center space-x-2">
+                  <div className="w-2 h-2 bg-gradient-primary rounded-full animate-pulse"></div>
+                  <span>
+                    Comprehensive Project Documentation Quality Analysis - {new Date().toLocaleDateString('en-US')}
+                  </span>
+                </div>
+              </div> */}
             </div>
-            <div className="hidden md:flex items-center space-x-4">
+            <div className="flex items-center space-x-4">
               <div className="text-right">
                 <div className="text-2xl font-bold gradient-text">{score}</div>
-                <div className="text-xs text-muted-foreground">Overall Score</div>
+                <div className="text-xs text-muted-foreground">{new Date().toLocaleDateString('en-US')}</div>
               </div>
             </div>
           </div>
@@ -74,7 +82,7 @@ export function Layout({ children, score = 0 }: LayoutProps) {
 
       {/* Navigation */}
       <nav className="glass-card border-b-0 border-t border-border/50">
-        <div className="container mx-auto px-6">
+        <div className="container mx-auto">
           <div className="flex space-x-2 overflow-x-auto py-2 md:justify-start justify-around">
             {navigationItems.map((item) => {
               const isActive = location.pathname === item.path;
@@ -109,9 +117,16 @@ export function Layout({ children, score = 0 }: LayoutProps) {
       </nav>
 
       {/* Main Content */}
-      <main className="container mx-auto px-6 py-12 relative z-10">
-        <div className="max-w-7xl mx-auto">{children}</div>
+      <main className="container mx-auto py-6 relative z-10">
+        <div className="mx-auto">{children}</div>
       </main>
+      <footer className="container py-4 flex flex-col md:flex-row md:justify-between">
+        <img
+          alt="logo"
+          className="h-10 md:h-10"
+          src="https://docsmith.aigne.io/.well-known/service/blocklet/logo-rect"></img>
+        <div className="text-sm text-muted-foreground">Copyright © 2025 AIGNE®. An ArcBlock® Company.</div>
+      </footer>
     </div>
   );
 }
