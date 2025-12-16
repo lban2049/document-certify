@@ -1,0 +1,2109 @@
+{
+  "timestamp": "2025-09-26T08:57:49.971Z",
+  "metadata": {
+    "version": "0.1.0",
+    "generatedBy": "doc-smith",
+    "documentCount": 16
+  },
+  "structureEvaluation": {
+    "type": "document-structure",
+    "results": {
+      "baseline": 80,
+      "details": [
+        {
+          "dimension": "purposeCoverage",
+          "level": "excellent",
+          "topic": "Quickstart end-to-end",
+          "description": "Getting Started (/getting-started) promises install + first API call with a minimal runnable example; paired with Overview and core Guides, it provides an explicit, fast path to first success (<30 min).",
+          "line": 0
+        },
+        {
+          "dimension": "purposeCoverage",
+          "level": "minor",
+          "topic": "Missing checklist/prereqs",
+          "description": "No explicit quickstart checklist or prerequisites (Node version, environment, credentials) section; may slow inexperienced users during setup.",
+          "line": 0
+        },
+        {
+          "dimension": "purposeCoverage",
+          "level": "minor",
+          "topic": "Troubleshooting fallback",
+          "description": "No quickstart troubleshooting or common errors link from Getting Started to unblock first-run failures.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "good",
+          "topic": "Developers integrating product",
+          "description": "Clear entry points for engineers: Getting Started, task-focused Guides, and a comprehensive API Reference with classes and types; strongly code-first.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "minor",
+          "topic": "Role/environment signposting",
+          "description": "Structure lacks explicit pathways for frontend vs backend or browser vs Node usage, which could cause uncertainty choosing helpers and token storage approaches.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "minor",
+          "topic": "Sample apps/examples",
+          "description": "No Examples or Sample Apps section with copy-paste snippets across common stacks (React/Vue/Express), which this audience typically expects.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "API surface completeness",
+          "description": "API Reference enumerates SDK Client, Services (Auth, Blocklet, Component, Federated, Token, UserSession), and Types—covering most features aligned to balanced depth.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Error handling depth gap",
+          "description": "No guide for error handling/retries/timeouts for createAxios/createFetch; practical integrations need these patterns for robustness.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Configuration/env setup",
+          "description": "Missing module on configuration (base URLs, auth endpoints, cookie domains, storage strategy), which typically underpins correct usage of examples.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Multiple examples/cookbook",
+          "description": "Balanced depth asks for multiple examples; structure has task guides but no dedicated Cookbook/Examples page consolidating varied scenarios.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "AuthService scope clarity",
+          "description": "AuthService description mentions profiles, privacy settings, notifications alongside auth; scope sounds broader than authentication and may confuse users.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Server-side usage gap",
+          "description": "TokenService description limits storage to Cookies/LocalStorage; lacks mention of server-safe strategies for Node (e.g., in-memory, header-based), implying SSR/backend coverage gap.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "Types availability",
+          "description": "Dedicated Types page supports TypeScript users with precise shapes, improving technical accuracy and copy-paste readiness.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "Structural clarity",
+          "description": "Consistent naming and parentId hierarchy (Overview, Getting Started, Guides, API) provide clean navigation and appropriate depth progression.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "Core task guides present",
+          "description": "Guides include Making API Requests, Authentication, and Managing User Sessions—covering the most-used workflows with dedicated modules.",
+          "line": 0
+        }
+      ]
+    }
+  },
+  "documentEvaluations": {
+    "type": "document-content",
+    "results": [
+      {
+        "title": "Overview",
+        "description": "A high-level introduction to the @blocklet/js-sdk, its purpose, core features, and how it simplifies interaction with Blocklet services.",
+        "path": "/overview",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall tone and clarity",
+              "line": 0,
+              "description": "Prose is polished, concise, and fluent; terminology like SDK/services/helpers is used consistently and is easy to follow."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Document structure and flow",
+              "line": 0,
+              "description": "Clear progression from Overview → Core Features → How It Works → CTA; transitions are natural with no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage vs plan",
+              "line": 0,
+              "description": "Delivers a high-level introduction with core features and architecture, matching the plan; could be strengthened with a tiny example or inline quick-start teaser for immediate actionability."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Environment/runtime support",
+              "line": 0,
+              "description": "No mention of supported environments (Browser/Node.js/version requirements). Add a brief 'Where it runs' note listing supported runtimes and minimum versions."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Services coverage mismatch",
+              "line": 0,
+              "description": "Diagram lists TokenService and FederatedService that are not introduced elsewhere. Add brief descriptions or links for parity with mentioned services."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting",
+              "line": 0,
+              "description": "Consistent capitalization and code formatting for identifiers (e.g., createAxios, createFetch) and product names (Blocklet API)."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Get started quickly (<30 minutes)",
+              "line": 0,
+              "description": "As an overview it lacks install steps (npm/yarn), prerequisites, a copy‑paste code snippet for the first API call, and a validation step. Add a 60‑second Quickstart block or embed the first call example before the CTA."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Developers integrating an API",
+              "line": 0,
+              "description": "Code‑first audience expects concrete usage snippets (createAxios/createFetch, AuthService basics). Include minimal examples to demonstrate authenticated request flow."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner-friendly explanations",
+              "line": 0,
+              "description": "Jargon such as 'interceptors', 'refresh tokens', and 'federated' is used without definitions; no prerequisite checklist. Add one‑sentence definitions and a short prerequisites list (Node.js, package manager)."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Links and cross-references",
+              "line": 0,
+              "description": "Prominent CTA to Getting Started and clear headings aid navigation. Consider adding links to service‑specific docs (AuthService, UserSessionService, etc.) and API reference anchors."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "excellent",
+              "topic": "Translation status",
+              "line": 0,
+              "description": "No translation provided/needed; source reads fluently and consistently."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Getting Started",
+        "description": "A step-by-step guide to installing the SDK and making your first API call, providing a minimal, runnable example.",
+        "path": "/getting-started",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Clear, concise, and grammatically correct language; sentences are polished and easy to follow."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section flow",
+              "line": 0,
+              "description": "Logical progression from installation to basic usage to next steps; minor implicit transitions around environment/auth assumptions could be made explicit."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Prerequisites missing",
+              "line": 0,
+              "description": "No prerequisites specified (e.g., Node.js version, supported environments/browser vs Node, framework assumptions). Add a short prerequisites block."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Runnable example gap",
+              "line": 0,
+              "description": "The 'getProfile' example requires an authenticated session; there is no step showing how to sign in or verify auth. Include a minimal login/validate step so the first call is truly runnable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "createFetch parity",
+              "line": 0,
+              "description": "createFetch is mentioned but no code example is provided. Add a simple createFetch snippet to mirror the Axios example."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Translation status",
+              "line": 0,
+              "description": "No translation provided/needed."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Terminology drift",
+              "line": 0,
+              "description": "Uses 'Blocklet' and 'component' interchangeably when describing baseURL; standardize on one term to avoid confusion for beginners."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Speed-to-first-use",
+              "line": 0,
+              "description": "Minimal steps and copy-paste-ready snippets align well with the 'get started quickly' goal, though validation steps could be clearer."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Calls to action",
+              "line": 0,
+              "description": "Next Steps cards provide clear CTAs to deeper guides, supporting rapid progression."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer targeting",
+              "line": 0,
+              "description": "Package manager commands and code-first examples (Axios wrapper, SDK usage) match developer expectations; tone is appropriately technical."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Concept introductions",
+              "line": 0,
+              "description": "Assumes knowledge of 'Blocklet', 'well-known service endpoints', and CSRF. Add brief definitions or inline tooltips for beginners to this domain."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Environment and auth assumptions",
+              "line": 0,
+              "description": "Assumes an existing backend route (/api/posts) and a logged-in user. Provide a quick-start backend stub and a sign-in/validate step to match a beginner’s needs."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Structure and onward paths",
+              "line": 0,
+              "description": "Clear headings and Next Steps links make it easy to continue learning."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing reference link",
+              "line": 0,
+              "description": "createFetch is referenced without a link to its API docs; add a direct link for convenience."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Code block labeling",
+              "line": 0,
+              "description": "Code block titles/icons aid scanning (assuming platform support), improving quick navigation within the page."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 3,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Guides",
+        "description": "Practical guides on how to perform common tasks using the @blocklet/js-sdk, such as authentication, session management, and making secure API requests.",
+        "path": "/guides",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Intro paragraph",
+              "line": 0,
+              "description": "Polished, concise language with clear terminology and consistent code formatting (e.g., `@blocklet/js-sdk`, `createAxios`, `AuthService`); no grammatical errors. Reads smoothly and inspires confidence."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Page structure",
+              "line": 0,
+              "description": "Logical flow from welcome → topic cards → next steps; transitions like “These guides focus…” provide continuity. Could add a brief sentence guiding which card to start with to strengthen sequencing."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Actionability and examples",
+              "line": 0,
+              "description": "As an index, it lacks the promised step-by-step instructions and code examples on the page itself. Add a minimal Quickstart snippet (install, initialize client, make first request) or a compact “Before you start” section with prerequisites and a validation step to increase immediate utility."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Translation",
+              "line": 0,
+              "description": "No translation provided/needed; single-language source is clear. If localization is intended, note target locales or provide translated versions."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology/formatting",
+              "line": 0,
+              "description": "Consistent capitalization and code styling; product and API terms are used uniformly. Consider standardizing title case in headings across sections and ensuring consistent phrasing of guide titles for extra polish."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quickstart purpose fit",
+              "line": 0,
+              "description": "Purpose is to get users working in <30 minutes, but the page doesn’t include prerequisites, an install step, or a ‘first run’ validation. Add a “Start here: 5-minute Quickstart” with copy-paste commands and a success check to fully meet the goal."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Developer audience fit",
+              "line": 0,
+              "description": "Target audience expects copy-paste code and configuration snippets. The page offers only descriptions and links. Include a short code block per card (e.g., createAxios usage) and link to a runnable sample repo to better serve engineers."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner knowledge fit",
+              "line": 0,
+              "description": "Beginners need definitions and prerequisites. Define ‘Blocklet’, ‘SDK’, and ‘session tokens’; add a brief “Before you begin” (required Node.js version, install steps) and a linear path suggesting which guide to read first."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Links and cards",
+              "line": 0,
+              "description": "Cards link to the three key guides and a clear ‘Next Steps’ link to the API reference. Consider adding a small table of contents or breadcrumbs and verify that the relative link ./api.md resolves correctly in the deployed site."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Making API Requests",
+        "description": "Learn how to use the built-in `createAxios` and `createFetch` helpers for making authenticated and auto-renewing API calls to Blocklet services.",
+        "path": "/guides/making-api-requests",
+        "parentId": "/guides",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose and code comments",
+              "line": 0,
+              "description": "Polished, clear language with no noticeable typos; concise sentences and well-labeled code snippets make it easy to read and copy-paste."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section flow (Overview → Axios → Fetch → Token flow → Secure → Next steps)",
+              "line": 0,
+              "description": "Logical progression with smooth transitions; minor gap: an upfront prerequisites/installation note would make later sections connect more explicitly for first-time readers."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of createAxios/createFetch and examples",
+              "line": 0,
+              "description": "Delivers actionable, accurate examples for both helpers, includes custom configuration, token refresh sequence, and secure option usage—sufficient to issue real requests."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing installation and prerequisites",
+              "line": 0,
+              "description": "No quick-install step (e.g., `npm i @blocklet/js-sdk`) or environment prerequisites (auth state, running Blocklet backend). Add a short 'Install and prerequisites' box plus a one-command validation step to avoid 401 surprises."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Translation applicability",
+              "line": 0,
+              "description": "No translation provided/needed; source is in English and reads natively."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting",
+              "line": 0,
+              "description": "Function names, header names, and code fence labels are used consistently; style and capitalization are uniform across sections."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Get started quickly (<30 min)",
+              "line": 0,
+              "description": "Focused, copy-paste examples and concise guidance enable quick first calls; add a mini 'Verify it works' step (expected output) and a one-shot setup checklist to further streamline time-to-first-success."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers integrating the SDK",
+              "line": 0,
+              "description": "Code-first orientation with both axios and fetch variants suits engineers; minor enhancement: clarify domain-specific terms inline to support newcomers to Blocklet."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner assumptions and definitions",
+              "line": 0,
+              "description": "Assumes knowledge of 'session token', 'refresh token', 'CSRF', and 'component mount point'. Add brief definitions or callouts and note what happens if token refresh fails to better support total beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings, sequence diagram, and next-step links",
+              "line": 0,
+              "description": "Clear headings and helpful 'Next Steps' cards aid discovery; consider a short TOC and verify that /guides/authentication and /api/client resolve correctly in the deployed docs."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 9,
+              "column": 16,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function postData is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 10,
+              "column": 16,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function postData is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 6,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable response is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 6,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable data is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 6,
+          "ignoreCount": 1,
+          "errorCount": 4
+        }
+      },
+      {
+        "title": "Authentication",
+        "description": "Understand how the SDK handles session tokens and refresh tokens automatically, and how to manage user authentication state with `AuthService`.",
+        "path": "/guides/authentication",
+        "parentId": "/guides",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose",
+              "line": 0,
+              "description": "Clear, polished language with consistent terminology; easy to read and understand."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Document structure",
+              "line": 0,
+              "description": "Logical progression from concept (token renewal) to practical AuthService tasks and next steps; no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Auto token renewal explanation",
+              "line": 0,
+              "description": "Step-by-step flow and sequence diagram accurately describe session/refresh token handling."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing sign-in initiation",
+              "line": 0,
+              "description": "No example of how users initiate authentication (login) or how initial tokens are obtained before refresh can work."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing install/init prerequisites",
+              "line": 0,
+              "description": "Lacks quick instructions to install and initialize the SDK (e.g., npm install, basic getBlockletSDK config) for a runnable start."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Refresh failure handling",
+              "line": 0,
+              "description": "Does not state what happens when the refresh token is invalid/expired and what action (e.g., redirect to login) developers should take."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Token storage and security note",
+              "line": 0,
+              "description": "No mention of where tokens are stored (e.g., memory/localStorage/cookies) or security implications/config options."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Copy-paste examples",
+              "line": 0,
+              "description": "Profile, logout, and account deletion snippets are concise and immediately usable."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quick-start path",
+              "line": 0,
+              "description": "For a 'get started quickly' goal, the doc lacks a minimal end-to-end snippet (install → init → login → fetch profile) and a quick validation step."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Next steps CTA",
+              "line": 0,
+              "description": "Provides a clear call-to-action to manage sessions, supporting progression after basics."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer-friendly examples",
+              "line": 0,
+              "description": "Code-first, copy-paste-ready blocks suit developers integrating the SDK."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Unexplained DID term",
+              "line": 0,
+              "description": "Uses 'DID' in the deletion example without defining it, which may confuse newcomers."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Assumed knowledge: 401/interceptors",
+              "line": 0,
+              "description": "Mentions '401 Unauthorized' and 'request interceptor' without brief definitions; a short note would help beginners."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner scaffolding",
+              "line": 0,
+              "description": "Omits prerequisite checks and a minimal working setup path that total beginners typically need."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Conceptual explanation of tokens",
+              "line": 0,
+              "description": "Explains short-lived session tokens vs long-lived refresh tokens at an approachable level."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology consistency",
+              "line": 0,
+              "description": "Consistent use of 'sessionToken'/'refreshToken' and 'AuthService' throughout."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Nonstandard code fence titles",
+              "line": 0,
+              "description": "Code fences include titles/icons in the info string (e.g., 'javascript ... icon=...'), which may not render uniformly across tools; standardize formatting."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links",
+              "line": 0,
+              "description": "Relevant links to API reference and making API requests; 'Next Steps' card points to a related guide."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Custom components and rendering",
+              "line": 0,
+              "description": "D2 diagram and x-card rely on custom tooling; consider fallback text or links for environments where these do not render."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Translation applicability",
+              "line": 0,
+              "description": "No translation provided/needed; source language is clear and self-contained."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 5,
+              "column": 16,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function handleLogout is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 3,
+          "ignoreCount": 1,
+          "errorCount": 1
+        }
+      },
+      {
+        "title": "Managing User Sessions",
+        "description": "A guide on how to fetch and manage user login sessions across different devices using the `UserSessionService`.",
+        "path": "/guides/managing-user-sessions",
+        "parentId": "/guides",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Clear, concise language with correct grammar and consistent tone; easy to scan. Consider brief inline clarifications for terms when first mentioned."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from introduction to setup to use cases with a closing reference; add a short 'Next steps' to bridge to management actions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable code examples",
+              "line": 0,
+              "description": "Copy-paste-ready snippets for fetching current and specific user sessions, including pagination and filtering, enable quick experimentation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Parameter and response docs",
+              "line": 0,
+              "description": "Field lists outline parameters and return types, improving implementability; maintain this structure across all methods."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing management actions",
+              "line": 0,
+              "description": "Guide promises 'manage' sessions but only covers fetching. Add how to revoke/terminate a session, sign out other devices, and bulk logout flows with code examples."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Prerequisites and setup",
+              "line": 0,
+              "description": "No install or auth prerequisites are provided. Add: npm/yarn install command, environment (browser/Node) note, minimal auth setup, and required scopes/permissions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Response examples and field semantics",
+              "line": 0,
+              "description": "Lacks sample JSON responses and field explanations (e.g., timestamp format/timezone, ua parsing). Include a realistic response payload and clarify status transitions."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Response field parity",
+              "line": 0,
+              "description": "'lastLoginIp' is documented for getMyLoginSessions but not for getUserSessions; clarify whether fields differ by endpoint or standardize the schemas."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "appUrl parameter coverage",
+              "line": 0,
+              "description": "Method signature for getMyLoginSessions includes appUrl but the Parameters section for that method does not describe it; align parameter docs across methods."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quick-start outcomes",
+              "line": 0,
+              "description": "For 'get started quickly', the doc lacks a 'Before you begin' and a 'Validate your setup' step. Add a simple checklist and a quick verification snippet/output."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Admin/DID context",
+              "line": 0,
+              "description": "Targeting developers, but the doc does not define DID or explain how to obtain one, nor note admin permissions for cross-user queries. Add definitions and role notes."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner assumptions",
+              "line": 0,
+              "description": "Assumes familiarity with Blocklet context, where the code runs, and terms like PID/DID/UA. Briefly define terms and specify runtime context and auth flow."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Cross-links and anchors",
+              "line": 0,
+              "description": "Only one reference link provided. Add links to SDK install, authentication guide, and DID concepts; include anchors for major sections to aid scanning."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Translation applicability",
+              "line": 0,
+              "description": "No translation provided/needed for this document."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 4,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable userSessionService is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 3,
+          "ignoreCount": 0,
+          "errorCount": 1
+        }
+      },
+      {
+        "title": "API Reference",
+        "description": "Detailed reference for all the classes, methods, and types available in the @blocklet/js-sdk.",
+        "path": "/api",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Intro and card descriptions",
+              "line": 0,
+              "description": "Prose is clear, concise, and grammatically correct; technical terms and code identifiers are used appropriately and backticked for clarity."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Structure and transitions",
+              "line": 0,
+              "description": "Logical flow from intro to categorized cards and a closing call-to-action to Guides; minor gap in setting expectations for what each link specifically contains."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "critical",
+              "topic": "Missing API member details",
+              "line": 0,
+              "description": "Promises a detailed API reference but only provides an index; lacks class/function signatures, parameters, return types, examples, and error semantics."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Depth of technical detail",
+              "line": 0,
+              "description": "No per-method/type pages, versioning notes, or compatibility info are surfaced; add links or summaries for key members (e.g., BlockletSDK methods) and supported environments."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Translation presence",
+              "line": 0,
+              "description": "No translation provided/needed; source is the authoritative language."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting",
+              "line": 0,
+              "description": "Terminology (SDK Client, Services, Types) and code formatting are largely uniform; backticks consistently mark identifiers."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Get started quickly (<30 min)",
+              "line": 0,
+              "description": "Does not deliver a quick-start flow; lacks installation, minimal setup, first API call, and validation steps. Add a copy-paste path to first success."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Developers integrating API",
+              "line": 0,
+              "description": "Aimed at developers but provides no code snippets or usage examples. Include minimal examples for getBlockletSDK, createAxios, createFetch, and a sample service call."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner friendliness",
+              "line": 0,
+              "description": "Assumes prior knowledge of Blocklet and the SDK. Add definitions, prerequisites (tooling, accounts), and a short primer or glossary for beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Category cards and cross-link",
+              "line": 0,
+              "description": "Three clear category links and a Guides link support quick scanning and navigation; structure is intuitive."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Relative link robustness",
+              "line": 0,
+              "description": "Link to Guides uses './guides.md', which may break in some site generators; prefer a route-based link (e.g., /guides) or verify build-time rewriting."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Labeling clarity",
+              "line": 0,
+              "description": "Card title 'SDK Client' versus class name 'BlockletSDK' may confuse some readers; explicitly state that 'SDK Client' refers to the BlockletSDK class."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "SDK Client",
+        "description": "Reference for the main `BlockletSDK` class and factory functions like `getBlockletSDK`, `createAxios`, and `createFetch`.",
+        "path": "/api/client",
+        "parentId": "/api",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose",
+              "line": 0,
+              "description": "Polished, concise language with clear sentences and consistent terminology; no noticeable grammar or spelling issues."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from overview to diagram, class, factories, examples, and next steps; transitions are clear with only minor opportunities for added signposting."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "excellent",
+              "topic": "Coverage of BlockletSDK and factories",
+              "line": 0,
+              "description": "Fully implements the planned reference: describes BlockletSDK properties, factory functions, parameters and returns, includes runnable examples, and flags deprecation with alternatives."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Undefined RequestParams type",
+              "line": 0,
+              "description": "'RequestParams' is referenced for createAxios/createFetch but not defined or linked; add a definition, type shape, or link to its reference."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Direct instantiation mention without example",
+              "line": 0,
+              "description": "States BlockletSDK can be instantiated directly but does not show constructor signature or a brief example; add a short snippet or link to constructor docs."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Translation",
+              "line": 0,
+              "description": "No translation provided/needed; the source is English and serves as the reference."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting",
+              "line": 0,
+              "description": "Service names, property table formatting, and deprecation note styling are consistent across sections."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Link path conventions",
+              "line": 0,
+              "description": "Mixes relative .md links (e.g., ./api-services-auth.md) with site-absolute routes (/api/services); standardize link style for uniformity."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Get started quickly",
+              "line": 0,
+              "description": "Missing installation/prerequisite steps and a quick validation checklist; add npm/yarn install command, environment note, and a minimal test call to confirm setup within minutes."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer-focused delivery",
+              "line": 0,
+              "description": "Code-first examples with Axios/Fetch usage fit integrating engineers and are copy-paste friendly."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner orientation",
+              "line": 0,
+              "description": "Assumes familiarity with tokens, Authorization headers, and runtime context; add brief explanations or links, and clarify where code runs (browser/Node) and basic setup."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-references and onward paths",
+              "line": 0,
+              "description": "Provides internal cross-links, external references (MDN, Axios), and next-step cards that guide exploration."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Deep-linking to methods/params",
+              "line": 0,
+              "description": "Factory sections lack explicit anchors or a mini-TOC for quick jumps to parameter definitions; consider adding anchors or a local TOC."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 8,
+              "column": 16,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function getItems is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 10,
+              "column": 16,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function postItem is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 3,
+          "ignoreCount": 1,
+          "errorCount": 2
+        }
+      },
+      {
+        "title": "Services",
+        "description": "Detailed API documentation for services that interact with specific Blocklet API endpoints.",
+        "path": "/api/services",
+        "parentId": "/api",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose",
+              "line": 0,
+              "description": "Clear, concise language with correct grammar and consistent terminology (e.g., service names, method names) makes the page easy to read."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Flow (overview → example → diagram → links)",
+              "line": 0,
+              "description": "Logical progression from concept to usage and references; adding a brief transition noting that sdk.user is an AuthService instance would tighten the narrative."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Depth versus plan (detailed API docs)",
+              "line": 0,
+              "description": "Page acts as an index with a single basic snippet; lacks per-service method summaries or quick callable examples. Add one-liner examples for each service and a short description of common return shapes (or inline links to Types for each method)."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Localization",
+              "line": 0,
+              "description": "No translation provided/needed for this page; source is in English and self-contained."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and naming",
+              "line": 0,
+              "description": "Service names (AuthService, BlockletService, etc.) are consistently used; property-to-service mapping is shown in the diagram. Consider explicitly stating in text that sdk.user is an AuthService instance to avoid any naming ambiguity."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Get started quickly (<30 min)",
+              "line": 0,
+              "description": "Missing prerequisites, install command, and a minimal runnable quick-start path or validation step. Add: npm/yarn install snippet, environment requirements, a copy-paste example that logs real data, and a quick verification checklist with expected output."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers integrating an SDK",
+              "line": 0,
+              "description": "Code-first orientation and links to API references suit engineers; include a short section on how to integrate in typical app contexts (e.g., Vite/Next) to better meet integration workflows."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Prerequisites for beginners",
+              "line": 0,
+              "description": "Assumes prior setup (package installed, environment ready). Add explicit prerequisites, installation commands, and a minimal setup note for total beginners."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Unexplained domain terms",
+              "line": 0,
+              "description": "Terms like “Blocklet,” “Federated Login Group,” and token storage are mentioned without definition. Add brief explanations or links to a glossary/intro page."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and structure",
+              "line": 0,
+              "description": "Cards link to service references and a Types link is provided; consider adding a small ‘See also’ section (Installation, Quick Start) and verify that ./api-types.md resolves to the canonical Types page."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 6,
+              "column": 16,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function getUserProfile is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 12,
+              "column": 16,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function getBlockletMeta is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 1,
+          "ignoreCount": 1,
+          "errorCount": 1
+        }
+      },
+      {
+        "title": "AuthService",
+        "description": "API for managing user profiles, privacy settings, notifications, and authentication actions like logout.",
+        "path": "/api/services/auth",
+        "parentId": "/api/services",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Clarity and tone",
+              "line": 0,
+              "description": "Language is concise and polished; method summaries and parameter/return descriptions are clear and consistent, aiding quick comprehension."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section organization",
+              "line": 0,
+              "description": "Logical grouping into Profile, Settings, Social, and Auth actions with consistent method subsections (Parameters, Returns, Example) creates a smooth, predictable flow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "API coverage and examples",
+              "line": 0,
+              "description": "Covers all planned areas (profiles, settings, social, logout/delete) with actionable usage snippets and return shapes, enabling direct integration."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "logout options.status ambiguity",
+              "line": 0,
+              "description": "Parameter 'status' lacks defined allowed values and behavioral effects. Document accepted values with examples or remove it to avoid misuse."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "saveProfile updatable fields unclear",
+              "line": 0,
+              "description": "Ambiguity around which profile fields are editable (e.g., fullName, email). Provide a complete updatable schema, validation rules, and field constraints."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "testNotificationWebhook payload/expectations",
+              "line": 0,
+              "description": "The webhook test lacks a sample outbound payload and expected response. Add a concrete payload example, headers, and success/error response examples."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Quickstart prerequisites missing",
+              "line": 0,
+              "description": "No install/init/auth steps; page assumes an existing 'sdk' and signed-in user. Add a 5–10 minute Quickstart (install SDK, initialize, sign in, call getProfile, verify output)."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Calls-to-action/next steps",
+              "line": 0,
+              "description": "No guidance on where to go next (e.g., authentication). Add CTAs and links to TokenService/login docs and a minimal end-to-end sample project."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Code-first examples",
+              "line": 0,
+              "description": "Examples are succinct, copy-paste-friendly, and match developer expectations for SDK usage."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Async usage context",
+              "line": 0,
+              "description": "Examples use top-level await without context. Add a note or show wrapping in an async function to prevent confusion in environments that don’t support it."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Undefined domain terms",
+              "line": 0,
+              "description": "Key concepts (DID, DID Space, Federated Login Group, visitorId, sourceAppPid) are not defined. Include brief inline definitions or a glossary with links to concept docs."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Runtime/setup assumptions",
+              "line": 0,
+              "description": "Environment (Node vs browser), import path, and SDK initialization are not shown. Provide a minimal setup snippet showing import/SDK creation before usage."
+            },
+            {
+              "dimension": "navigability",
+              "level": "meets",
+              "topic": "Headings and cross-link",
+              "line": 0,
+              "description": "Clear headings per method and a cross-link to TokenService provide basic navigation, but enhancements could help beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing concept and schema links",
+              "line": 0,
+              "description": "No links to conceptual pages (DID, DID Space) or schemas (PrivacyConfig, NotificationConfig). Add 'See also' links to related concepts and reference types."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Parameter naming variance",
+              "line": 0,
+              "description": "Inconsistent naming for the same concept: 'did' vs 'userDid' across methods. Standardize parameter names to reduce cognitive load."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Locale format inconsistency",
+              "line": 0,
+              "description": "Examples use 'en' in getProfileUrl and 'en-US' in saveProfile. Choose and document a single locale format with validation notes."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Void return labeling",
+              "line": 0,
+              "description": "Using x-field data-name=\"void\" reads awkwardly compared to other returns. Prefer a 'result' field with type Promise<void> to match the pattern."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "No translation",
+              "line": 0,
+              "description": "No translation provided/needed for this document; nothing to assess."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 17,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "BlockletService",
+        "description": "API for fetching and loading blocklet metadata from `window.blocklet` or a remote URL.",
+        "path": "/api/services/blocklet",
+        "parentId": "/api/services",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Writing is polished and concise; terminology is clear and used consistently; code comments aid understanding."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from service overview to methods, object schema, and next steps; transitions are smooth and non-contradictory."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "Sync vs await in getBlocklet example",
+              "line": 0,
+              "description": "Text states client call can be synchronous, yet examples always use await; clarify recommended pattern (e.g., always await) or specify when synchronous access is safe."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of fetching/loading methods",
+              "line": 0,
+              "description": "Explains client-side window.blocklet, remote fetch, cache TTL, and provides practical examples for each method."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing SDK installation/import snippet",
+              "line": 0,
+              "description": "Examples reference sdk.blocklet without showing how to install and import the SDK; add npm/yarn/pnpm install and import/require snippets to make examples copy-paste runnable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "No server-side Node.js example",
+              "line": 0,
+              "description": "Server-side use is mentioned but lacks a concrete Node.js example (e.g., using fetch in Node, handling errors, and specifying baseUrl); include a minimal Node script."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Translation applicability",
+              "line": 0,
+              "description": "No translation provided/needed; source and target are the same language."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting uniformity",
+              "line": 0,
+              "description": "Consistent use of terms (Blocklet, BlockletService, prefix) and uniform example formatting with clear headings."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Type notation redundancy in Returns field",
+              "line": 0,
+              "description": "In Returns x-field, data-name contains the type 'Promise<Blocklet> | Blocklet' redundantly; standardize by keeping types only in data-type."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quick-start prerequisites and validation",
+              "line": 0,
+              "description": "For a 'get started in <30 minutes' goal, add prerequisites (SDK install, environment) and a quick validation step to confirm success (e.g., logging appName)."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Copy-paste runnable focus",
+              "line": 0,
+              "description": "Examples are concise, immediately usable, and include caching and force-refresh demonstrations that support fast onboarding."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Assumed knowledge of 'sdk' and 'blocklet'",
+              "line": 0,
+              "description": "Beginners may not know what the sdk object is or what a blocklet entails; briefly define them and link to a conceptual overview."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Engineer-friendly tone and examples",
+              "line": 0,
+              "description": "Code-first, practical examples match developer workflows and expectations."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner scaffolding",
+              "line": 0,
+              "description": "Add short explanations for window.blocklet, __blocklet__.js, client vs server detection, and when to use loadBlocklet; include a brief checklist to avoid environment mistakes."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Sectioning and forward path",
+              "line": 0,
+              "description": "Clear method-based sections and a Next Steps card to ComponentService aid progression."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing SDK install link and Quick Start anchor",
+              "line": 0,
+              "description": "Add a direct link to the SDK installation guide and a top-level Quick Start/Prerequisites anchor to streamline navigation for newcomers."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 5,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "ComponentService",
+        "description": "API for getting information about mounted components and constructing URLs for them.",
+        "path": "/api/services/component",
+        "parentId": "/api/services",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Intro & language",
+              "line": 0,
+              "description": "Clear, concise prose with correct grammar and well-chosen terminology; easy to scan and understand."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure & sequencing",
+              "line": 0,
+              "description": "Logical flow: overview → instantiation → methods → types → next steps; transitions are smooth without contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage vs plan",
+              "line": 0,
+              "description": "Delivers on the plan by explaining how to retrieve component metadata and construct absolute URLs with copy‑paste examples."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "getUrl not-found behavior",
+              "line": 0,
+              "description": "Unclear what getUrl returns when the component is not found (throw, empty string, undefined). Document the behavior and show a guard example."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Install steps",
+              "line": 0,
+              "description": "Missing quick install snippet for @blocklet/js-sdk. Add npm|yarn|pnpm installation commands to speed setup for newcomers."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Translation N/A",
+              "line": 0,
+              "description": "No translation provided/needed for this document."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology consistency",
+              "line": 0,
+              "description": "Consistent use of terms like component, mount point, DID; method parameter description (name/title/did) is uniform across methods."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Returns x-field misuse",
+              "line": 0,
+              "description": "In getComponent Returns, data-name is set to \"BlockletComponent | undefined\" (a type, not a name). Align with other fields by using a proper name and placing the union in data-type."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Not-found behavior consistency",
+              "line": 0,
+              "description": "getComponent returns undefined, getComponentMountPoint returns empty string, getUrl unspecified. Standardize and document not-found behavior across methods."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Quick-start focus",
+              "line": 0,
+              "description": "Short, copy‑pasteable examples with expected outputs support getting started quickly; minimal conceptual overhead."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer orientation",
+              "line": 0,
+              "description": "Code-first presentation, practical examples, and type info suit developers integrating the SDK."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Readiness of window.blocklet",
+              "line": 0,
+              "description": "Beginners are told window.blocklet may load asynchronously but aren’t shown how to wait for readiness. Add an event/promise-based snippet or link with exact steps."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Mock object usage",
+              "line": 0,
+              "description": "Examples use mocked window.blocklet, which may mislead novices. Add a real-world example showing actual runtime usage alongside the mock note."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and cross-links",
+              "line": 0,
+              "description": "Clear section headings and helpful cross-links to related services (BlockletService, FederatedService) aid navigation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 4,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable componentService is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 5,
+          "ignoreCount": 0,
+          "errorCount": 1
+        }
+      },
+      {
+        "title": "FederatedService",
+        "description": "API for interacting with Federated Login Group settings and retrieving information about master and current apps.",
+        "path": "/api/services/federated",
+        "parentId": "/api/services",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Language is clean, concise, and grammatically sound; terminology is used consistently and sentences are easy to parse."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Document flow",
+              "line": 0,
+              "description": "Progression from concept → common use case → API reference → types is logical and easy to follow; transitions are smooth."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "Use case vs. method capability",
+              "line": 0,
+              "description": "The use case promises a UI listing all apps in the group, but getApps() description suggests it returns only the master and current app, creating a mild contradiction—clarify whether it returns all group apps or only those two."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "API coverage and examples",
+              "line": 0,
+              "description": "Core methods are documented with practical, copy-paste JS examples, and return types are outlined alongside a conceptual overview."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Type mismatch: sourceAppPid",
+              "line": 0,
+              "description": "AppInfo defines sourceAppPid as string, but the example response shows null. Align the type (string | null) and update examples or schema accordingly."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Approval status in getFederatedEnabled",
+              "line": 0,
+              "description": "Mentions status 'approved' without explaining how approval is obtained or verified. Add a short explanation and code snippet or link to the approval flow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "getBlockletData behavior details",
+              "line": 0,
+              "description": "States caching exists but omits cache policy and CORS/error behavior. Specify cache invalidation, typical TTL, cross-origin requirements, and failure modes."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "App switcher example depth",
+              "line": 0,
+              "description": "Example only logs to console. Add a minimal UI snippet (e.g., dropdown with onClick navigation) to deliver an immediately usable switcher."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Formatting and structure",
+              "line": 0,
+              "description": "Headings, method sections, and example formatting are consistently applied across the document."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Union type discrimination",
+              "line": 0,
+              "description": "getApps() returns AppInfo | ServerInfo, but guidance on distinguishing them is implicit. Document the discriminant (e.g., ServerInfo.type === 'server') and whether AppInfo lacks 'type'."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quickstart gap for <30 min goal",
+              "line": 0,
+              "description": "Missing prerequisites and setup steps (install @blocklet/js-sdk, initialize SDK, enable federated group, verify approval). Add a 5–8 step Quickstart to go from zero to a working app switcher."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Code-first orientation",
+              "line": 0,
+              "description": "Examples are copy-paste ready and directly tied to the common use case, supporting fast integration."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer-focused artifacts",
+              "line": 0,
+              "description": "JavaScript-first examples, type definitions, and API orientation suit engineers integrating the SDK."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Unexplained domain terms",
+              "line": 0,
+              "description": "Terms like DID, PID, provider 'wallet' are used without definitions. Add a short glossary or inline links to definitions."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Beginner on-ramp",
+              "line": 0,
+              "description": "Introductory explanation and diagram provide foundational context appropriate for newcomers."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Setup and configuration assumptions",
+              "line": 0,
+              "description": "Does not explain how to create/enable a Federated Login Group or trusted domains, or how approval is granted. Include a brief setup checklist with references."
+            },
+            {
+              "dimension": "navigability",
+              "level": "meets",
+              "topic": "Basic structure and anchors",
+              "line": 0,
+              "description": "Headings and sections allow basic navigation; types are grouped, and a closing cross-link is provided."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Sparse cross-links and references",
+              "line": 0,
+              "description": "Add links to @blocklet/js-sdk install docs, Federated Login Group configuration, and anchors from return types to the Types section; verify the relative UserSessionService link."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "excellent",
+              "topic": "Not applicable",
+              "line": 0,
+              "description": "No translation provided or needed; source is the authoritative version and reads fluently."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.ts",
+              "line": 1,
+              "column": 6,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This type alias AppInfo is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 10,
+          "ignoreCount": 1,
+          "errorCount": 1
+        }
+      },
+      {
+        "title": "TokenService",
+        "description": "Low-level API for getting, setting, and removing session and refresh tokens from storage (Cookies and LocalStorage).",
+        "path": "/api/services/token",
+        "parentId": "/api/services",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall style and clarity",
+              "line": 0,
+              "description": "Clear, concise sentences and consistent terminology make the API reference easy to read; examples are straightforward and free of grammar issues."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Document flow and method structure",
+              "line": 0,
+              "description": "Logical flow from service overview to method list; each method follows a consistent pattern (Parameters, Returns, Example) with no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage versus plan",
+              "line": 0,
+              "description": "Fully covers low-level get/set/remove for session and refresh tokens with working examples; clearly positions higher-level alternatives and links to the guide."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Environment constraints",
+              "line": 0,
+              "description": "Relies on browser cookies and localStorage but does not state that this API is browser-only; add an upfront note about behavior in SSR/Node and how the SDK handles absent storage (e.g., no-ops or errors)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Security guidance",
+              "line": 0,
+              "description": "No caution on secure cookie attributes (Secure, HttpOnly if server-set, SameSite) or risks of storing refresh tokens in localStorage; add a brief best-practices callout to help beginners avoid insecure configurations."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Translation presence",
+              "line": 0,
+              "description": "No translation provided/needed."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Return types on not-found",
+              "line": 0,
+              "description": "getSessionToken returns an empty string when missing, while getRefreshToken returns null; unify sentinel values or document the rationale prominently to prevent conditional bugs."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting",
+              "line": 0,
+              "description": "Consistent use of ‘session token’, ‘refresh token’, ‘cookies’, and ‘localStorage’ across sections; examples and headings maintain uniform style."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Get-started focus",
+              "line": 0,
+              "description": "For a quick-start goal, the page lacks a short step-by-step snippet and validation step; add a “Quick try” block (set token → get token → verify) and a pointer on when to prefer AuthService for fast onboarding."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer integration needs",
+              "line": 0,
+              "description": "Code-first examples with copy‑paste SDK calls fit integrating engineers; references to higher-level helpers guide practical usage."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner explanations",
+              "line": 0,
+              "description": "Assumes familiarity with tokens and browser storage; add brief definitions of session vs refresh tokens, what cookies/localStorage are, and a one-sentence ‘when to use this’ to support novices."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-reference",
+              "line": 0,
+              "description": "Clear method headings create reliable anchors; consistent subsections aid scanning; includes a link to the Authentication Guide for next steps."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Cross-links to related APIs",
+              "line": 0,
+              "description": "Mentions AuthService and createAxios/createFetch but does not link them; add direct links to those pages and ensure the relative path to the Authentication Guide resolves correctly."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 6,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "UserSessionService",
+        "description": "API for fetching and managing user login sessions.",
+        "path": "/api/services/user-session",
+        "parentId": "/api/services",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language quality",
+              "line": 0,
+              "description": "Clear, concise, and grammatically correct prose throughout; terminology is consistent and easy to read."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from overview → methods → data structures; small transition gaps (e.g., missing prerequisites leading into examples)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing prerequisites and setup",
+              "line": 0,
+              "description": "No quick prerequisites (SDK install, import, authentication/session requirements). Add: npm/yarn install snippet, how to obtain SDK instance, auth state, and required permissions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Security/permission context",
+              "line": 0,
+              "description": "Administrative nature of getUserSessions is noted but lacks permission model and required scopes/roles. Add explicit authorization requirements and error outcomes for insufficient privileges."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Translation status",
+              "line": 0,
+              "description": "No translation provided/needed; source and output language are the same."
+            },
+            {
+              "dimension": "consistency",
+              "level": "critical",
+              "topic": "Example vs schema — missing required visitorId",
+              "line": 0,
+              "description": "UserSession marks visitorId as required, but it is absent in all example responses. Update examples or relax the field’s required status."
+            },
+            {
+              "dimension": "consistency",
+              "level": "critical",
+              "topic": "Example vs schema — missing required passportId",
+              "line": 0,
+              "description": "UserSession lists passportId as required (string | null), yet examples omit it. Include the field in examples or change requirement to optional."
+            },
+            {
+              "dimension": "consistency",
+              "level": "critical",
+              "topic": "Example vs schema — missing required extra.walletOS",
+              "line": 0,
+              "description": "UserSession.extra.walletOS is marked required, but examples don’t show extra. Align examples with schema or make the field optional."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "loginByUserSession return shape",
+              "line": 0,
+              "description": "Returns Promise<UserSession[]> but text says “array containing the new user session” (implying a single item). Either return a single UserSession or explain why multiple can be returned."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Required vs defaulted pagination fields",
+              "line": 0,
+              "description": "getMyLoginSessions marks params.page and params.pageSize as required while also documenting defaults. Clarify whether they’re optional when defaults apply."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Get started quickly gaps",
+              "line": 0,
+              "description": "Lacks a short, copy-paste quickstart path (install → init SDK → minimal call → verify output). Add a 5-minute flow and a validation step to meet the <30 min goal."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer focus and examples",
+              "line": 0,
+              "description": "Provides code-first examples with copy-paste snippets; could better serve integrators by adding environment setup and error scenarios."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Undefined domain terms for beginners",
+              "line": 0,
+              "description": "Terms like DID, PID, passportId, visitorId are used without definitions or how to obtain them. Add a glossary and acquisition steps for each identifier."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Error handling and responses",
+              "line": 0,
+              "description": "Examples catch generic errors but no documented error codes or common failure cases (invalid DID, unauthorized, pagination bounds). Add error sections with sample responses."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Session management breadth",
+              "line": 0,
+              "description": "Intro promises viewing and managing sessions, but no APIs for revoking/terminating sessions are documented. Add or link to session revocation/kill endpoints if available."
+            },
+            {
+              "dimension": "navigability",
+              "level": "meets",
+              "topic": "Cross-references and linking",
+              "line": 0,
+              "description": "Single guide link is provided; anchors are implicit via headings. Consider verifying the relative link and adding a brief TOC for quicker scanning on longer pages."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 5,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Types",
+        "description": "Reference for all TypeScript types and interfaces exported by the SDK.",
+        "path": "/api/types",
+        "parentId": "/api",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Language is clear and grammatically sound; concise field descriptions make scanning easy. Consider adding brief parentheticals for domain acronyms on first mention in each section to aid newcomers."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section ordering and flow",
+              "line": 0,
+              "description": "Logical progression from core types to user/auth, sessions, env, and utilities. Headings are well structured, making the reference easy to follow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Undefined cross-referenced types",
+              "line": 0,
+              "description": "Several referenced types are not defined or linked here (e.g., BlockletTheme, BlockletNavigation, TComponentInternalInfo, BlockletStatus). Provide inline definitions or links to their references to avoid dead-ends."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Overly strict required flags",
+              "line": 0,
+              "description": "Many Blocklet fields are marked required (e.g., appLogoRect, passportColor, alsoKnownAs, trustedFactories, componentId) which may not always be present at runtime. Verify against actual SDK contracts and relax to optional where appropriate."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Ambiguous terminology for appPid",
+              "line": 0,
+              "description": "appPid is described as 'process ID'; in some ecosystems PID can mean package/product ID. Clarify the canonical meaning in Blocklet context and how developers can obtain it."
+            },
+            {
+              "dimension": "translationQuality",
+              "level": "meets",
+              "topic": "Translation applicability",
+              "line": 0,
+              "description": "No translation provided/needed; source appears to be the intended language."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Status type inconsistency",
+              "line": 0,
+              "description": "status is typed as 'keyof typeof BlockletStatus' in BlockletComponent but as 'string' in UserSession. Standardize on an enum or clearly explain why different representations are used."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Capitalization and term usage",
+              "line": 0,
+              "description": "'Federated Login Group' capitalization and wording vary across fields/descriptions (e.g., groupPrefix, config). Normalize capitalization and terminology."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Quickstart goal mismatch",
+              "line": 0,
+              "description": "The content is a type reference, not a quickstart. It lacks install steps, minimal setup, and a runnable example needed to get users working in <30 minutes."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Code-first developer needs",
+              "line": 0,
+              "description": "Engineers integrating the SDK need copy-paste examples (imports, initialization, typical API calls). Add short usage snippets per section to fit code-first expectations."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner context and onboarding",
+              "line": 0,
+              "description": "For total beginners, core concepts (Blocklet, DID, Federated Login Group, window.blocklet lifecycle) need brief explanations, prerequisites, and where values come from. Add a glossary and 'before you begin' notes."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing cross-links/anchors",
+              "line": 0,
+              "description": "No links to related types (e.g., BlockletStatus, BlockletTheme). Add anchors or 'See also' links so readers can jump between related definitions."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "No TOC for long reference",
+              "line": 0,
+              "description": "A table of contents and per-type anchors would improve scanning and navigation across numerous types."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Lack of usage examples",
+              "line": 0,
+              "description": "No examples show how to consume these types (e.g., typing window.blocklet, shaping API responses, RequestParams usage). Add small code snippets to demonstrate practical application."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 1,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      }
+    ]
+  }
+}

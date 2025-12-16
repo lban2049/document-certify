@@ -1,0 +1,2298 @@
+{
+  "documentInfo": {
+    "projectName": "react.dev",
+    "projectDesc": "The React documentation website",
+    "projectLogo": "https://avatars.githubusercontent.com/u/6412038?v=4",
+    "documentPurpose": ["getStarted"],
+    "targetAudienceTypes": ["developers"],
+    "readerKnowledgeLevel": "Reader Knowledge Level - Is a total beginner, starting from scratch : New to this domain/technology entirely \nContent: Define terms, explain concepts, assume nothing.\nStructure: Linear progression, prerequisite checks.\nTone: Patient, educational, confidence-building.",
+    "documentationDepth": "balancedCoverage",
+    "targetAudience": "Developers integrating your product/API"
+  },
+  "metadata": {
+    "version": "0.1.0",
+    "generatedBy": "AIGNE Doc Smith",
+    "generatedAt": "2025-10-09T09:14:42.962Z",
+    "documentCount": 16
+  },
+  "structureEvaluation": {
+    "type": "document-structure",
+    "results": {
+      "baseline": 80,
+      "details": [
+        {
+          "dimension": "purposeCoverage",
+          "level": "good",
+          "topic": "Get started quickly end-to-end mapping",
+          "description": "Quick Start (/index) plus Installation (/installation) with Creating a React App and Add React to an Existing Project provide a practical, code-first path to get running quickly; modules cover install, scaffold, and first component steps.",
+          "line": 0
+        },
+        {
+          "dimension": "purposeCoverage",
+          "level": "minor",
+          "topic": "Missing single under-30-min guided flow",
+          "description": "No consolidated, time-bounded checklist that links steps 1) choose install path → 2) scaffold → 3) render a component → 4) verify dev server → 5) next steps; users must jump across pages, slowing the <30 min goal.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "good",
+          "topic": "Integrators for existing stacks",
+          "description": "Add React to an Existing Project (/add-react-to-an-existing-project) directly targets incremental integration with concrete steps, matching code-first needs of engineers embedding React into legacy apps.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "good",
+          "topic": "Integrators starting new projects",
+          "description": "Creating a React App (/creating-a-react-app) offers template selection and starter setup, giving copy-paste-friendly onboarding for developers integrating React into new codebases.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "minor",
+          "topic": "Lack of role-specific signposting",
+          "description": "Structure does not explicitly label audience pathways (e.g., “Integrate into an existing app” vs “Start a new app”) on the entry page, leaving integrators to infer their route.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "Balanced breadth with practical examples",
+          "description": "Quick Start, Tutorial: Tic-Tac-Toe, and Thinking in React offer multiple example types and cover most core features, aligning with the requested balanced depth.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "Advanced topics isolated",
+          "description": "React Compiler section (/react-compiler-index and children) is grouped separately, providing optional deep dives without blocking core onboarding.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Path inconsistency hygiene",
+          "description": "React Compiler “Introduction” path (react-compiler/introduction) lacks the leading slash used elsewhere, risking broken links or inconsistent routing.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Ambiguous duplicate titles",
+          "description": "Two pages titled “Installation” (root /installation and /react-compiler-installation) can confuse navigation and search; consider namespacing the compiler page title.",
+          "line": 0
+        }
+      ]
+    }
+  },
+  "documentEvaluations": {
+    "type": "document-content",
+    "results": [
+      {
+        "title": "Quick Start",
+        "description": "Tour the core React concepts by building and updating a simple interactive UI.",
+        "path": "/index",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Prose clarity and tone",
+              "line": 0,
+              "description": "Writing is polished, approachable, and consistent; sentences are concise and terminology is clear, aiding quick comprehension."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Logical progression",
+              "line": 0,
+              "description": "Concepts flow in a sensible learning path (components → JSX → styles → data → conditions → lists → events → state → lifting state) with smooth transitions."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "Section heading mismatch during state lifting",
+              "line": 0,
+              "description": "Intermediate snippet shows heading 'Counters that update separately' while the text explains moving toward 'update together,' which may momentarily confuse readers; align headings with the learning step."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "excellent",
+              "topic": "Core concepts coverage",
+              "line": 0,
+              "description": "Implements the plan by touring core React concepts with accurate explanations and runnable examples (Sandpack blocks) that illustrate each point."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing quick-start environment steps",
+              "line": 0,
+              "description": "Lacks a minimal 'Run it now' path (e.g., online sandbox link or local setup with Vite/Next) and validation checkpoints; add numbered steps to create/run a project and expected output to satisfy quick-start needs."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Imprecise export default phrasing",
+              "line": 0,
+              "description": "Saying 'export default specifies the main component' is slightly misleading; suggest clarifying it as 'exports a default value from the module (commonly the primary component).'"
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Unused CSS class",
+              "line": 0,
+              "description": "The .large CSS class is defined but never used in examples; remove it or demonstrate its usage for consistency between code and styles."
+            },
+            {
+              "dimension": "consistency",
+              "level": "excellent",
+              "topic": "Terminology/style uniformity",
+              "line": 0,
+              "description": "Consistent capitalization and usage of terms (JSX, Hooks, props), uniform code style, and stable formatting across sections."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quick-start objective gaps",
+              "line": 0,
+              "description": "Purpose is to get users working in <30 minutes, but the doc lacks explicit prerequisites, setup path, and validation steps; add a short 'Start here' box with commands, run instructions, and 'You should see...' checks."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Engineer-focused examples",
+              "line": 0,
+              "description": "Code-first samples and practical snippets suit developers, but integration guidance with common toolchains (Vite, Next.js) is missing; include brief notes or links for project integration."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Beginner-friendly explanations with minor assumptions",
+              "line": 0,
+              "description": "Defines core concepts (components, props, state) plainly, but assumes familiarity with ES modules and build tooling; add a short primer or explicit links on import/export and JSX compilation."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-links",
+              "line": 0,
+              "description": "Section anchors and external references (MDN, API, Tutorial) aid navigation; consider a mini TOC and a prominent 'Try it now' link at the top for faster orientation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 14,
+              "column": 14,
+              "rule": "lint/style/useTemplate",
+              "severity": "warning",
+              "message": "Template literals are preferred over string concatenation.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 1,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable products is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 1,
+              "column": 8,
+              "rule": "lint/correctness/noUnusedImports",
+              "severity": "warning",
+              "message": "This import is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 27,
+          "ignoreCount": 0,
+          "errorCount": 3
+        }
+      },
+      {
+        "title": "Tutorial: Tic-Tac-Toe",
+        "description": "Build a tic-tac-toe game step by step to practice state management and component composition.",
+        "path": "/tutorial-tic-tac-toe",
+        "parentId": "/index",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Tone and clarity throughout",
+              "line": 0,
+              "description": "Language is polished, friendly, and precise; explains JSX, props, and state in plain terms and reinforces with examples. Action: Keep this tone and explicit definitions as a house style."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Progressive tutorial structure",
+              "line": 0,
+              "description": "Flows logically from setup to fundamentals, interaction, state lifting, winning logic, and time-travel; transitions and recaps maintain narrative continuity. Action: Preserve section scaffolding for future tutorials."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "excellent",
+              "topic": "End-to-end working example and code correctness",
+              "line": 0,
+              "description": "Provides fully copy-pasteable snippets and a complete working app; covers pitfalls (infinite re-render, immutability) with accurate reasoning. Action: Maintain runnable Sandpack blocks and error explanations."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Practical tooling coverage (DevTools)",
+              "line": 0,
+              "description": "Includes React DevTools usage and selection tooling, improving learners’ feedback loop. Action: Add 1–2 quick diagnostic tips (e.g., checking component props/state) for even more utility."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Local setup specificity",
+              "line": 0,
+              "description": "Local setup omits Node version guidance and expected dev server behavior/URL; beginners may stall. Action: Specify an LTS Node range (e.g., >=18), expected `npm start` URL (http://localhost:3000), and a one-line verify step."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and style uniformity",
+              "line": 0,
+              "description": "Consistent use of React terms (components, props, state), and naming conventions (onSomething/handleSomething). Action: Keep glossary consistency checks in proofreading."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Quote style inconsistency in code samples",
+              "line": 0,
+              "description": "Examples alternate between single and double quotes for strings ('X' vs \"X\"). Action: Standardize to one quote style across snippets to reduce noise for learners."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Component naming vs import alias explanation",
+              "line": 0,
+              "description": "After switching the default export to Game, `index.js` still imports it as `App`; valid for default exports but may confuse beginners. Action: Add a note clarifying that the import variable name for default exports is arbitrary."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quick-start goal vs comprehensive scope",
+              "line": 0,
+              "description": "Document aims to ‘get started quickly’ but includes deep dives (immutability, keys, DevTools, time travel) that extend time-to-first-success. Action: Add a brief Quick Start path (10–15 minutes) with links to optional deep dives."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer-friendly, code-first delivery",
+              "line": 0,
+              "description": "Copy-pasteable code, Sandpack embeds, and incremental refactors fit engineers’ workflows. Action: Add a short ‘Using in an existing project’ note to better support integration-minded developers."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "excellent",
+              "topic": "Beginner support",
+              "line": 0,
+              "description": "Assumes no prior React knowledge, defines terms, anticipates errors, and explains concepts with visuals and notes. Action: Keep introducing terms at first use with brief definitions."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Advanced concepts introduced rapidly",
+              "line": 0,
+              "description": "Closures, keys, spread syntax, and arrow functions appear with minimal ramp for total beginners. Action: Add brief ‘What this means’ callouts or link to JS primers adjacent to first usage."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors, section TOC, and cross-links",
+              "line": 0,
+              "description": "Early section links and anchor comments ease navigation; cross-links to related docs (‘Describing the UI’, `memo`) help exploration. Action: Add a ‘Back to top’ or persistent mini-TOC for long pages."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "External/relative link robustness",
+              "line": 0,
+              "description": "Some links are relative (site-dependent) and images are path-based; outside the docs site these may break. Action: Validate links in CI and provide fallbacks or context if viewed standalone."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Accessibility considerations",
+              "line": 0,
+              "description": "Buttons rely solely on visible text; no mention of keyboard focus order or ARIA. Action: Add a short note on button accessibility defaults and encourage testing keyboard navigation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.jsx",
+              "line": 1,
+              "column": 8,
+              "rule": "lint/correctness/noUnusedImports",
+              "severity": "warning",
+              "message": "This import is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.jsx",
+              "line": 2,
+              "column": 8,
+              "rule": "lint/correctness/noUnusedImports",
+              "severity": "warning",
+              "message": "This import is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.jsx",
+              "line": 5,
+              "column": 8,
+              "rule": "lint/correctness/noUnusedImports",
+              "severity": "warning",
+              "message": "This import is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.jsx",
+              "line": 1,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable squares is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.jsx",
+              "line": 2,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable nextSquares is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 5,
+              "column": 10,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function calculateWinner is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 1,
+              "column": 10,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function Board is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 1,
+              "column": 18,
+              "rule": "lint/correctness/noUnusedFunctionParameters",
+              "severity": "warning",
+              "message": "This parameter is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 1,
+              "column": 27,
+              "rule": "lint/correctness/noUnusedFunctionParameters",
+              "severity": "warning",
+              "message": "This parameter is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 1,
+              "column": 36,
+              "rule": "lint/correctness/noUnusedFunctionParameters",
+              "severity": "warning",
+              "message": "This parameter is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 2,
+              "column": 12,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function handleClick is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 2,
+              "column": 24,
+              "rule": "lint/correctness/noUnusedFunctionParameters",
+              "severity": "warning",
+              "message": "This parameter is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 83,
+          "ignoreCount": 2,
+          "errorCount": 4
+        }
+      },
+      {
+        "title": "Thinking in React",
+        "description": "Plan a UI by breaking it into components, modeling data flow, and implementing filtering.",
+        "path": "/thinking-in-react",
+        "parentId": "/index",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Clear, polished prose",
+              "line": 0,
+              "description": "Plain-language explanations with well-chosen terminology and friendly tone; definitions and callouts aid comprehension without jargon overload."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Stepwise flow structure",
+              "line": 0,
+              "description": "Logical five-step progression (mockup → components → static build → state → inverse data flow) with smooth transitions and no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "excellent",
+              "topic": "Implements plan end-to-end",
+              "line": 0,
+              "description": "Fully covers breaking UI into components, modeling one-way data flow, lifting state, and implementing filtering with copy-pasteable Sandpack examples."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Invalid JSON snippet",
+              "line": 0,
+              "description": "Code block tagged as json shows unquoted keys (actually JS object literal). This can mislead beginners. Fix by quoting keys or using a js code fence."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Form accessibility for text input",
+              "line": 0,
+              "description": "Search input lacks an associated label. Add a label with htmlFor/id or aria-label to model a11y best practices for beginners."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and naming",
+              "line": 0,
+              "description": "Component names and terms (props, state, one-way data flow) are used consistently throughout; minor mismatch is limited to the JSON/JS code fence labeling."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quick-start orientation",
+              "line": 0,
+              "description": "For a “get started in <30 minutes” goal, tutorial is conceptual and lacks install/run steps. Add a top “Quick start” box (e.g., npx create-next-app or npm create vite@latest; run dev) plus a ready StackBlitz link."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Integration persona needs",
+              "line": 0,
+              "description": "Engineers integrating into existing projects may need guidance on where to place components, how to import, and how to fetch data from an API. Add a short “Use in your project” section with an API fetch variant."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Beginner accommodation",
+              "line": 0,
+              "description": "Explains props vs state and one-way data flow with DeepDive/Pitfall callouts. Still uses JSX, hooks, and arrow functions without a brief primer; add a short preface or link to JSX/ES6 basics at the top."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-links",
+              "line": 0,
+              "description": "Clear section anchors and cross-links to Quick Start, Adding Interactivity, and reference pages enable navigation; diagrams and Sandpack segments are well-scoped."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Image alt text",
+              "line": 0,
+              "description": "Images lack alt attributes, reducing accessibility/navigation for screen reader users. Add descriptive alt text to mockup and outline images."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 12,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Installation",
+        "description": "Pick the right way to install React for new projects, existing stacks, or full-stack frameworks.",
+        "path": "/installation",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall prose",
+              "line": 0,
+              "description": "Clear, concise language and friendly tone make the page easy to read."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Grammar in 'Add React to an existing project'",
+              "line": 0,
+              "description": "Missing word: “If want to try…” should be “If you want to try…” to fix the grammatical error."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section sequencing",
+              "line": 0,
+              "description": "Logical progression from zero‑install try → new app → from scratch → integrate existing → note → next steps; transitions are implicit but coherent."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable example (Sandpack)",
+              "line": 0,
+              "description": "Runnable sandbox with a minimal Greeting component is copy‑paste ready and immediately demonstrates value."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Decision guidance missing",
+              "line": 0,
+              "description": "The plan calls for helping readers pick the right installation path; the page lists options but lacks a quick chooser/decision guide. Add a short “Choose your path” with criteria (e.g., new app with a framework, add to existing site, from scratch, try online)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Prerequisites checklist",
+              "line": 0,
+              "description": "No prerequisites summary for local setups (e.g., Node.js LTS, a package manager, editor). Add a brief checklist and commands to verify versions (node -v, npm -v)."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Headings and anchors",
+              "line": 0,
+              "description": "Uniform section formatting and explicit anchors (e.g., {/*try-react*/}) maintain consistent structure."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Link text punctuation",
+              "line": 0,
+              "description": "Some link captions include trailing periods inside the brackets (e.g., [CodePen.], [add React to an existing project.]); standardize punctuation placement for consistency."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Get started quickly",
+              "line": 0,
+              "description": "Zero‑install sandbox and downloadable HTML file support going from zero to running code in minutes; clear calls to action link to the next steps."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Engineer expectations (CLI)",
+              "line": 0,
+              "description": "Engineers expect copy‑paste CLI commands. Add quick-start commands for recommended frameworks (e.g., Next.js) and npm install react react-dom for integrating into existing projects."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Code-first orientation",
+              "line": 0,
+              "description": "Inline runnable code and a ready HTML download align with developers’ preference for hands-on examples."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner guidance on options",
+              "line": 0,
+              "description": "Beginners may not know what a “framework” is or when to choose each path. Add one-sentence definitions and selection tips in a beginner-friendly chooser."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Validation steps",
+              "line": 0,
+              "description": "Add explicit validation cues (e.g., “You should see ‘Hello, world’ in your browser”) and a note on how to open the HTML file to confirm success."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-links",
+              "line": 0,
+              "description": "Anchors are present and cross-links to learn pages and blog are clearly labeled, aiding navigation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 1,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Creating a React App",
+        "description": "Compare official React framework starters and choose the best template for your project.",
+        "path": "/creating-a-react-app",
+        "parentId": "/installation",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Polished, concise language with clear sentences and minimal fluff; terminology is generally well-chosen and flows naturally."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Page structure and flow",
+              "line": 0,
+              "description": "Logical progression from recommendation to options, then deep dive and scratch start; cross-links support the flow though transitions to selection criteria could be stronger."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing comparison/decision guidance",
+              "line": 0,
+              "description": "Plan calls for helping readers choose a template, but there’s no comparison table or criteria-based guidance (e.g., SSR needs, hosting, target platforms); add a brief 'How to choose' section."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Quickstart completeness",
+              "line": 0,
+              "description": "Scaffold commands are provided, but no prerequisites (Node version), run/verify steps (dev server command, URL to open), or expected output; add a 5–7 step quickstart checklist per framework."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Terminology accuracy: 'App Router bundler'",
+              "line": 0,
+              "description": "Phrase 'Next.js's App Router bundler' is inaccurate; replace with 'Next.js App Router' or 'Next.js framework' to avoid conflating framework and bundler."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Overbroad claim about servers",
+              "line": 0,
+              "description": "Header 'Full-stack frameworks do not require a server' can mislead beginners; clarify 'can be deployed to static hosting/CDN; SSR/server features are optional per route' and provide examples."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable scaffolding commands",
+              "line": 0,
+              "description": "Copy-pasteable npx commands for Next.js, React Router, and Expo offer clear starting actions."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Term usage consistency",
+              "line": 0,
+              "description": "'Bundler' vs 'framework' used inconsistently for Next.js App Router; standardize terminology across sections."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Link/domain and capitalization consistency",
+              "line": 0,
+              "description": "Vite linked as vite.dev while commonly referenced as vitejs.dev; headings mix Title Case ('Start From Scratch') with sentence case elsewhere—standardize."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "External term linking",
+              "line": 0,
+              "description": "CSR/SPA/SSG consistently link to MDN, maintaining uniform reference style."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Get started <30 minutes gaps",
+              "line": 0,
+              "description": "Lacks validation steps, screenshots/expected output, and troubleshooting notes that enable a 'zero to working' flow under 30 minutes."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Immediate calls-to-action",
+              "line": 0,
+              "description": "Each framework section includes a clear 'create-*' command, aligning with fast-start intent."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Code-first expectations",
+              "line": 0,
+              "description": "For engineers integrating quickly, the page needs runnable examples (e.g., add a route, simple data fetch) and dev commands beyond scaffolding."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner accommodation",
+              "line": 0,
+              "description": "Introduces jargon (CSR, SSG, CDN) without brief inline definitions and omits prerequisites (Node, package manager); add short glossaries and requirement checks."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Layered depth via DeepDive",
+              "line": 0,
+              "description": "Advanced Server Components/Suspense content is isolated as an optional deep dive, preserving core simplicity for beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-links",
+              "line": 0,
+              "description": "Section anchors and internal links (e.g., from-scratch guide) are present and intuitive, aiding navigation."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Potentially incorrect Vite URL",
+              "line": 0,
+              "description": "Verify Vite link (vite.dev vs vitejs.dev); update to the official domain to prevent 404s or confusion."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 2,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Build a React App from Scratch",
+        "description": "Assemble a custom React toolchain from bundler to dev server by hand.",
+        "path": "/build-a-react-app-from-scratch",
+        "parentId": "/installation",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose",
+              "line": 0,
+              "description": "Polished, fluent language throughout; terminology is clear and consistently used, making it easy to read."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "SPA grammar",
+              "line": 0,
+              "description": "Subject–verb agreement issue: 'Single-page apps (SPA) load a single HTML page and dynamically updates' should be 'update'; fix the verb form."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Extra spacing",
+              "line": 0,
+              "description": "Double space in 'JSX,  Babel/SWC'—normalize spacing to a single space for readability."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Step-based structure",
+              "line": 0,
+              "description": "Clear Step 1/Step 2 breakdown with topical subsections creates a mostly logical flow."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "Perspective shift",
+              "line": 0,
+              "description": "Shifts from building an app to building 'your framework' in multiple places; keep the narrative focused on app-building to maintain flow."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "Parcel path break",
+              "line": 0,
+              "description": "Parcel section installs a dev dependency without next steps (project scaffold/run/build), disrupting the linear progression."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "critical",
+              "topic": "No working example",
+              "line": 0,
+              "description": "Missing a minimal 'Hello World' (index.html and main.jsx) and run/build/preview commands; readers cannot get a running app from the guide. Add copy-paste code and exact commands."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Vite follow-up steps",
+              "line": 0,
+              "description": "After 'npm create vite@latest my-app', include 'cd my-app', 'npm install', 'npm run dev', and a browser verification step to deliver a working result."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Parcel scaffolding",
+              "line": 0,
+              "description": "Only shows 'npm install --save-dev parcel'. Provide minimal project files, scripts (package.json), and 'npx parcel index.html' to start a dev server."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Rsbuild usage",
+              "line": 0,
+              "description": "After 'npx create-rsbuild --template react', add how to start dev server ('npm run dev'), build, and expected scaffolded structure."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "SSG complexity claim",
+              "line": 0,
+              "description": "'SSG can be more complex to set up and maintain than server-side rendering' is likely inaccurate or context-dependent; revise with nuance or correct."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Prerequisites",
+              "line": 0,
+              "description": "No Node.js/npm prerequisites or checks; add supported versions and 'node -v'/'npm -v' verification to prevent setup failures."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Curated ecosystem picks",
+              "line": 0,
+              "description": "Concrete recommendations for routing and data fetching (React Router, TanStack Router, React Query/SWR/RTKQ) provide actionable next steps."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Plan mismatch",
+              "line": 0,
+              "description": "The plan states 'assemble a custom toolchain by hand,' but the doc relies on prebuilt tools without manual assembly guidance; acknowledge or align with the plan."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Audience voice",
+              "line": 0,
+              "description": "Reader is alternately addressed as app developer and framework author; standardize voice to app developer for this guide."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Capitalization",
+              "line": 0,
+              "description": "Mixed capitalization for 'server-side rendering' vs 'Streaming Server-side rendering'; standardize terms (e.g., 'Server-Side Rendering (SSR)')."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Spacing",
+              "line": 0,
+              "description": "Inconsistent spacing around commas in 'JSX,  Babel/SWC'; fix to match surrounding style."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Section formatting",
+              "line": 0,
+              "description": "Headings, anchors, and subsection formatting are uniform, improving consistency."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Quick start goal",
+              "line": 0,
+              "description": "Does not take a new user from zero to a running app in <30 minutes; lacks copy-paste code, exact commands, and a validation checklist."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Front-loaded deep dive",
+              "line": 0,
+              "description": "Early 'Consider using a framework' deep dive delays first success; move after the quick start or into an appendix."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Fast scaffolding commands",
+              "line": 0,
+              "description": "Single-line scaffolding for Vite/Rsbuild partially supports rapid setup."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Code-first expectation",
+              "line": 0,
+              "description": "Insufficient copy-paste snippets and configuration samples; add minimal component and index.html examples to suit engineers."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Persona drift",
+              "line": 0,
+              "description": "References to 'your framework' skew toward framework authors; tighten content to app developers integrating React."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Tool relevance",
+              "line": 0,
+              "description": "Recommends widely used tools (Vite, Parcel, Rsbuild) appropriate for engineering workflows."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Assumed knowledge",
+              "line": 0,
+              "description": "Assumes familiarity with npm scripts, dev servers, and bundlers; add short explanations and a 'What is a bundler?' sidebar."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Feature definitions",
+              "line": 0,
+              "description": "Provides concise definitions of SPA, SSR, SSG, and RSC, aiding newcomers."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Performance metrics",
+              "line": 0,
+              "description": "Introduces TTFB/FCP/LCP without definitions; add one-line explanations or links for beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-links",
+              "line": 0,
+              "description": "Anchors per section and multiple cross-links enable easier navigation."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Link whitespace",
+              "line": 0,
+              "description": "Leading space in the markdown link '[Vite's SSR guide]( https://vite.dev/guide/ssr)' may break rendering; remove the space."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Outdated URL",
+              "line": 0,
+              "description": "React Query link uses legacy domain; update to 'https://tanstack.com/query/latest'."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Parcel recipe anchor",
+              "line": 0,
+              "description": "'Parcel supports code splitting with React.lazy' link points to a likely missing anchor; prefer 'https://parceljs.org/features/code-splitting/'."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Add React to an Existing Project",
+        "description": "Introduce React incrementally into a legacy application without a full rewrite.",
+        "path": "/add-react-to-an-existing-project",
+        "parentId": "/installation",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Clear, concise language throughout",
+              "line": 0,
+              "description": "Polished, approachable tone with short sentences and plain language makes steps easy to follow."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Logical flow and explicit transitions",
+              "line": 0,
+              "description": "Two clear integration paths, then a linear Step 1/Step 2 with explicit instructions like 'Delete this code' ensure strong narrative flow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable guidance and working examples",
+              "line": 0,
+              "description": "Provides concrete steps, copy-pasteable code, and a validation check ('Hello, world!') covering both subroute and page-part integrations."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Project initialization prerequisites",
+              "line": 0,
+              "description": "Assumes a Node project exists; add a quick prerequisite box with 'node -v', 'npm -v', and 'npm init -y' to ensure beginners can run npm install successfully."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Vite setup specifics for React",
+              "line": 0,
+              "description": "Recommends Vite but omits exact commands/config. Add 'npm create vite@latest' with '--template react' or show installing '@vitejs/plugin-react' plus a minimal vite.config.js."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Babel JSX configuration example",
+              "line": 0,
+              "description": "Mentions Babel and React preset but lacks a minimal .babelrc example. Provide a short config using the automatic JSX runtime to prevent JSX errors for beginners."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Including built JS in server-rendered pages",
+              "line": 0,
+              "description": "Does not show how to reference the bundled output in HTML/templates (e.g., Rails/Django). Add a brief example of linking the Vite dev server and production asset."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Uniform style and formatting",
+              "line": 0,
+              "description": "Consistent sectioning, code fencing, link styling, and second-person instructional voice across the document."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Mismatched root element IDs in example",
+              "line": 0,
+              "description": "HTML shows <div id=\"root\"> but JS sets/uses 'app'. Align the IDs to avoid confusion for copy-paste readers."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Quick-start orientation",
+              "line": 0,
+              "description": "Focuses on essential steps and fast validation. Could be improved with a time estimate and a short 'checklist' at the top."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Code-first developer focus",
+              "line": 0,
+              "description": "Provides copy-paste snippets and relevant framework links. Adding one concrete Rails/Django insertion example would further match integrators' needs."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Jargon introduced without definitions",
+              "line": 0,
+              "description": "Terms like 'subroute', 'base path', 'proxy', 'JSX', and 'modules' are used without quick definitions. Add one-sentence explanations or tooltips for beginners."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Node.js installation and verification",
+              "line": 0,
+              "description": "States Node.js is required but lacks install/verify steps. Include link to LTS, plus 'node -v' and 'npm -v' checks to build confidence."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-links",
+              "line": 0,
+              "description": "Clear section anchors and relevant links to React, Next.js, Gatsby, Vite, and createRoot usage aid exploration."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Potentially outdated Next.js static export link",
+              "line": 0,
+              "description": "Link to 'advanced-features/static-html-export' may be outdated. Verify and update to the current Next.js static export docs or provide a stable redirecting URL."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 3,
+          "ignoreCount": 3,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Setup",
+        "description": "Set up your development environment with recommended editors, dependencies, and linting.",
+        "path": "/setup",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Concise, polished prose",
+              "line": 0,
+              "description": "Language is clear and fluent with no grammar/spelling issues; sentences are short and easy to scan."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Logical section order",
+              "line": 0,
+              "description": "Sections progress sensibly (editor → TypeScript → tools → compiler → next steps), but there’s no explicit sequence or dependency notes to guide a first-time setup."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "critical",
+              "topic": "Missing dependencies and linting setup",
+              "line": 0,
+              "description": "Does not cover installing prerequisites (Node.js), project creation, or setting up linting/formatting despite the plan calling for dependencies and linting."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Lack of step-by-step commands",
+              "line": 0,
+              "description": "No copy-paste commands or config snippets (e.g., npm init, Vite/Next template, ESLint/Prettier setup) to make the setup actionable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "No validation checks",
+              "line": 0,
+              "description": "Does not include a quick verification step (e.g., run dev server, confirm component renders, or lint passes) to ensure setup worked."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Link path formatting",
+              "line": 0,
+              "description": "React Developer Tools link uses a relative path (learn/react-developer-tools) while others are absolute (/learn/...); standardize to absolute to match the document’s pattern."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Link text style",
+              "line": 0,
+              "description": "Uses non-descriptive 'here' as link text for React Developer Tools, whereas other links are descriptive; standardize to descriptive link text."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Uniform structure and anchors",
+              "line": 0,
+              "description": "Headings and anchor comments are consistently formatted across sections, aiding structure and cross-referencing."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Fails 'get started in <30 minutes' goal",
+              "line": 0,
+              "description": "Provides link outs without a fast, linear checklist or commands to go from zero to a running app; lacks a compact path to a working example."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Not code-first for engineers",
+              "line": 0,
+              "description": "Engineers expect command snippets and configuration examples; content is link-heavy with no copy-paste artifacts."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Relevant tool coverage",
+              "line": 0,
+              "description": "Topics (editor, TypeScript, DevTools, compiler) are appropriate for developers integrating React into a project."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Assumes prior knowledge",
+              "line": 0,
+              "description": "No definitions or prerequisite checks for beginners (e.g., what Node/npm are, how to create a project, what 'compiler' means in React context)."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Optional vs required not clarified",
+              "line": 0,
+              "description": "Doesn’t distinguish which items are essential for first setup (editor + project + DevTools) and which are optional (e.g., React Compiler)."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Potentially broken relative link",
+              "line": 0,
+              "description": "React Developer Tools link uses relative path (learn/react-developer-tools); likely should be '/learn/react-developer-tools' to resolve correctly."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors for each section",
+              "line": 0,
+              "description": "Each section includes an explicit anchor, improving deep-linking and intra-site navigation."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Non-descriptive link text harms navigation",
+              "line": 0,
+              "description": "'here' as link text reduces accessibility and scannability; replace with the target page title ('Install React Developer Tools')."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Editor Setup",
+        "description": "Configure editor extensions, formatting, and linting for an efficient React workflow.",
+        "path": "/editor-setup",
+        "parentId": "/setup",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Clear, polished tone with concise explanations of linters and formatters; sentences read naturally."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Prettier explanation phrasing",
+              "line": 0,
+              "description": "Awkward phrase 'etc will also all be changed'—tighten to avoid redundancy (e.g., 'quotes and other style choices will match the configuration')."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section flow",
+              "line": 0,
+              "description": "Logical progression from choosing an editor to enabling linting and formatting, with consistent, non-contradictory guidance."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "ESLint setup completeness",
+              "line": 0,
+              "description": "ESLint section lacks copy-paste install commands and a minimal .eslintrc example; add npm/pnpm/yarn commands and a starter config to be immediately actionable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Prettier project configuration",
+              "line": 0,
+              "description": "Prettier section omits project-level installation and a .prettierrc example; include install command and a sample config plus a package.json 'format' script."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "VS Code default formatter",
+              "line": 0,
+              "description": "Format-on-save steps don’t set Prettier as the default formatter; add settings JSON snippet (editor.defaultFormatter) to prevent conflicts with other formatters."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Outdated React ESLint recommendation",
+              "line": 0,
+              "description": "Positioning eslint-config-react-app as the 'recommended configuration for React' is dated/CRA-specific; suggest a generic setup (eslint, eslint-plugin-react, eslint-plugin-react-hooks, eslint-config-prettier)."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Structure and anchors",
+              "line": 0,
+              "description": "Headings, anchor IDs, and list formatting are uniform and purposeful across sections."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Product naming",
+              "line": 0,
+              "description": "Inconsistent 'VS Code' vs 'VSCode'; standardize to 'VS Code' throughout."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Shortcut notation",
+              "line": 0,
+              "description": "Inconsistent keyboard shortcut styling ('Ctrl/Cmd+P' vs 'CTRL/CMD + SHIFT + P'); standardize case and spacing."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "OS naming",
+              "line": 0,
+              "description": "Uses 'Apple OS X'—update to 'macOS' to match current terminology and maintain consistency."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Focus on essentials",
+              "line": 0,
+              "description": "Centers on core tasks (linting, formatting) and avoids edge cases, supporting quick start objectives."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Validation steps",
+              "line": 0,
+              "description": "No end-to-end validation/checklist (e.g., trigger a lint error and see it in the editor, run 'prettier --check'); add a short 'Verify your setup' section to ensure users are working in <30 minutes."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer-oriented actions",
+              "line": 0,
+              "description": "Links to official extensions and actionable editor steps suit developers integrating the setup."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Code-first artifacts",
+              "line": 0,
+              "description": "Lacks copy-paste configuration snippets (.eslintrc, .prettierrc, settings.json); include these to match code-first expectations."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Beginner-friendly explanations",
+              "line": 0,
+              "description": "Defines what linters and formatters do in accessible terms appropriate for newcomers."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Assumed terminology",
+              "line": 0,
+              "description": "Mentions JSX/TypeScript and 'Command Palette' without brief definitions; add one-liners or links for total beginners."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Node installation guidance",
+              "line": 0,
+              "description": "Links to Node 'Current' download; for stability, beginners should be directed to the LTS version."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and external links",
+              "line": 0,
+              "description": "Section anchors are present, and external links cover key tools for quick access."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Reference source choice",
+              "line": 0,
+              "description": "Sublime syntax highlighting points to a StackOverflow answer; prefer official Sublime docs to reduce link rot and improve reliability."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Using TypeScript",
+        "description": "Integrate TypeScript with React components, tooling, and type-safe patterns.",
+        "path": "/typescript",
+        "parentId": "/setup",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Overall structure",
+              "line": 0,
+              "description": "Clear progression from installation to components, hooks, common types, and further learning creates a logical learning path."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-links",
+              "line": 0,
+              "description": "Section IDs and YouWillLearn links map to in-page anchors; cross-references to API pages aid navigation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Practical examples coverage",
+              "line": 0,
+              "description": "Multiple copy-paste-ready examples for components and core hooks (useState, useReducer, useContext) illustrate usage effectively."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Code-first orientation",
+              "line": 0,
+              "description": "Examples emphasize code and common patterns (event handlers, CSSProperties), matching developer integration needs."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and style",
+              "line": 0,
+              "description": "Consistent use of terms like JSX, props, interface/type across sections with uniform heading format."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "useMemo wording",
+              "line": 0,
+              "description": "“The useMemo Hooks will create/re-access a memorized value” is awkward and uses the wrong term; should be “useMemo Hook memoizes a value” and use “memoized,” not “memorized.”"
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "useCallback grammar",
+              "line": 0,
+              "description": "“The useCallback provide a stable reference” has subject–verb disagreement; should be “provides.”"
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "its vs it’s",
+              "line": 0,
+              "description": "“check for it's existence” should be “its existence.”"
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Hook(s) pluralization",
+              "line": 0,
+              "description": "Inconsistent singular/plural (e.g., “useMemo Hooks” vs. singular elsewhere). Standardize to “Hook” when referring to a specific API."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "critical",
+              "topic": "useContext Provider usage (ThemeContext)",
+              "line": 0,
+              "description": "Examples render the context as <ThemeContext value={theme}> instead of <ThemeContext.Provider value={theme}>. This will not work and will confuse readers. Replace with the .Provider component."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "critical",
+              "topic": "useContext Provider usage (ComplexObject)",
+              "line": 0,
+              "description": "The second context example also uses <Context value={object}> instead of <Context.Provider value={object}>. Correct to <Context.Provider value={object}>."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing TypeScript installation/init",
+              "line": 0,
+              "description": "“Adding TypeScript to an existing React project” installs @types packages but omits installing TypeScript itself and initializing tsconfig. Add: npm i -D typescript and npx tsc --init (or equivalent)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "tsconfig jsx recommendation",
+              "line": 0,
+              "description": "Recommending jsx: \"preserve\" as the default may be suboptimal for modern React (17+). Suggest \"react-jsx\"/\"react-jsxdev\" per current TS guidance."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Sandpack hidden JS export",
+              "line": 0,
+              "description": "Hidden file shows `export default App = AppTSX;`, which is nonstandard/invalid in typical JS. Prefer `export default AppTSX;` or `const App = AppTSX; export default App;`"
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "useCallback strict-mode claim",
+              "line": 0,
+              "description": "“In strict mode useCallback requires adding types for the parameters” overstates the need; parameters are often inferred from the handler prop type. Clarify when explicit annotation is necessary."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Children typing limitation claim",
+              "line": 0,
+              "description": "“you cannot…children are a certain type of JSX elements” is too absolute. You can approximate with ReactElement<'li'> or ReactElement<typeof Component>, though with limitations. Rephrase to reflect nuance."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Using any in RequestState",
+              "line": 0,
+              "description": "`data: any` in the success state undermines type safety. Prefer a generic RequestState<T> with `data: T` or a concrete type."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Quickstart gap",
+              "line": 0,
+              "description": "Missing a true <30-min quickstart. Add a linear, copy-paste path (e.g., create-vite --template react-ts or create-next-app with TS), install steps, tsconfig init, sample component, and run/verify instructions."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner readiness",
+              "line": 0,
+              "description": "Assumes prior React/TS knowledge. Add basic definitions, how to create tsconfig, where to put .tsx files, how to run the type checker and app, and brief explanations of JSX, props, and interfaces."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Potentially outdated external link (Remix)",
+              "line": 0,
+              "description": "Remix link is pinned to /en/1.19.2/… and may be outdated. Point to the canonical, version-agnostic docs URL to avoid 404/obsolete guidance."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.tsx",
+              "line": 9,
+              "column": 17,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable setTheme is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.ts",
+              "line": 1,
+              "column": 11,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This interface ModalRendererProps is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.ts",
+              "line": 1,
+              "column": 11,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This interface ModalRendererProps is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.ts",
+              "line": 1,
+              "column": 11,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This interface MyComponentProps is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 22,
+          "ignoreCount": 0,
+          "errorCount": 4
+        }
+      },
+      {
+        "title": "React Developer Tools",
+        "description": "Inspect components, state, and performance using the React DevTools browser extension.",
+        "path": "/react-developer-tools",
+        "parentId": "/setup",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall language clarity",
+              "line": 0,
+              "description": "Text is concise and grammatically sound; instructions are easy to follow with minimal verbosity."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Terminal phrasing",
+              "line": 0,
+              "description": "Awkward phrasing: “Next open the developer tools from the terminal:”. Prefer “In your terminal, run: react-devtools” for clarity."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Ambiguous reference",
+              "line": 0,
+              "description": "“Reload your website in the browser now to view it in developer tools” is vague; specify “in the React DevTools window” to avoid confusion."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section ordering and flow",
+              "line": 0,
+              "description": "Logical progression from browser extensions to other browsers to mobile; clear cross-reference back to the Safari section for RN <0.76."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Mismatch with content plan",
+              "line": 0,
+              "description": "Plan mentions inspecting components, state, and performance, but the doc only covers installation; add a brief how-to for Components and Profiler panels."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Production safety note",
+              "line": 0,
+              "description": "The localhost:8097 script injection lacks a warning to remove/guard it in production; add a dev-only note or conditional include."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable install steps",
+              "line": 0,
+              "description": "Provides direct install links, commands, and a simple connection workflow; immediately usable across major browsers and RN."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Naming and casing",
+              "line": 0,
+              "description": "Inconsistent terms: “React Developer Tools” vs “React DevTools”; “Npm” should be “npm”. Standardize terminology and casing."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Quick-start effectiveness",
+              "line": 0,
+              "description": "Delivers fast path to installation with copy-paste commands and a simple validation cue (Components/Profiler tabs appear)."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer-focused presentation",
+              "line": 0,
+              "description": "Code-first snippets (npm/yarn, script tag) and minimal narrative suit developers integrating tooling."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Accessing DevTools UI",
+              "line": 0,
+              "description": "Assumes beginners know how to open browser DevTools and find the React panels; add explicit steps (e.g., F12/⌥⌘I, select React tab)."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Concept scaffolding",
+              "line": 0,
+              "description": "Mentions components/props/state without brief inline definitions; add one-sentence explanations or callouts for beginners (links alone may not suffice)."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Links and anchors",
+              "line": 0,
+              "description": "Extension links, npm package link, RN docs, and internal anchors work together; cross-reference to Safari section is clear."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Troubleshooting path",
+              "line": 0,
+              "description": "No guidance if the React tab doesn’t appear; add a short troubleshooting section/link (e.g., confirm site uses React, disable ad blockers, refresh)."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 2,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "React Compiler",
+        "description": "Learn what the React Compiler does, how it optimizes rendering, and when to adopt it.",
+        "path": "/react-compiler-index",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall phrasing",
+              "line": 0,
+              "description": "Clear, concise sentences with correct grammar and consistent terminology; easy to scan."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section sequencing",
+              "line": 0,
+              "description": "Logical order (Introduction → Installation → Adoption → Debugging → Reference), but lacks brief transitions to guide beginners between sections; add 1–2 sentence intros per section."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "critical",
+              "topic": "Actionable guidance",
+              "line": 0,
+              "description": "No concrete steps, code snippets, or explanations of what the compiler does or how it optimizes rendering; add a short explainer, a minimal example (before/after manual memoization vs compiler), and clear enablement steps."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Get started in <30 minutes",
+              "line": 0,
+              "description": "Does not provide a Quickstart path with prerequisites, install/enable steps, or a verification step; add copy-paste commands (npm/yarn/pnpm), configuration for common toolchains, and a run/test checklist to confirm it works."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Engineers integrating a tool",
+              "line": 0,
+              "description": "No code-first artifacts (config snippets, sample component, commands); include example configs (Babel/Vite/Next), minimal repo structure, and a small component to exercise the compiler."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner assumptions",
+              "line": 0,
+              "description": "Assumes understanding of terms like memoization, useMemo/useCallback, React.memo; add definitions, why memoization matters, prerequisites (Node/React versions), and a gentle overview before linking out."
+            },
+            {
+              "dimension": "consistency",
+              "level": "excellent",
+              "topic": "Style and formatting",
+              "line": 0,
+              "description": "Uniform heading style, anchor syntax, and link formatting across sections; consistent tone."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-link structure",
+              "line": 0,
+              "description": "Each section links to a dedicated page with clear labels; add a prominent 'Start here' CTA and a lightweight TOC to improve first-click clarity for newcomers."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Version compatibility surfaced early",
+              "line": 0,
+              "description": "React version compatibility is only mentioned via a reference link; surface basic compatibility and prerequisites on the landing page for faster go/no-go decisions."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Introduction",
+        "description": "Get an overview of the compiler's architecture, goals, and compatibility considerations.",
+        "path": "react-compiler/introduction",
+        "parentId": "/react-compiler-index",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Polished, engaging language with clear explanations and consistent terminology (e.g., memoization, re-render). No grammar/spelling issues. Keep this tone."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Logical structure and flow",
+              "line": 0,
+              "description": "Strong progression: motivation → before/after example → deep dive → adoption/safety → tooling → manual memoization guidance → next steps/resources. Transitions are explicit and non-contradictory."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage vs. plan (architecture, goals, compatibility)",
+              "line": 0,
+              "description": "Effectively explains goals and compatibility (build tools, version support links) with actionable examples and playground links; however, architecture is only lightly touched (Babel wrapper mention). Add a brief high-level architecture diagram/outline to fully meet the plan."
+            },
+            {
+              "dimension": "consistency",
+              "level": "excellent",
+              "topic": "Terminology and formatting",
+              "line": 0,
+              "description": "Uniform use of headings, callouts (<Note>, <DeepDive>), code fences, and consistent naming (React Compiler, memoization). Cross-references and section anchors follow a consistent style."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Get started quickly (<30 minutes)",
+              "line": 0,
+              "description": "Intro focuses on what/why, not a hands-on path. Lacks an inline Quickstart with prerequisites, install commands, one minimal config snippet per common tool, and a verify step. Add a 5–8 step Quickstart section to achieve the stated purpose."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Developers integrating product/API",
+              "line": 0,
+              "description": "Audience expects copy-paste config. The doc links to Installation but does not show immediate, in-page config snippets or minimal examples for Babel/Vite/Next.js/Metro. Include short per-tool snippets and a minimal sample component to integrate quickly."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Total beginner needs",
+              "line": 0,
+              "description": "Uses terms (memoization, re-render, hooks, Babel/swc/oxc) without brief definitions. Provide a short glossary or inline one-liners and an optional ‘Deep dive’ toggle to keep beginners oriented while not slowing advanced readers."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-links",
+              "line": 0,
+              "description": "Section anchors are present; clear CTAs to Installation, Debugging, and Playground examples. Add an explicit ‘Quickstart’ anchor and a small TOC at top to further streamline first-time adoption."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 5,
+              "column": 10,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function TableContainer is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 7,
+              "column": 9,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable data is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 5,
+          "ignoreCount": 0,
+          "errorCount": 1
+        }
+      },
+      {
+        "title": "Installation",
+        "description": "Install the compiler in supported frameworks and configure build tooling requirements.",
+        "path": "/react-compiler-installation",
+        "parentId": "/react-compiler-index",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Polished, concise prose",
+              "line": 0,
+              "description": "Text is clear and fluent; sentences are concise; code comments are brief and helpful; terminology is used consistently."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Logical section flow",
+              "line": 0,
+              "description": "Progression from prerequisites → installation → setup by tool → ESLint → verification → troubleshooting → next steps is orderly and easy to follow."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "React Router config placeholder",
+              "line": 0,
+              "description": "Defines ReactCompilerConfig = { /* ... */ } without stating it’s optional or linking to config docs; may imply configuration is required. Add note that defaults work and link to options."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Multi-tool coverage and actionable steps",
+              "line": 0,
+              "description": "Provides copy‑paste install and config for Babel, Vite, and React Router; links out for Next.js, Expo, Metro, Rspack, Rsbuild; includes verification and troubleshooting steps."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "ESLint install package managers",
+              "line": 0,
+              "description": "ESLint section only shows npm; add yarn and pnpm equivalents to match earlier install coverage and improve copy‑paste readiness."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Plugin ordering guidance for Vite",
+              "line": 0,
+              "description": "States compiler must run first, but Vite examples don’t explain ensuring first position when combining with other Babel plugins. Add a note or example showing ordering."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Dev dependency flag mismatch",
+              "line": 0,
+              "description": "React Router install command omits -D (npm install vite-plugin-babel) whereas other install commands use -D. Standardize to devDependency."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "TerminalBlock formatting variance",
+              "line": 0,
+              "description": "React Router install uses {`npm install vite-plugin-babel`} while other TerminalBlocks are plain. Use a consistent style for command blocks."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Quick start emphasis",
+              "line": 0,
+              "description": "Focuses on essential steps and provides concrete validation (DevTools badge and build output) that help users get running fast."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "No from‑scratch path",
+              "line": 0,
+              "description": "Lacks a minimal ‘create a new app and enable compiler’ quickstart or sample repo, which can hinder zero‑to‑working in <30 minutes for newcomers."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Code‑first integration",
+              "line": 0,
+              "description": "Configuration snippets are copy‑paste ready and oriented to engineers integrating into existing projects; external framework docs are sensibly linked."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Unexplained core terms",
+              "line": 0,
+              "description": "Uses terms like Babel, plugin pipeline, devDependency, RC without brief definitions or links. Add short tooltips or links for beginners."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Prerequisite checklist gaps",
+              "line": 0,
+              "description": "Prereqs don’t confirm having a React app, Node.js version, or package manager setup; add a short checklist and links to creating a new app (e.g., Vite or Next.js)."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross‑references",
+              "line": 0,
+              "description": "Section anchors are present; links to compatibility, configuration, framework docs, and debugging aid navigation and discovery."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 1,
+              "column": 10,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function ProblematicComponent is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 6,
+          "ignoreCount": 0,
+          "errorCount": 1
+        }
+      },
+      {
+        "title": "Incremental Adoption",
+        "description": "Adopt the compiler gradually by gating coverage, monitoring output, and rolling back safely.",
+        "path": "/react-compiler-incremental-adoption",
+        "parentId": "/react-compiler-index",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Writing is clear, polished, and concise; terminology like “Babel overrides,” “gating,” and directives is used consistently and naturally."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Structure and promise-delivery",
+              "line": 0,
+              "description": "Logical flow from motivation to approaches, configs, and troubleshooting; however, 'Monitoring your adoption progress' is promised in YouWillLearn but no dedicated section exists."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable strategies and examples",
+              "line": 0,
+              "description": "Provides three incremental strategies (overrides, annotation mode, gating) with copy-paste Babel configs and directive examples that are immediately usable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing installation and prerequisites",
+              "line": 0,
+              "description": "No install steps for babel-plugin-react-compiler or prerequisites check; add npm/yarn/pnpm commands and a quick check to confirm Babel is in the toolchain."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "'use no memo' directive coverage",
+              "line": 0,
+              "description": "Directive is mentioned in goals and troubleshooting but lacks a dedicated explanation and code example; include a short snippet showing how to exclude a component/hook."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Monitoring adoption progress",
+              "line": 0,
+              "description": "No guidance on measuring impact (e.g., build logs, compile coverage, render counts, performance metrics, A/B results); add a quick checklist and example instrumentation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Rollback and safety",
+              "line": 0,
+              "description": "Rollback is only implied via gating and exclusion; add explicit steps to disable compilation (e.g., remove plugin, set gate to false by default, env switch) and validation steps."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting",
+              "line": 0,
+              "description": "Terminology, capitalization, and code formatting are consistent; section anchors match headings."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Annotation mode bullet phrasing",
+              "line": 0,
+              "description": "List says 'Add \"use memo\" to every custom hook' without the 'you want optimized' qualifier used for components; rephrase for consistency and accuracy."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Get started quickly (<30 minutes)",
+              "line": 0,
+              "description": "Document focuses on rollout strategies rather than a zero-to-working quickstart; lacks linear setup steps, install commands, and a validation checklist to achieve working output fast."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers integrating the product",
+              "line": 0,
+              "description": "Code-first orientation with concrete Babel configurations suits engineers; minor gaps remain for those unfamiliar with build tooling conventions."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner assumptions",
+              "line": 0,
+              "description": "Assumes knowledge of Babel, feature flags, and React rules; add brief definitions, prerequisite checks, and step-by-step guidance to match a total beginner."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-links",
+              "line": 0,
+              "description": "Section IDs are present and cross-links to configuration/debugging exist; however, items listed in YouWillLearn are not all mapped to sections, reducing navigational predictability."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 7,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Debugging and Troubleshooting",
+        "description": "Diagnose compiler issues, interpret diagnostics, and apply recommended fixes.",
+        "path": "/react-compiler-debugging",
+        "parentId": "/react-compiler-index",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language clarity",
+              "line": 0,
+              "description": "Concise, plain English with clean sentences and consistent terminology; no grammatical errors impede reading."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Flow and section ordering",
+              "line": 0,
+              "description": "Logical progression from behavior overview → error types → breaking patterns → workflow → bug reporting → next steps; transitions are clear and non-contradictory."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable debugging workflow",
+              "line": 0,
+              "description": "Provides clear steps to isolate issues (\"use no memo\"), guidance to remove manual memoization, and a checklist for filing compiler bugs—practical and usable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Diagnostics and examples",
+              "line": 0,
+              "description": "Lacks concrete compiler/runtime diagnostic examples (e.g., sample error messages, common symptoms mapped to causes) and a quick checklist; add brief examples and a symptom→cause table to speed triage."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Style and formatting uniformity",
+              "line": 0,
+              "description": "Headings, anchors, code fences, list formatting, and capitalization are consistently applied."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Terminology labels",
+              "line": 0,
+              "description": "Uses both \"Compiler Errors vs Runtime Issues\" and later \"Compiler Build Errors\"—standardize section titles (e.g., \"Compiler errors\" across both) to avoid confusion."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-links",
+              "line": 0,
+              "description": "Every major section has an anchor; includes relevant links to Rules of React, incremental adoption, and GitHub issue template."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing key references",
+              "line": 0,
+              "description": "Mentions ESLint rule, the \"use no memo\" directive, and the React DevTools badge without links; add links to the ESLint rule docs, directive reference, and DevTools installation/usage."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Get started quickly purpose",
+              "line": 0,
+              "description": "Document is a troubleshooting guide, not a quickstart; lacks setup steps, validation checks, or a working example to get a new user running in <30 minutes."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer persona fit",
+              "line": 0,
+              "description": "Code-first snippet, checklists, and bug report requirements suit engineers integrating the tool, with a practical, technical tone."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner assumptions",
+              "line": 0,
+              "description": "Assumes prior knowledge of React concepts (effects, dependency arrays, referential equality, memoization, ESLint, DevTools). Add brief definitions, prerequisites, and links or a glossary to support total beginners."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 1,
+              "column": 10,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function ProblematicComponent is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 1,
+          "ignoreCount": 0,
+          "errorCount": 1
+        }
+      }
+    ]
+  }
+}

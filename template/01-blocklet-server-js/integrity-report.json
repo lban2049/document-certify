@@ -1,0 +1,2649 @@
+{
+  "documentInfo": {
+    "projectName": "Blocklet Server JS",
+    "projectDesc": "A client library designed for developers to connect web applications to the Blocklet Server. This library facilitates reading and writing data on Blocklet Server using GraphQL.",
+    "projectLogo": "https://www.arcblock.io/image-bin/uploads/c8e631d5f9f026de18ede9df69bf6a21.svg",
+    "documentPurpose": [
+      "findAnswers"
+    ],
+    "targetAudienceTypes": [
+      "developers",
+      "supportTeams",
+      "devops"
+    ],
+    "readerKnowledgeLevel": "Reader Knowledge Level - Is a total beginner, starting from scratch : New to this domain/technology entirely \nContent: Define terms, explain concepts, assume nothing.\nStructure: Linear progression, prerequisite checks.\nTone: Patient, educational, confidence-building.",
+    "documentationDepth": "balancedCoverage",
+    "targetAudience": "Developers integrating your product/API, Support teams, DevOps / SRE / Infrastructure teams"
+  },
+  "metadata": {
+    "version": "0.1.0",
+    "generatedBy": "AIGNE Doc Smith",
+    "generatedAt": "2025-10-11T04:33:55.953Z",
+    "documentCount": 20
+  },
+  "structureEvaluation": {
+    "type": "document-structure",
+    "results": {
+      "baseline": 80,
+      "details": [
+        {
+          "dimension": "purposeCoverage",
+          "level": "good",
+          "topic": "Find answers fast - API Reference backbone",
+          "description": "API Reference (/api-reference) with clear subtrees for Queries, Mutations, and Types organized by domain enables quick lookup and scanning for answers.",
+          "line": 0
+        },
+        {
+          "dimension": "purposeCoverage",
+          "level": "good",
+          "topic": "Find answers fast - Onboarding to first call",
+          "description": "Getting Started (/getting-started) promises install + first API call, giving users a rapid path to validate connectivity and move straight to references.",
+          "line": 0
+        },
+        {
+          "dimension": "purposeCoverage",
+          "level": "minor",
+          "topic": "Find answers fast - Missing per-operation examples",
+          "description": "Query/Mutation topic pages state parameters/return types but do not indicate code examples/snippets, reducing copy-paste speed for answers.",
+          "line": 0
+        },
+        {
+          "dimension": "purposeCoverage",
+          "level": "minor",
+          "topic": "Find answers fast - Search aids/index absent",
+          "description": "No index/glossary, tagging, or search tips module to accelerate discovery across many GraphQL operations and types.",
+          "line": 0
+        },
+        {
+          "dimension": "purposeCoverage",
+          "level": "minor",
+          "topic": "Find answers fast - Error catalog missing",
+          "description": "No central error/diagnostics page to map GraphQL errors to causes and fixes, slowing quick resolution.",
+          "line": 0
+        },
+        {
+          "dimension": "purposeCoverage",
+          "level": "good",
+          "topic": "Find answers fast - Types centralization",
+          "description": "Types (/api-reference/types) consolidates schema details in one place, aiding rapid reference for fields and enums.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "good",
+          "topic": "Developers integrating - Clear path",
+          "description": "Getting Started, Authentication, and API Reference together form a sensible developer entry path with minimal narrative overhead.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "minor",
+          "topic": "Developers integrating - SDK usage gaps",
+          "description": "No dedicated SDK/Client Reference for @blocklet/server-js (initialization, configuration, retries, timeouts), making integration less copy-paste friendly.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "minor",
+          "topic": "Developers integrating - Missing code snippets",
+          "description": "Per-page language-specific examples (Node.js/browser) are not called out on Queries/Mutations pages, reducing code-first usability.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "minor",
+          "topic": "Support teams - Troubleshooting hub missing",
+          "description": "Only Debugging exists (/advanced-usage/debugging); lacks role-focused Troubleshooting, FAQ, and common-issues entries that support staff rely on.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "minor",
+          "topic": "Support teams - Escalation/diagnostics flows",
+          "description": "No escalation paths, triage checklists, or reproduction/log-collection playbooks for support workflows.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "minor",
+          "topic": "Support teams - Error/known issues index",
+          "description": "No error message index, known issues, or outage playbook to speed support resolutions.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "good",
+          "topic": "DevOps/SRE - Operational API coverage",
+          "description": "Queries/Mutations for Node & Blocklet Management and Data & Operations provide handles for lifecycle, backups, and logs.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "minor",
+          "topic": "DevOps/SRE - Deployment/monitoring docs",
+          "description": "No deployment topology, monitoring/alerting integration, or scaling guidance for production operations.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "minor",
+          "topic": "DevOps/SRE - Runbooks and recovery",
+          "description": "No stepwise runbooks for backup/restore, disaster recovery, or safe upgrade/rollback procedures.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "Structural hierarchy clarity",
+          "description": "Top-level sections (Overview, Getting Started, Authentication, API Reference, Advanced Usage) and nested domain pages provide predictable navigation.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "GraphQL taxonomy separation",
+          "description": "Separating Queries, Mutations, and Types improves orientation and scannability for schema-first users.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "Advanced topics included",
+          "description": "Advanced Usage with Raw Queries & Subscriptions and Debugging offers deeper control and troubleshooting pathways.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "Domain coverage breadth",
+          "description": "API subdomains (Node/Blocklet, User/Access, Networking/Services, Data/Ops, Publishing/Projects) cover most feature areas.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Examples depth mismatch",
+          "description": "Balanced coverage requested includes practical examples; reference sections do not signal examples per operation.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "SDK Client reference missing",
+          "description": "No page enumerates the @blocklet/server-js client API surface (methods, options), reducing structural completeness for the library itself.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Subscriptions placement inconsistency",
+          "description": "Subscriptions appear only under Advanced Usage (/advanced-usage/raw-queries) rather than also in API Reference; cross-links are not indicated.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Error handling and retries",
+          "description": "No centralized guidance on error types, retry/backoff, timeouts, or rate-limit strategies consistent with the client and GraphQL behavior.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Pagination and filtering",
+          "description": "List-query pagination, filtering, and sorting conventions are not documented, reducing practical completeness.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Versioning and changelog",
+          "description": "No changelog/versioning policy for Blocklet Server and @blocklet/server-js, which hampers upgrade safety and compatibility checks.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Environment/configuration",
+          "description": "Missing page for environment variables, endpoints, auth scopes, proxies, TLS/SSL, and timeouts that affect real deployments.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Testing and sandbox tooling",
+          "description": "No guidance for using schema introspection, GraphQL Playground, mocks, or local test setups to validate requests safely.",
+          "line": 0
+        }
+      ]
+    }
+  },
+  "documentEvaluations": {
+    "type": "document-content",
+    "results": [
+      {
+        "title": "Overview",
+        "description": "Provides a high-level introduction to the @blocklet/server-js library (Blocklet Server Client), its purpose in connecting applications to Blocklet Server, and its key features.",
+        "path": "/overview",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Polished, clear, and professional language throughout; terminology is natural and consistent with no evident typos."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Page structure and flow",
+              "line": 0,
+              "description": "Logical progression from overview to architecture diagram, key features, and clear next steps; transitions are smooth and non-contradictory."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "excellent",
+              "topic": "Plan fulfillment",
+              "line": 0,
+              "description": "Fully implements the stated plan by delivering a high-level introduction, purpose of the library, and key features; D2 diagram adds actionable understanding of request flow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Claims of full coverage and strong typing",
+              "line": 0,
+              "description": "Feature card claims 'Full API Coverage' and 'strongly-typed methods' without version scope or proof. Add a compatibility/coverage matrix, TypeScript typings note, and version caveats to ensure accuracy."
+            },
+            {
+              "dimension": "consistency",
+              "level": "excellent",
+              "topic": "Terminology and formatting",
+              "line": 0,
+              "description": "Terms like 'Blocklet Server', 'GraphQL API', 'client', and structure (headings, x-cards) are used uniformly; translations mirror the English structure closely."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Find-answers-fast reference purpose",
+              "line": 0,
+              "description": "Selected purpose emphasizes comprehensive, searchable reference and examples; this page is an overview without API method listings, code snippets, or quick-reference tables. Add summary method tables and inline example calls to better serve rapid lookup."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Developer/Support/DevOps targeting",
+              "line": 0,
+              "description": "Developers lack copy-paste Node/browser init snippets and a first query example; Support/DevOps see no troubleshooting or operational notes. Include minimal code samples and links to troubleshooting/operations to address these personas."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner suitability",
+              "line": 0,
+              "description": "Assumes familiarity with Blocklet and GraphQL; no definitions or prerequisites. Add brief definitions, a prerequisites box (Node version, package manager, Blocklet Server URL), and links to intro materials for beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and CTAs",
+              "line": 0,
+              "description": "Clear CTAs to Getting Started, API Reference, and Authentication; sections are scannable. Consider adding a local TOC/anchors and ensuring links are indexable for better searchability."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Relative link risk",
+              "line": 0,
+              "description": "Relative link './authentication.md' may break depending on site routing. Prefer site-absolute paths (e.g., '/authentication') or verified relative paths to avoid 404s."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Getting Started",
+        "description": "A step-by-step guide to installing the Blocklet Server Client and making your first API call to the Blocklet Server.",
+        "path": "/getting-started",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language quality",
+              "line": 0,
+              "description": "English text is polished, concise, and fluent; terminology is consistent and code-first, enabling easy copy-paste usage."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Document flow",
+              "line": 0,
+              "description": "Logical progression from Installation → Usage (Node/Browser) → First API Call → Next Steps with clear transitions and no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage vs plan",
+              "line": 0,
+              "description": "Delivers the step-by-step plan: install, instantiate client, run first API call, includes sample response and basic error handling. Improve by adding prerequisites (Node.js version, package manager requirement), how to find/start a Blocklet Server, and how to locate the GraphQL endpoint."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and style",
+              "line": 0,
+              "description": "Naming is mostly consistent (client/@blocklet/server-js/Blocklet Server Client). Minor style variations exist but do not impede understanding. Consider standardizing on one product name and aligning section headings and captions."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence annotations",
+              "line": 0,
+              "description": "Nonstandard code fence labels like \"```javascript Node.js Example icon=...\" and localized labels (e.g., \"```json 回應\") may break syntax highlighting or tooling. Use standard language tags (```javascript, ```json) and move titles/icons to adjacent markup."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Find-answers-fast reference purpose",
+              "line": 0,
+              "description": "User-selected purpose expects a comprehensive, searchable API/reference. This page is a getting-started guide and lacks method index, parameter tables, and cross-links to full API docs. Add a quick-reference section and link to the complete SDK API surface."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers integrating the SDK",
+              "line": 0,
+              "description": "Code-first examples for Node and browser are copy-paste ready and suit engineers. To better support Support/DevOps audiences, add troubleshooting (common errors, connectivity) and environment checks as separate sections."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner prerequisites and concepts",
+              "line": 0,
+              "description": "Assumes familiarity with GraphQL and where to find the Blocklet Server endpoint. Add a short glossary, prerequisite checks (install Node, verify server running), and a step to discover/verify the '/api' endpoint."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Cross-links and anchors",
+              "line": 0,
+              "description": "Only the Authentication link is present. Add links to Blocklet Server installation, endpoint discovery docs, and full SDK API reference; ensure anchors for each section for quick navigation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 5,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable client is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 5,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable client is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 7,
+          "ignoreCount": 0,
+          "errorCount": 2
+        }
+      },
+      {
+        "title": "Authentication",
+        "description": "Explains how to authenticate requests using auth tokens or access keys for both Node.js and browser environments.",
+        "path": "/authentication",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Clear, concise, and fluent technical language with straightforward sentences and minimal jargon; code comments aid comprehension."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from overview to two concrete methods, reinforced by a flow diagram and a closing call-to-action."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of both auth strategies",
+              "line": 0,
+              "description": "Accurately demonstrates Auth Token and Access Key usage with copy-paste-ready SDK snippets and explains headers at a high level."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "How to obtain credentials",
+              "line": 0,
+              "description": "Lacks steps/links for obtaining Auth Tokens and creating Access Keys in Blocklet Server (UI/CLI). Add procedures or cross-links to issuance/management docs."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Runtime constraints for native client",
+              "line": 0,
+              "description": "Does not explicitly warn that '@blocklet/server-js/native' is Node-only and should not be bundled in browsers. Add a prominent note and runtime check guidance."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Security best practices",
+              "line": 0,
+              "description": "Secrets are hardcoded in examples. Provide env var patterns, rotation guidance, least-privilege recommendations, and a reminder to use HTTPS."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Troubleshooting and errors",
+              "line": 0,
+              "description": "No guidance on common failures (401/403, expired token, clock skew for TOTP/sha256, missing headers). Add error samples and resolution steps."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Section formatting and code style",
+              "line": 0,
+              "description": "Headings, code fences, and narrative style are uniform; SDK import/usage patterns are consistent across sections."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Capitalization of key terms",
+              "line": 0,
+              "description": "Inconsistent casing for 'Auth Token'/'auth token' and 'Access Key'/'access key' across text/diagram. Standardize terminology."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Transport terminology",
+              "line": 0,
+              "description": "Only the Auth Token section mentions 'GraphQL requests' while Access Key section says 'API calls'. Align phrasing or clarify transport layer applies to both."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Field type spec for 'type'",
+              "line": 0,
+              "description": "x-field shows data-type 'any' while the values are strings from a known set. Change data-type to 'string' and list allowed enum values."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Multilingual alignment",
+              "line": 0,
+              "description": "JA/zh/zh-TW translations closely mirror source content and preserve technical meaning with only minor stylistic differences."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find-answers-fast intent",
+              "line": 0,
+              "description": "Focused, code-first examples and a direct CTA support quick task completion; content is searchable and action-oriented."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quick-reference aids",
+              "line": 0,
+              "description": "No compact table for headers/fields or curl example. Add a summary matrix and raw HTTP/curl snippets for faster scanning and copy-paste."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers integrating the SDK",
+              "line": 0,
+              "description": "Examples are pragmatic and ready to integrate; tone is technical and concise, matching developer needs."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Support/DevOps personas",
+              "line": 0,
+              "description": "Lacks diagnostic flows, logging hints, rotation/monitoring guidance. Add troubleshooting and operational notes or links for those roles."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Explanations and diagram",
+              "line": 0,
+              "description": "Brief conceptual framing and the D2 diagram help newcomers differentiate browser vs server flows."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Terminology and prerequisites",
+              "line": 0,
+              "description": "Undefined terms (DID, TOTP) and missing prerequisites (where tokens/keys come from). Add a short glossary and prerequisite checklist with links."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Section anchors and CTA",
+              "line": 0,
+              "description": "Clear H2 anchors for each method and a direct link to API reference facilitate onward navigation."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Cross-links to setup tasks",
+              "line": 0,
+              "description": "No links to 'Create an Access Key' or 'Get an Auth Token' docs. Add these cross-links and consider a mini-TOC if the page grows."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 1,
+              "column": 8,
+              "rule": "lint/correctness/noUnusedImports",
+              "severity": "warning",
+              "message": "This import is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 3,
+          "ignoreCount": 1,
+          "errorCount": 1
+        }
+      },
+      {
+        "title": "API Reference",
+        "description": "Detailed reference for all available GraphQL queries, mutations, and types, including their purpose, parameters, and return types.",
+        "path": "/api-reference",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall language quality",
+              "line": 0,
+              "description": "Clear, concise, and grammatically correct prose throughout; minor enhancement could be to simplify repetitive phrasing like 'For a complete list...' to reduce redundancy."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical top-down flow (intro → categories → sections) with consistent sectioning; consider adding a one-line transition that explains how the landing relates to detailed pages to improve flow clarity."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "critical",
+              "topic": "Missing actionable API details",
+              "line": 0,
+              "description": "Does not implement the plan for a detailed reference: lacks concrete query/mutation/type names, parameters, return types, error models, and code examples. Add per-operation docs with arguments, input/output schemas, example requests/responses, auth scopes, pagination, and error handling."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Link target inconsistency",
+              "line": 0,
+              "description": "Mixes route links (/api-reference/queries) with relative file links (./api-reference-queries.md). Standardize to one canonical pattern to avoid confusion and build-time/link-check issues."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Find-answers-fast reference",
+              "line": 0,
+              "description": "As a landing page it orients well but lacks searchable, exhaustive lists and copy-paste examples the purpose calls for. Add an index/table of all operations and quick examples or surface auto-generated schema search."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Developers / Support / DevOps needs",
+              "line": 0,
+              "description": "No code-first examples for developers, no troubleshooting/FAQ for support, and no operational notes for DevOps. Add SDK snippets, common errors, troubleshooting paths, and ops considerations (rate limits, timeouts, deployment notes)."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner accommodation",
+              "line": 0,
+              "description": "Assumes familiarity with GraphQL terms (queries, mutations, types). Add brief definitions, prerequisites, and a glossary link to support beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Cross-link integrity and discoverability",
+              "line": 0,
+              "description": "Cards and section links exist but mixed link formats risk 404s depending on build pipeline; add a local TOC and ensure anchors/paths resolve uniformly across locales and build targets."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Queries",
+        "description": "An overview of all available GraphQL query methods for fetching data from the Blocklet Server, with detailed parameters and return types.",
+        "path": "/api-reference/queries",
+        "parentId": "/api-reference",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Intro and overview language",
+              "line": 0,
+              "description": "Clear, concise English with consistent terminology; minor room to tighten phrasing but no impediment to understanding."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Overall structure (Intro → Categories → Full list → Next steps)",
+              "line": 0,
+              "description": "Logical progression from concept to categorized navigation and comprehensive list; smooth transition to Mutations as next step."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "critical",
+              "topic": "Missing parameters and return types vs. plan",
+              "line": 0,
+              "description": "The plan promises detailed parameters and return types, but none are provided per method; add method signatures, arguments, response shapes (preferably TypeScript types), and error models."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Sparse examples",
+              "line": 0,
+              "description": "Only one example (getNodeInfo) is provided; add per-category or per-method usage snippets demonstrating inputs, options, and typical responses."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Potential misclassification of state-changing methods as queries",
+              "line": 0,
+              "description": "Methods like create/update/deleteOAuthClient, followUser/unfollowUser, logoutUser, destroySelf suggest mutations; clarify if these are GraphQL mutations accessible via a different client namespace or correct their classification."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Link path style inconsistency",
+              "line": 0,
+              "description": "Card links use /api-reference/queries/... while table links use ./api-reference-queries-*.md; standardize to one URL scheme and verify targets."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Webhook capitalization",
+              "line": 0,
+              "description": "Mixed use of 'Webhook', 'webhook', and 'WebHooks'; choose a single style (e.g., 'webhook' lowercase unless at sentence start) and apply consistently."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Find answers fast (comprehensive searchable reference)",
+              "line": 0,
+              "description": "The list is broad but lacks per-method details (params, return types, auth, pagination) that enable quick answers; add a parameter matrix and quick reference tables to fulfill the purpose."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Support and DevOps personas",
+              "line": 0,
+              "description": "No troubleshooting notes (auth errors, permission issues, rate limits) or ops guidance; add common error codes, diagnostics, and operational caveats for these audiences."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner readers",
+              "line": 0,
+              "description": "Assumes familiarity with GraphQL/SDK; add brief definitions (query vs mutation), auth setup, environment setup, and a minimal ‘hello world’ to support novices."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Cross-reference integrity",
+              "line": 0,
+              "description": "Relative .md links in the table may not resolve in production; convert to canonical route-based links and add anchors for each method."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Category cards",
+              "line": 0,
+              "description": "Well-organized category cards provide quick entry points and improve scanning/navigation."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Next steps CTA to Mutations",
+              "line": 0,
+              "description": "Clear call-to-action guiding readers to Mutations supports the learning path and aids task completion."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Uniform list formatting and method naming style",
+              "line": 0,
+              "description": "Method names are consistently formatted in code style and presented in a uniform table, aiding skimmability."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 1,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Node & Blocklet Management",
+        "description": "Detailed reference for queries related to node and blocklet lifecycle, status, and configuration, including parameters and return types.",
+        "path": "/api-reference/queries/node-blocklet-management",
+        "parentId": "/api-reference/queries",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language clarity",
+              "line": 0,
+              "description": "Concise, polished prose with clear descriptions for each query; terminology is generally well-chosen and easy to follow."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section flow and structure",
+              "line": 0,
+              "description": "Logical progression from node-level to blocklet-level queries; each entry follows a predictable pattern (description, parameters, returns, examples)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage vs. plan",
+              "line": 0,
+              "description": "Implements the plan with comprehensive query coverage, parameter/return type notes, and runnable SDK examples for most operations."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Metric units and definitions",
+              "line": 0,
+              "description": "CPU and memory fields (e.g., cpuUsage, memoryUsage, mem) lack unit definitions and ranges; specify units (%, MB/GB) and typical value ranges to prevent misinterpretation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Auth/permissions context",
+              "line": 0,
+              "description": "No guidance on authentication, authorization, or required roles/scopes for queries; add prerequisites and permission requirements to avoid unexpected 401/403 errors."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Parameter constraints",
+              "line": 0,
+              "description": "Inputs like hours lack constraints (min/max, resolution) and error behavior; document accepted ranges and validation errors to aid correct usage."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "getDynamicComponents schema",
+              "line": 0,
+              "description": "Response fields for components are unspecified; add a component schema (name, version, url, integrity, etc.) so integrators can parse results reliably."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "resetNodeStatus semantics",
+              "line": 0,
+              "description": "Response shows status: 0 without defining status enum/meaning; document possible status values and their meanings for actionable interpretation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "teamDid vs blocklet DID ambiguity",
+              "line": 0,
+              "description": "getBlockletBaseInfo uses teamDid while examples refer to blockletDid; clarify when to use team DID vs blocklet DID and how to obtain each."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Template and formatting uniformity",
+              "line": 0,
+              "description": "Consistent use of headings (Parameters, Returns, Example) and code formatting across all queries improves scannability."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "history vs historyList",
+              "line": 0,
+              "description": "Similar endpoints return history vs historyList (node vs blocklet); standardize property names or explain the difference to reduce confusion."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Blocklet capitalization",
+              "line": 0,
+              "description": "Mixed capitalization of 'Blocklet' vs 'blocklet'; define a style rule (product vs generic term) and apply consistently across headings and body."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "appPid vs appDid",
+              "line": 0,
+              "description": "Backup object shows appPid while other sections use appDid; verify correct field name and standardize to prevent integration mistakes."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Code-first orientation",
+              "line": 0,
+              "description": "Each API has a concrete SDK example and sample response, aligning with the goal of fast answers and copy-paste readiness."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Copy-paste JSON validity",
+              "line": 0,
+              "description": "Example JSON includes // comments, which are not valid JSON; remove comments or mark as pseudo-JSON to ensure copy-paste execution."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "GraphQL vs SDK examples",
+              "line": 0,
+              "description": "Title positions content as GraphQL queries, yet only SDK usage is shown; add GraphQL operation examples (queries, variables) for parity."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer focus",
+              "line": 0,
+              "description": "Tone and examples match developer needs (JS SDK, concise params/returns); suitable for integration tasks."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Terminology assumptions",
+              "line": 0,
+              "description": "Key terms (DID, blocklet, delegation) are used without definition; add a short glossary or inline definitions for beginners."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Prerequisites for SDK use",
+              "line": 0,
+              "description": "No setup steps (package install, initialization, auth) are provided; include minimal prerequisites to help newcomers run examples."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and headings",
+              "line": 0,
+              "description": "Clear section headings and helpful cross-links to mutations and user/access docs support navigation."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "TOC/method index",
+              "line": 0,
+              "description": "No table of contents or quick method index; add an auto-generated TOC or list of queries at the top for faster scanning."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 24,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "User & Access Management",
+        "description": "Detailed reference for queries managing users, roles, permissions, sessions, and access keys, including parameters and return types.",
+        "path": "/api-reference/queries/user-access-management",
+        "parentId": "/api-reference/queries",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Language is polished and concise; sections use parallel phrasing (Parameters/Returns/Example) and are easy to scan."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section organization",
+              "line": 0,
+              "description": "Logical grouping by domains (Users, Social, Roles, Invitations, Sessions, Tags) with consistent per-endpoint substructure ensures smooth flow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Breadth and examples",
+              "line": 0,
+              "description": "Comprehensive endpoint coverage with copy‑pasteable JS SDK examples and realistic example responses."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "excellent",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "Each endpoint includes succinct params, return types, and examples; clearly optimized for quick lookup and implementation."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers integrating the API",
+              "line": 0,
+              "description": "Code-first snippets, parameter blocks, and returned payloads align well with developer needs."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-reference to mutations",
+              "line": 0,
+              "description": "Upfront link to the mutations reference supports task switching between queries and mutations."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Vague return types (any)",
+              "line": 0,
+              "description": "Types for getSession, getUserFollowStats, and checkFollowing use 'any'; define explicit schemas or typed structures to be actionable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Undefined composite types",
+              "line": 0,
+              "description": "Types like UserFollows, UserSession, Role, Permission, Tag lack field definitions; add field-level specs to enable client implementation and validation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Auth/permission context",
+              "line": 0,
+              "description": "No mention of authentication requirements, scopes, or required roles per endpoint; add minimal auth notes (e.g., who can call getOwner, destroySelf rules)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Error handling coverage",
+              "line": 0,
+              "description": "Examples lack error shape and common failure cases (e.g., invalid DID, unauthorized, rate limiting); include sample error payloads and HTTP status/GraphQL error patterns."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Sorting/filtering fields",
+              "line": 0,
+              "description": "Inputs like UserQueryInput, UserSortInput are referenced without enumerating allowed fields and operators; document permissible keys and values."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Destructive action warnings",
+              "line": 0,
+              "description": "destroySelf notes irreversibility but lacks operational safeguards (confirmation, data retention, dependency impacts); add warnings and recommended flows."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Capitalization of 'Blocklet'",
+              "line": 0,
+              "description": "In parameters, 'blocklet' capitalization varies (Blocklet/blocklet); standardize to 'Blocklet' for product name usage."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Session ID field naming",
+              "line": 0,
+              "description": "getSession response shows 'sessionId' while getUserSessions items use 'id'; align on one key or clarify both with mapping."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Top-level collection field names",
+              "line": 0,
+              "description": "Collections are returned under 'users', 'list', or 'data' depending on endpoint; add a note or standardize to a common key for consistency."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Empty data-name in Returns block",
+              "line": 0,
+              "description": "Several Returns sections use <x-field data-name=\"\">, which may render oddly; supply a meaningful name or remove the attribute."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Timestamp conventions",
+              "line": 0,
+              "description": "Examples mix ISO strings and epoch seconds; explicitly document time format (seconds vs ms) and timezone for all timestamp fields."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "TOC and intra-page anchors",
+              "line": 0,
+              "description": "No visible table of contents or intra-page anchors for each endpoint; add a generated TOC and stable anchors for faster navigation."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner readiness",
+              "line": 0,
+              "description": "Document assumes familiarity with DID, roles/permissions model, and Blocklet Server concepts; add brief definitions or a prerequisites section for newcomers."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Support/DevOps needs",
+              "line": 0,
+              "description": "Lacks troubleshooting tips, common diagnostic steps, or ops caveats (rate limits, performance notes); add a short Troubleshooting/FAQ per domain."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 7,
+              "column": 19,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable paging is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 34,
+          "ignoreCount": 0,
+          "errorCount": 1
+        }
+      },
+      {
+        "title": "Networking & Services",
+        "description": "Detailed reference for queries on routing, domains, certificates, webhooks, and notifications, including parameters and return types.",
+        "path": "/api-reference/queries/networking-services",
+        "parentId": "/api-reference/queries",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language quality",
+              "line": 0,
+              "description": "English content is polished, concise, and consistent; terminology use (e.g., routing, certificates, webhooks, notifications) is clear and error-free."
+            },
+            {
+              "dimension": "coherence",
+              "level": "critical",
+              "topic": "Queries vs Mutations categorization",
+              "line": 0,
+              "description": "Mutation-like operations are placed under the Queries section (makeAllNotificationsAsRead, resendNotification, sendTestMessage), contradicting the intro that directs modifications to the Mutations doc; move these to Mutations or clarify if they are read-only."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing examples across endpoints",
+              "line": 0,
+              "description": "Many endpoints lack request/response examples (e.g., getNotificationSendLog, getReceivers, getNotificationComponents, resendNotification, getRoutingSnapshots, getSnapshotSites, getRoutingProviders, isDidDomain, getDomainDNS, findCertificateByDomain, checkDomains, getWebhookSenders, getWebhookEndpoints, getWebhookEndpoint, getWebhookAttempts); add SDK and/or GraphQL examples for copy-paste readiness."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "GraphQL query shapes absent",
+              "line": 0,
+              "description": "Despite being a GraphQL reference, only SDK usage is shown; include raw GraphQL query/mutation examples and typical responses for teams not using the Node SDK."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Undocumented enums/status codes",
+              "line": 0,
+              "description": "Fields like severity and *_SendStatus accept constrained sets but allowed values and meanings are not enumerated; document accepted strings/codes and their semantics."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Ambiguous nested input parameter",
+              "line": 0,
+              "description": "getWebhookAttempts defines an input with a nested field also named input, causing confusion; rename the inner object (e.g., attemptId) or restructure to avoid duplicate 'input' keys."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable examples where provided",
+              "line": 0,
+              "description": "Key endpoints (getNotifications, makeAllNotificationsAsRead, getRoutingSites, getCertificates, getWebHooks) include runnable SDK examples and sample responses; extend this pattern to all endpoints."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Section title pluralization mismatch",
+              "line": 0,
+              "description": "English uses 'Webhooks' while JA/ZH locales use 'Webhook'; standardize titles across locales to avoid confusion and potential anchor mismatches."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Uniform parameter formatting",
+              "line": 0,
+              "description": "Consistent use of x-field blocks, data-type annotations, and return descriptions across sections increases predictability and readability."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Reference and searchability",
+              "line": 0,
+              "description": "Content is organized by feature area with parameter and return details, plus cross-links to Mutations and related sections; add comprehensive examples to fully meet the 'find answers fast' goal."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer-focused delivery",
+              "line": 0,
+              "description": "Code-first Node SDK examples and structured parameter docs suit engineers integrating the API; consider adding troubleshooting notes for support/SRE audiences as optional callouts."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner orientation",
+              "line": 0,
+              "description": "Document assumes familiarity with concepts like DID, team/blocklet, channels; add brief definitions or links to a glossary to support readers new to the domain."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Structure and cross-references",
+              "line": 0,
+              "description": "Clear sectioning (Notifications, Routing & Domains, Certificates, Webhooks) with links to related docs supports navigation; adding a local TOC would further improve scanability."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Localized anchors risk",
+              "line": 0,
+              "description": "Header inconsistencies across locales (Webhook vs Webhooks) may lead to mismatched anchors in translated pages; align headings and verify localized anchor generation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 10,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Data & Operations",
+        "description": "Detailed reference for queries for backups, logs, analytics, and other operational data, including parameters and return types.",
+        "path": "/api-reference/queries/data-operations",
+        "parentId": "/api-reference/queries",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall clarity and tone",
+              "line": 0,
+              "description": "Language is clear and professional with concise descriptions and consistent phrasing across sections; minor opportunities to tighten some sentences."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from overview to specific query groups (Backups, Logs, Analytics) with consistent section layout (Parameters, Example Usage, Example Response)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Time parameter formats (Backups)",
+              "line": 0,
+              "description": "startTime/endTime are typed as string but no explicit format (ISO 8601, epoch seconds) or timezone guidance; add format examples and validation notes."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Timestamps in responses",
+              "line": 0,
+              "description": "createdAt/updatedAt shown as integers (epoch seconds) but not documented; specify units (seconds vs milliseconds), timezone, and parsing guidance."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Backups status/strategy fields",
+              "line": 0,
+              "description": "status and strategy are numeric codes without an enum or value mapping; document allowed values and meanings to make results actionable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Traffic bandwidth units",
+              "line": 0,
+              "description": "bandwidth is an integer (e.g., 512000000) with no unit specified; clarify whether bytes, bits, or another unit and typical ranges."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Passport logs action values",
+              "line": 0,
+              "description": "action field (e.g., issued) lacks an allowed-values list; enumerate possible actions and their semantics for filtering/analysis."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "PagingInput details",
+              "line": 0,
+              "description": "PagingInput type referenced but not defined (defaults, max pageSize, sorting); add a shared section defining PagingInput behavior."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Search/filter semantics (Audit Logs)",
+              "line": 0,
+              "description": "actionOrContent filter lacks matching rules (substring/regex/case sensitivity); scope/category allowed values are only partially exemplified; add precise semantics."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Authentication/authorization requirements",
+              "line": 0,
+              "description": "No mention of auth scopes/roles required for each query (e.g., owner vs member); add prerequisites and permission matrices to prevent 403 errors."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Errors and rate limiting",
+              "line": 0,
+              "description": "No error response examples or common failure modes (invalid DID, out-of-range dates, throttling); add error shapes and troubleshooting tips."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "GraphQL representation",
+              "line": 0,
+              "description": "Document claims GraphQL queries but only shows SDK usage; include raw GraphQL operations (query text, variables, return types) for non-JS clients."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "GraphQL vs SDK emphasis",
+              "line": 0,
+              "description": "Intro frames content as GraphQL queries while examples exclusively use the JS SDK; align by adding GraphQL samples or reframing as SDK reference."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Response envelope uniformity",
+              "line": 0,
+              "description": "Most responses include \"code\":\"ok\" but getPassportLogs omits it; standardize envelope or explicitly note endpoint-specific differences."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Capitalization of Blocklet",
+              "line": 0,
+              "description": "Inconsistent capitalization of “Blocklet/blocklet” within the English content; standardize according to style guide."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "DID parameter naming",
+              "line": 0,
+              "description": "Endpoints mix did and teamDid without rationale; add a note clarifying when to use each and how they relate (team vs app DID)."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Searchable reference with examples",
+              "line": 0,
+              "description": "Concise, skimmable sections per query with parameters and copy-paste examples support the 'find answers fast' purpose; could be strengthened by adding type tables and enums."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers integrating APIs",
+              "line": 0,
+              "description": "Code-first examples using the official SDK meet developer needs for quick integration; parameter blocks aid implementation."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Support/DevOps personas",
+              "line": 0,
+              "description": "Lacks diagnostic guidance (common issues, log meanings, escalation cues) and operational notes (retention policies, performance considerations)."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner readiness",
+              "line": 0,
+              "description": "Assumes familiarity with terms (DID, blocklet, passport) and GraphQL; add a short glossary and prerequisites to accommodate beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and anchors",
+              "line": 0,
+              "description": "Clear headings per query and cross-links to related sections; consider adding a local TOC and consistent anchor IDs for each operation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 10,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Publishing & Projects",
+        "description": "Detailed reference for queries managing publishing projects, releases, and resources, including parameters and return types.",
+        "path": "/api-reference/queries/publishing-projects",
+        "parentId": "/api-reference/queries",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language clarity",
+              "line": 0,
+              "description": "English copy is polished and concise; terminology is used consistently; sentences are clear and free of grammar issues."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section structure uniformity",
+              "line": 0,
+              "description": "Each query section follows a consistent template (intro, example, parameters, return type, response), producing a logical, predictable flow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing raw GraphQL queries",
+              "line": 0,
+              "description": "Despite being a GraphQL reference, no raw GraphQL operations or schema snippets are shown; add query documents and type signatures for each operation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Error handling and failure modes",
+              "line": 0,
+              "description": "Examples omit GraphQL error shapes and common failure scenarios (e.g., invalid DID, missing project/release); add sample error responses and typical causes."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Pagination specifics",
+              "line": 0,
+              "description": "PagingInput is referenced but not specified (defaults, max pageSize, sorting); clarify fields and semantics of paging fields like total and pageCount."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Filter field semantics",
+              "line": 0,
+              "description": "Fields like tenantScope and componentDid lack allowed values/format and examples; document accepted formats, examples, and constraints."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Copy-pasteable SDK usage",
+              "line": 0,
+              "description": "Code snippets use the official SDK with concrete arguments and logging, enabling quick adoption with minimal edits."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Input type naming inconsistency",
+              "line": 0,
+              "description": "Mix of RequestGetReleasesInput vs RequestReleaseInput and RequestProjectInput breaks naming pattern; standardize (e.g., RequestGetReleaseInput, RequestGetProjectInput)."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Localized code fence labels",
+              "line": 0,
+              "description": "In zh-TW, a code fence label remains English (\"Get a list of projects\"); align labels with the surrounding locale."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Extended code fence syntax",
+              "line": 0,
+              "description": "Non-standard code fence info strings (\"```javascript ... icon=...\") may not render universally; confirm site support or move titles/icons to captions."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Response shape vs SDK destructuring",
+              "line": 0,
+              "description": "JSON examples include \"code\": \"ok\" but SDK examples destructure only data fields; clarify if SDK strips wrappers or document consistent return shape."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Searchable API reference",
+              "line": 0,
+              "description": "Clear per-API sections with parameters and examples support fast lookup; add a brief 'Before you begin' checklist to further streamline validation."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer focus, limited ops/support content",
+              "line": 0,
+              "description": "Well-suited for engineers; add Troubleshooting/FAQ for support and operational notes (auth, rate limits, timeouts) for DevOps/SRE audiences."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner onboarding gaps",
+              "line": 0,
+              "description": "Assumes familiarity with Blocklet/DID/projects/releases; add a glossary, prerequisites, and a minimal setup example to support total beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and cross-linking",
+              "line": 0,
+              "description": "Stable operation headings and a link to mutations improve navigation; adding a page-level TOC and per-operation anchor links would further help."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Unlinked type references",
+              "line": 0,
+              "description": "Types like Project, Release, PagingInput are not linked to definitions; link to schema/type pages for quick jumps."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Relative link reliability",
+              "line": 0,
+              "description": "The relative link ./api-reference-mutations-publishing-projects.md should be validated across locales/build targets to avoid 404s."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 10,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Mutations",
+        "description": "A complete list of all mutation methods for modifying data, detailing the purpose, input parameters, and structure of the returned data for each.",
+        "path": "/api-reference/mutations",
+        "parentId": "/api-reference",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall English prose",
+              "line": 0,
+              "description": "Clear, concise, and fluent wording; terminology is natural (e.g., succinct intro, precise labels). No noticeable grammar issues; code comments are minimal and readable."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Document flow",
+              "line": 0,
+              "description": "Logical sequence from overview → usage pattern → example → categorized links → next steps. Transitions are implicit but effective; consider brief lead-ins between sections for even smoother flow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "critical",
+              "topic": "Coverage vs. plan (complete list of mutations)",
+              "line": 0,
+              "description": "Plan calls for a complete list of all mutation methods with purpose, inputs, and return structures. Page only provides high-level categories and one example without enumerating methods, parameters, or return schemas. Add per-category method tables with signatures, required/optional fields, example payloads/responses, and error codes."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Client setup and prerequisites",
+              "line": 0,
+              "description": "Example instantiates BlockletServerClient without showing installation, configuration (server URL), or authentication. Add a prerequisites section with npm install, environment configuration, and auth tokens/session setup so beginners can run examples successfully."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Operational and error-handling details",
+              "line": 0,
+              "description": "No guidance on common mutation failures (permission denied, validation errors, network issues) or retry/idempotency. Add a troubleshooting section per category with error examples, HTTP/GQL error shapes, and recommended remedies."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Mutation input pattern explanation",
+              "line": 0,
+              "description": "Clearly states all mutations accept an object with an input property matching the GraphQL input type; reinforced by a concrete updateNodeInfo example. Consider adding one more example with nested inputs to cover complex cases."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Capitalization of Blocklet",
+              "line": 0,
+              "description": "Mix of capitalized proper noun (Blocklet Server) and lowercase plural ('individual blocklets'). Standardize product term usage (e.g., Blocklet vs. blocklet) per style guide to avoid confusion."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Webhook capitalization across locales",
+              "line": 0,
+              "description": "English uses 'webhooks' (lowercase) while zh/zh-TW use 'Webhook' (capitalized). Align capitalization across languages per glossary (prefer lowercase unless starting a sentence)."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "zh-TW term for Mutation",
+              "line": 0,
+              "description": "Title uses '異動' which is uncommon for GraphQL; standard term is '變更'. Replace '異動' with '變更' to align with zh ('变更') and GraphQL community terminology."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence syntax with labels",
+              "line": 0,
+              "description": "Code blocks add text after language identifier (e.g., ```javascript Calling a Mutation icon=...). This may break standard Markdown renderers. Move labels/icons into surrounding UI components or captions; keep fence as ```javascript only."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast (index and discoverability)",
+              "line": 0,
+              "description": "Categorized cards and cross-links aid quick discovery; one copy-paste example helps. To better fulfill a searchable reference, add an on-page mini-index or 'Most-used mutations' list and ensure each method is keyword-rich for search."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer-centric usage",
+              "line": 0,
+              "description": "Concise code example and SDK-first approach suit developers integrating the API. For support/DevOps audiences, add callouts for diagnostics, permissions, logging, and rollback considerations, though satisfying one audience is acceptable."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner accessibility",
+              "line": 0,
+              "description": "Assumes familiarity with GraphQL and client configuration. Add brief definitions, a prerequisites checklist, and links to setup/auth guides to better serve total beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and category cards",
+              "line": 0,
+              "description": "Links to Queries and Types plus category cards provide clear paths. Consider adding a local TOC and verify relative .md links are converted correctly during site build to avoid 404s."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 1,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Node & Blocklet Management",
+        "description": "Detailed reference for mutations related to node and blocklet lifecycle (install, start, stop, delete), status, and configuration, including parameters and return types.",
+        "path": "/api-reference/mutations/node-blocklet-management",
+        "parentId": "/api-reference/mutations",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language quality",
+              "line": 0,
+              "description": "Polished, concise, and consistent terminology throughout; code examples are clear and copy‑paste ready; no notable grammar issues."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section organization",
+              "line": 0,
+              "description": "Logical grouping into Blocklet Lifecycle, Component Management, Configuration & Settings, and Node Management; minor flow gaps where some mutations omit returns/response sections."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of mutations",
+              "line": 0,
+              "description": "Comprehensive coverage of key lifecycle, component, config, and node operations; accurate parameter specs and practical SDK examples for most APIs."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing responses/returns for several mutations",
+              "line": 0,
+              "description": "Add return type details and Example Response for installComponent, deleteComponent, updateComponentTitle, updateComponentMountPoint, updateBlockletSettings, updateAutoBackup, updateAutoCheckUpdate, cancelDownloadBlocklet; include common error cases."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Inconsistent example/returns sections",
+              "line": 0,
+              "description": "Some mutations include 'Example Response' or a 'Returns' section while others do not; standardize the presence and structure across all mutations."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Parameter block markup",
+              "line": 0,
+              "description": "Both <x-field> and <x-field-group> are used for parameter specs; unify on one pattern for consistency (preferably <x-field> with nested children)."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Field naming in example response",
+              "line": 0,
+              "description": "installBlocklet response shows 'appPid' with a DID-like value and both 'appDid' and 'appPid' present; verify field names and ensure values match their semantics."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "excellent",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "Highly scannable reference with parameter blocks, code snippets, and sample responses; aligns with comprehensive coverage and searchability goals."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers vs. Support/SRE needs",
+              "line": 0,
+              "description": "Excellent for developers integrating the SDK; to better serve support/SRE, add troubleshooting steps, common failure modes, permissions, downtime impact notes, and rollback guidance."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner readiness",
+              "line": 0,
+              "description": "Assumes familiarity with Blocklet, DIDs, SDK setup, and mutation concepts; lacks glossary, prerequisites, setup steps, and conceptual overview needed for total beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "meets",
+              "topic": "Headings and anchors",
+              "line": 0,
+              "description": "Clear headings aid scanning; however there is no TOC or cross-links between related mutations; consider adding a TOC, anchors, and cross-references for faster navigation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 8,
+              "column": 13,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable blocklet is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 28,
+          "ignoreCount": 0,
+          "errorCount": 1
+        }
+      },
+      {
+        "title": "User & Access Management",
+        "description": "Detailed reference for mutations for managing users, roles, permissions, sessions, and access keys, including parameters and return types.",
+        "path": "/api-reference/mutations/user-access-management",
+        "parentId": "/api-reference/mutations",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language quality",
+              "line": 0,
+              "description": "Clear, concise prose with consistent technical wording; code/comments are readable. No grammar/spelling issues detected."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section and mutation flow",
+              "line": 0,
+              "description": "Logical grouping (Users, Roles & Permissions, Invitations, Access Keys, Tags, Passports) with uniform per-mutation structure (Parameters, Example, Response)."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "excellent",
+              "topic": "Code-first reference goal",
+              "line": 0,
+              "description": "Each mutation includes parameters, a copy-paste SDK example, and a sample response, enabling quick lookup and application."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer focus",
+              "line": 0,
+              "description": "Strong for developers integrating the SDK; however, minimal content tailored for Support or DevOps personas (e.g., troubleshooting, ops tips)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage and examples",
+              "line": 0,
+              "description": "Broad, accurate coverage of management mutations with actionable parameter specs and realistic examples across domains (users, roles, permissions, keys, passports)."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-linking and headings",
+              "line": 0,
+              "description": "Consistent headings and one relevant cross-link to Queries doc support navigation; each mutation is clearly titled for scanning."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Formatting and structure",
+              "line": 0,
+              "description": "Consistent use of x-field metadata, example/response blocks, and naming across sections, aiding predictability for readers."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "updateAccessKey description vs params",
+              "line": 0,
+              "description": "Description mentions updating expiration but no expiration-related parameter is documented. Action: document supported fields (e.g., expiresAt) or remove mention of expiration."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "updateUserInfo mentions avatar",
+              "line": 0,
+              "description": "Mutation description lists avatar as updatable, but parameters only include did, fullName, email. Action: add avatar to UserInfoInput parameters (and example/response) or revise description."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "deletePassportIssuance input type naming",
+              "line": 0,
+              "description": "Uses RequestDeleteTeamSessionInput with field sessionId to delete a passport issuance, which conflicts with the term 'issuance'. Action: rename type/field (e.g., RequestDeletePassportIssuanceInput/issuanceId) or clarify that issuance IDs map to sessionId."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Permissions vs grants terminology",
+              "line": 0,
+              "description": "Inputs use 'permissions' while responses return 'grants'. Action: align naming or explicitly explain the mapping to avoid confusion."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "RequestRevokeUserPassportInput reused for enable/remove",
+              "line": 0,
+              "description": "The input type name suggests revoke but is reused for enable/remove actions. Action: introduce neutral input type (e.g., UserPassportRefInput) or clarify reuse intent."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Lack of error response examples",
+              "line": 0,
+              "description": "Most responses show only code:'ok' without error shapes. Action: include sample error payloads, common error codes, and guidance for handling failures."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "updateUserTags behavior ambiguity",
+              "line": 0,
+              "description": "Unclear whether 'tags' replaces the set or merges additively; constraints (max tags, invalid IDs) are not stated. Action: clarify semantics and validation rules."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner prerequisites",
+              "line": 0,
+              "description": "No introductory explanations for core concepts (DID, passports, issuers). Action: add a short prerequisites/glossary section or links to definitions for beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Quick index/anchors",
+              "line": 0,
+              "description": "No local TOC or anchor list to jump between many mutations. Action: add a per-section TOC or quick index of mutations at the top."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 6,
+              "column": 11,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable user is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 6,
+              "column": 11,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable user is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 66,
+          "ignoreCount": 0,
+          "errorCount": 2
+        }
+      },
+      {
+        "title": "Networking & Services",
+        "description": "Detailed reference for mutations on routing, domains, certificates, webhooks, and notifications, including parameters and return types.",
+        "path": "/api-reference/mutations/networking-services",
+        "parentId": "/api-reference/mutations",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language clarity",
+              "line": 0,
+              "description": "Polished, concise technical prose with consistent terminology; code examples are clear and idiomatic; no grammar/spelling issues detected."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section flow and structure",
+              "line": 0,
+              "description": "Logical grouping (Routing, Certificates, Webhooks, Notifications) with a repeatable pattern (Parameters, Returns, Example) and a clear 'Next' CTA ensures smooth navigation and understanding."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of mutations and examples",
+              "line": 0,
+              "description": "All planned areas are covered with parameters and return types; most mutations include copy-paste SDK examples. Actionable and accurate overall, with minor gaps noted below."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing code examples for routing rule mutations",
+              "line": 0,
+              "description": "addRoutingRule, updateRoutingRule, and deleteRoutingRule lack code examples. Add minimal SDK snippets mirroring other sections to improve quick adoption."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Let's Encrypt prerequisites and constraints",
+              "line": 0,
+              "description": "issueLetsEncryptCert omits prerequisites (domain DNS records, HTTP-01/ALPN challenge accessibility, open ports 80/443, rate limits). Add a short 'Before you start' note to reduce setup failures."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Nested 'input' vs 'data' in webhook endpoints",
+              "line": 0,
+              "description": "createWebhookEndpoint uses input.input while updateWebhookEndpoint uses data. Standardize to a single field name (e.g., data) or explicitly clarify the nested shape to avoid confusion."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Response 'code' field inconsistency",
+              "line": 0,
+              "description": "Many responses include a 'code' field but webhook endpoint mutations return only 'data'. If intentional, document response conventions; otherwise, align returns to be consistent."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "Reference-style layout, search-friendly headings, and examples support quick lookup. Consider adding response JSON samples and common error notes to further speed resolution."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers and DevOps focus",
+              "line": 0,
+              "description": "SDK snippets and operational tasks (certs, snapshots) fit engineers and ops. Add brief troubleshooting tips/common failure modes to better support support-team workflows."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner concept scaffolding",
+              "line": 0,
+              "description": "Assumes familiarity with terms like 'Routing Site', 'RoutingRuleInput', 'DID', and CORS. Add a short glossary or cross-links to 'Key concepts' to aid beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and CTA",
+              "line": 0,
+              "description": "Includes a link to related queries and a 'Next' link. Add a mini-TOC and per-mutation anchor references to enhance in-page navigation for long documents."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 15,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Data & Operations",
+        "description": "Detailed reference for mutations for backups, and other operational tasks, including parameters and return types.",
+        "path": "/api-reference/mutations/data-operations",
+        "parentId": "/api-reference/mutations",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Clear, concise technical English with consistent tone; sentences are direct and easy to scan."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section structure per mutation",
+              "line": 0,
+              "description": "Each mutation follows a stable pattern (description, parameters, returns, example), aiding flow; minor gaps on cross-references to job tracking."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of Data & Operations mutations",
+              "line": 0,
+              "description": "Includes four key mutations with parameters, return type description, and SDK plus JSON examples aligned to the plan."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Examples for DID Space usage",
+              "line": 0,
+              "description": "No example shows backing up/restoring to/from `spaces` with endpoint, delegation, wallet, or encrypted backups; add a concrete `spaces` example."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Asynchronous job tracking",
+              "line": 0,
+              "description": "Operations are asynchronous but responses do not document job IDs or how to monitor progress; add link and example to the specific query that checks job status."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Error handling and status codes",
+              "line": 0,
+              "description": "Only the `ok` status is shown; missing typical failure codes, sample error payloads, and common failure scenarios (e.g., insufficient disk space, invalid delegation, wrong password)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Security considerations",
+              "line": 0,
+              "description": "`appSk` and `password` usage lacks guidance on secure handling (env vars, secret storage) and cautions about logging; add best-practice notes."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "appPid vs appDid terminology",
+              "line": 0,
+              "description": "`abortBlockletBackup` describes `appPid` as the blocklet DID, while other mutations use `appDid`; clarify whether they are interchangeable and standardize naming."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "SDK return shape vs GraphQL response",
+              "line": 0,
+              "description": "Code samples access `response.code` but JSON shows `{ \"backupBlocklet\": { \"code\": \"ok\" } }`; explicitly note the SDK unwrap behavior or align examples."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence formatting with titles/icons",
+              "line": 0,
+              "description": "Fences like ```javascript Backup Blocklet to Disk icon=... may not render in standard Markdown; confirm doc tooling or move titles/icons to captions."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast (reference)",
+              "line": 0,
+              "description": "Concise reference with copy-paste examples and parameter blocks supports quick lookup; could further speed answers with error matrix and job-tracking links."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer focus",
+              "line": 0,
+              "description": "SDK-first examples suit engineers; support and DevOps audiences would benefit from troubleshooting tips, operational caveats, and monitoring guidance."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner readiness",
+              "line": 0,
+              "description": "Assumes familiarity with DID, DID Space, delegation, and wallet; add brief definitions or glossary links for newcomers."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and cross-link",
+              "line": 0,
+              "description": "Clear H2 anchors per mutation and a cross-link to queries help navigation; a short TOC and links to type definitions would improve it further."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Relative link specificity",
+              "line": 0,
+              "description": "Link to ./api-reference-queries-data-operations.md lacks anchors to specific backup/restore status queries; add anchors and verify link validity."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 8,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Publishing & Projects",
+        "description": "Detailed reference for mutations managing publishing projects, releases, and resources, including parameters and return types.",
+        "path": "/api-reference/mutations/publishing-projects",
+        "parentId": "/api-reference/mutations",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall language and phrasing",
+              "line": 0,
+              "description": "Clear, professional prose with consistent imperative style; no noticeable grammar issues. Minor domain terms are used correctly without fluff."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Sections are logically ordered (Project -> Release -> Resources -> Connectivity) with uniform per-mutation subsections (Parameters, Example, Response). No contradictions observed."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage and examples",
+              "line": 0,
+              "description": "Each mutation lists inputs and response wrapper types and includes a working JS example; aligns with plan for actionable reference."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Return type detail gaps",
+              "line": 0,
+              "description": "Response objects reference types (Project, Release, StatusCode) without field schemas or example payloads. Add type definitions or links and typical error shapes to improve utility."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Response type label for AIGNE connect",
+              "line": 0,
+              "description": "connectToAigne response is labeled ResponseConnectToEndpoint, unlike other operations. Recommend renaming to ResponseConnectToAigne for symmetry."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Verb preposition mismatch for AIGNE disconnect",
+              "line": 0,
+              "description": "disconnectToAigne deviates from the pattern disconnectFromStore/Endpoint. Recommend disconnectFromAigne for consistency."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Type annotation inconsistency for publishToStore.type",
+              "line": 0,
+              "description": "createProject.type uses PublishType enum, while publishToStore.type is documented as string ('e.g., resource'). Standardize on the same enum or document allowed values explicitly."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "connectByStudio storeUrl parameter meaning",
+              "line": 0,
+              "description": "Parameter says 'URL of the store' but example uses https://studio.blocklet.dev (Studio URL). Clarify semantics (e.g., studioUrl vs storeUrl) or adjust example to avoid confusion."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "excellent",
+              "topic": "Find-answers-fast reference",
+              "line": 0,
+              "description": "Highly scannable mutation-by-mutation reference with copy-paste examples and parameter lists supports quick lookup and implementation."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers integrating the API",
+              "line": 0,
+              "description": "Code-first JS examples and succinct parameter docs fit engineers. Lacks troubleshooting/error guidance for support or ops audiences, which could be added as optional sections."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner prerequisites and term definitions",
+              "line": 0,
+              "description": "Assumes familiarity with Blocklet, DID, auth, and environment setup. Add a brief prerequisites section, glossary, and links to onboarding to serve total beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and cross-linking",
+              "line": 0,
+              "description": "Consistent headings yield anchors and one cross-link to queries. Consider adding a local TOC and links to type definitions to enhance navigation further."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 18,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Types",
+        "description": "Comprehensive reference of all GraphQL data types, enums, and input objects used in the API.",
+        "path": "/api-reference/types",
+        "parentId": "/api-reference",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Polished, concise definitions with consistent grammar; tables and succinct field descriptions make scanning easy."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section ordering",
+              "line": 0,
+              "description": "Logical progression from Scalar Types to Enum Types to Input Objects with uniform sub-structure per item."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Breadth of coverage",
+              "line": 0,
+              "description": "Extensive catalog of enums and input objects with type and description for each field provides strong reference value."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing referenced types",
+              "line": 0,
+              "description": "RoutingRuleInput references RoutingRuleFromInput and RoutingRuleToInput which are not defined; add their definitions or link to them to avoid dead ends."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Lack of examples",
+              "line": 0,
+              "description": "No code or GraphQL snippets showing how to use these inputs/enums in queries/mutations; add copy-paste examples to make the reference actionable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Type mismatch in DockerEnvKeyValuePairInput.custom",
+              "line": 0,
+              "description": "Field 'custom' is typed as String but described as an indicator flag; change type to Boolean or clarify description to match actual schema."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Scope versus claim of 'comprehensive'",
+              "line": 0,
+              "description": "Intro claims a comprehensive reference for all data types, but object/output types are not included; either add them or narrow the claim to scalars, enums, and input objects."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Field documentation pattern",
+              "line": 0,
+              "description": "Consistent use of <x-field-group>/<x-field> blocks across inputs maintains a uniform presentation."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Webhook casing inconsistency",
+              "line": 0,
+              "description": "Type name 'WebHookParamInput' uses 'WebHook' while 'WebhookEndpointStateInput' uses 'Webhook'; standardize casing to one form (e.g., 'Webhook')."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "OAuth naming",
+              "line": 0,
+              "description": "Type 'OauthClientInput' and field 'trustOauthProviders' use 'Oauth' instead of the standard 'OAuth'; align names for clarity and conformity."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "'Blocklet' capitalization",
+              "line": 0,
+              "description": "Inconsistent capitalization of 'blocklet'/'Blocklet' in descriptions and tables; choose one style and apply consistently."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "The reference is searchable but lacks copy-paste examples and quick validation steps that accelerate task completion."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Persona coverage",
+              "line": 0,
+              "description": "Developers lack usage examples; Support/DevOps personas have no troubleshooting or operational notes; add audience-specific snippets/FAQs where appropriate."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner accommodation",
+              "line": 0,
+              "description": "Assumes familiarity with GraphQL concepts; add a brief primer/glossary and cross-links to foundational docs to support beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and structure",
+              "line": 0,
+              "description": "Clear headings per type and consistent section hierarchy aid scanning and in-page search."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Cross-links and anchors",
+              "line": 0,
+              "description": "No cross-links to referenced types and no visible TOC/anchors; add anchors and cross-references to improve jump navigation."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "Similar inputs without context",
+              "line": 0,
+              "description": "GatewayInput and BlockletGatewayInput have overlapping fields but no guidance on when to use each; add context to prevent confusion."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Advanced Usage",
+        "description": "Covers advanced topics like executing raw GraphQL queries and debugging techniques for the client.",
+        "path": "/advanced-usage",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Intro and rationale",
+              "line": 0,
+              "description": "Clear, concise language with precise terminology (e.g., GraphQL, Blocklet Server API/Client); no grammar or spelling issues."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from overview to navigational cards to rationale; transitions are smooth and there are no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Actionability and examples",
+              "line": 0,
+              "description": "Page lacks code snippets or step-by-step instructions for raw queries or debugging; relies on linked subpages. Add brief copy-paste examples or a quick-start preview to make this page actionable."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and style",
+              "line": 0,
+              "description": "Terminology is largely consistent ('Blocklet Server API' and 'Blocklet Server Client'). Minor stylistic variance between 'standard client methods' and 'pre-defined methods' could be standardized."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Find-answers-fast objective",
+              "line": 0,
+              "description": "As an overview page, it does not provide searchable API references or inline examples. Add quick links to most-used operations and small code blocks to support fast answers."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Persona targeting",
+              "line": 0,
+              "description": "Content mainly targets developers; limited guidance for Support or DevOps (e.g., troubleshooting flows, operational logging flags). Add a brief troubleshooting/FAQ box and ops-relevant pointers."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner readiness",
+              "line": 0,
+              "description": "Assumes familiarity with GraphQL and Blocklet concepts despite the stated beginner knowledge level. Include a prerequisites note, brief definitions, and links to introductory docs."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and anchors",
+              "line": 0,
+              "description": "x-cards link to Raw Queries and Debugging pages; headings aid navigation. Consider adding a local TOC and 'Next steps' links; ensure hrefs are consistent across translations."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Raw Queries & Subscriptions",
+        "description": "Learn how to execute raw GraphQL queries and subscriptions for maximum flexibility and custom requests.",
+        "path": "/advanced-usage/raw-queries",
+        "parentId": "/advanced-usage",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Polished, concise technical writing with clear terminology and no noticeable grammar or spelling issues."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section ordering",
+              "line": 0,
+              "description": "Flows logically from introduction to raw queries, subscriptions, and next steps without contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "GraphQL variables and operationName",
+              "line": 0,
+              "description": "No example or guidance on passing GraphQL variables or operationName to doRawQuery, limiting advanced usage."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "requestOptions schema and examples",
+              "line": 0,
+              "description": "requestOptions is mentioned but its schema, supported keys (headers, timeout, auth), and a concrete example are missing."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Subscription lifecycle API",
+              "line": 0,
+              "description": "The doRawSubscription return type is not documented (e.g., unsubscribe/close methods, reconnect behavior, end/complete events)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Error handling semantics",
+              "line": 0,
+              "description": "No guidance on distinguishing GraphQL errors (errors array) from transport/network errors or typical error payload shapes."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Capitalization of 'Blocklet' vs 'blocklet'",
+              "line": 0,
+              "description": "Inconsistent capitalization (e.g., “blocklet’s status” vs “Blocklet status changes”) within the same context."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Parameter docs formatting parity",
+              "line": 0,
+              "description": "Queries use an <x-field-group> with multiple fields while Subscriptions list only a single <x-field>; consider mirroring structure for consistency or explicitly noting differences."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find-answers-fast objective",
+              "line": 0,
+              "description": "Includes copy-paste examples, a succinct intro, and example responses, enabling quick reference for executing raw operations."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quick reference artifacts",
+              "line": 0,
+              "description": "Lacks explicit method signatures, typed parameter tables, return type breakdown, and events matrix, which would improve scanability."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer-focused delivery",
+              "line": 0,
+              "description": "Code-first examples and concise explanations align well with engineers integrating the SDK."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Support/DevOps needs",
+              "line": 0,
+              "description": "Limited operational or diagnostic guidance (retries, reconnection policies, monitoring hooks), which support and SRE teams typically need."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner prerequisites",
+              "line": 0,
+              "description": "Assumes familiarity with GraphQL, subscriptions, and Blocklet environment; lacks definitions, prerequisites, and conceptual grounding for total beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and cross-linking",
+              "line": 0,
+              "description": "Clear section headers and a cross-link to Debugging aid navigation; code blocks are labeled for quick scanning."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 4,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Debugging",
+        "description": "Instructions on how to enable debug logging in both Node.js and browser environments to troubleshoot issues.",
+        "path": "/advanced-usage/debugging",
+        "parentId": "/advanced-usage",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Prose clarity",
+              "line": 0,
+              "description": "Clear, concise sentences with professional tone; code-first phrasing makes instructions easy to follow."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Document structure",
+              "line": 0,
+              "description": "Logical flow from context to Node.js steps, browser steps, disabling, and conclusion; no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "excellent",
+              "topic": "Coverage: Node and Browser",
+              "line": 0,
+              "description": "Fully implements the plan with actionable steps for both environments, correct namespace (sdk:*), and copy-pasteable commands."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "OS variants for DEBUG",
+              "line": 0,
+              "description": "Node.js section omits Windows/PowerShell syntax; add CMD (set DEBUG=sdk:* && node app.js) and PowerShell ($env:DEBUG='sdk:*'; node your-app.js) examples for cross-platform usability."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Node.js: disabling and filtering logs",
+              "line": 0,
+              "description": "No guidance on turning logs off or narrowing in Node.js; add unset steps (Unix: DEBUG= node app.js; Windows CMD: set DEBUG= && node app.js) and filtering patterns (e.g., DEBUG='sdk:graphql,sdk:auth' or exclusions with '-')."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Verification: expected output",
+              "line": 0,
+              "description": "Lacks a sample log line to verify success; include an example like `sdk:graphql query {...} +12ms` so users can confirm debugging is enabled."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Privacy and production caveats",
+              "line": 0,
+              "description": "No warning about sensitive data and performance; add note to avoid enabling verbose logs in production or to sanitize tokens/PII."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Disable logs in browser inconsistency",
+              "line": 0,
+              "description": "Text says 'clear the debug item or set it to an empty value' but only shows removeItem(); include an explicit empty-value example: localStorage.setItem('debug','')."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "Provides focused, copy-paste snippets and clear headings; could further improve by linking to the debug library docs and related troubleshooting pages for faster discovery."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Audience tailoring",
+              "line": 0,
+              "description": "Well-suited for developers; add ops notes (overhead, production toggling, environment-specific config) and support cues (common failure patterns) to better serve SRE/support teams."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner assumptions",
+              "line": 0,
+              "description": "Assumes familiarity with environment variables, DevTools, and localStorage; add brief definitions or links for beginners and a short prerequisite checklist."
+            },
+            {
+              "dimension": "navigability",
+              "level": "meets",
+              "topic": "Navigation",
+              "line": 0,
+              "description": "Headings provide basic anchors; lacks cross-links to related docs (e.g., debug utility reference, SDK troubleshooting) to enhance navigation and discovery."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 3,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      }
+    ]
+  }
+}

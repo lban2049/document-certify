@@ -1,37 +1,43 @@
-import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
-import { TooltipProvider } from "@/components/ui/tooltip";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Dashboard from "./pages/Dashboard";
-import AccuracyDetails from "./pages/AccuracyDetails";
-import CoverageDetails from "./pages/CoverageDetails";
-import ReadabilityDetails from "./pages/ReadabilityDetails";
-import StructureDetails from "./pages/StructureDetails";
-import Recommendations from "./pages/Recommendations";
-import NotFound from "./pages/NotFound";
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { HashRouter, Route, Routes } from 'react-router-dom';
+import { Toaster as Sonner } from '@/components/ui/sonner';
+import { Toaster } from '@/components/ui/toaster';
+import { TooltipProvider } from '@/components/ui/tooltip';
+import AccuracyDetails from './pages/AccuracyDetails';
+import Dashboard from './pages/Dashboard';
+// import Recommendations from "./pages/Recommendations";
+import NotFound from './pages/NotFound';
+// import CoverageDetails from "./pages/CoverageDetails";
+import ReadabilityDetails from './pages/ReadabilityDetails';
+import StructureDetails from './pages/StructureDetails';
 
 const queryClient = new QueryClient();
 
-const App = () => (
-  <QueryClientProvider client={queryClient}>
-    <TooltipProvider>
-      <Toaster />
-      <Sonner />
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Dashboard />} />
-          <Route path="/accuracy" element={<AccuracyDetails />} />
-          <Route path="/coverage" element={<CoverageDetails />} />
-          <Route path="/readability" element={<ReadabilityDetails />} />
-          <Route path="/structure" element={<StructureDetails />} />
-          <Route path="/recommendations" element={<Recommendations />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </BrowserRouter>
-    </TooltipProvider>
-  </QueryClientProvider>
-);
+export default function App() {
+  const reportData = window.REPORT_DATA;
+  return (
+    <QueryClientProvider client={queryClient}>
+      <TooltipProvider>
+        <Toaster />
+        <Sonner />
+        <HashRouter>
+          <Routes>
+            {reportData ? (
+              <>
+                <Route path="/" element={<Dashboard reportData={reportData} />} />
+                <Route path="/accuracy" element={<AccuracyDetails reportData={reportData} />} />
+                <Route path="/readability" element={<ReadabilityDetails reportData={reportData} />} />
+                <Route path="/structure" element={<StructureDetails reportData={reportData} />} />
+              </>
+            ) : null}
 
-export default App;
+            {/* <Route path="/coverage" element={<CoverageDetails />} /> */}
+            {/* <Route path="/recommendations" element={<Recommendations />} /> */}
+            {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </HashRouter>
+      </TooltipProvider>
+    </QueryClientProvider>
+  );
+}

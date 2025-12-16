@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
 All colors MUST be HSL.
 */
 
@@ -69,7 +69,7 @@ All colors MUST be HSL.
     --shadow-glow: 0 0 60px hsl(217 91% 60% / 0.3);
     --shadow-card: 0 4px 20px -4px hsl(215 25% 27% / 0.1), 0 0 0 1px hsl(215 25% 27% / 0.05);
     --shadow-float: 0 10px 40px -10px hsl(215 25% 27% / 0.2), 0 0 0 1px hsl(215 25% 27% / 0.05);
-    
+
     /* Glass Effects */
     --glass-bg: hsl(0 0% 100% / 0.8);
     --glass-border: hsl(0 0% 100% / 0.2);
@@ -156,22 +156,27 @@ All colors MUST be HSL.
     border: 1px solid var(--glass-border);
     box-shadow: var(--glass-shadow);
   }
-  
+
   /* Floating Animation */
   .float-animation {
     animation: float 6s ease-in-out infinite;
   }
-  
+
   @keyframes float {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-10px); }
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
   }
-  
+
   /* Glow Effect */
   .glow-effect {
     position: relative;
   }
-  
+
   .glow-effect::before {
     content: '';
     position: absolute;
@@ -182,7 +187,7 @@ All colors MUST be HSL.
     mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask-composite: xor;
   }
-  
+
   /* Gradient Text */
   .gradient-text {
     background: var(--gradient-primary);
@@ -190,14 +195,23 @@ All colors MUST be HSL.
     background-clip: text;
     -webkit-text-fill-color: transparent;
   }
-  
+
   /* Hover Lift Effect */
   .hover-lift {
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
-  
-  .hover-lift:hover {
+
+  .hover-lift:hover, .hover-lift.active {
     transform: translateY(-4px);
     box-shadow: var(--shadow-float);
+  }
+  .hover-lift.active .group-hover\:opacity-5{
+    opacity: 0.05;
+  }
+}
+
+@media (min-width: 768px) {
+  .md\:h-15 {
+    height: 60px;
   }
 }

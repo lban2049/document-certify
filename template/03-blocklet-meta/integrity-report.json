@@ -1,0 +1,3012 @@
+{
+  "documentInfo": {
+    "projectName": "Blocklet Spec",
+    "projectDesc": "The standardized that describes a blocklet's configuration, capabilities, dependencies, and deployment requirements. It acts as both a specification reference and a practical toolkit for developers building Blocklets.",
+    "projectLogo": "https://www.arcblock.io/image-bin/uploads/c8e631d5f9f026de18ede9df69bf6a21.svg",
+    "documentPurpose": [
+      "findAnswers",
+      "understandSystem"
+    ],
+    "targetAudienceTypes": [
+      "developers",
+      "decisionMakers"
+    ],
+    "readerKnowledgeLevel": "Reader Knowledge Level - Is an expert trying to do something specific : Regular users needing reference/advanced topics \nContent: Dense information, edge cases, performance tips.\nStructure: Reference-style, searchable, task-oriented.\nTone: Concise, technical precision, assume competence.",
+    "documentationDepth": "comprehensive",
+    "targetAudience": "Developers integrating your product/API, Technical decision makers"
+  },
+  "metadata": {
+    "version": "0.1.0",
+    "generatedBy": "AIGNE Doc Smith",
+    "generatedAt": "2025-10-11T06:46:05.995Z",
+    "documentCount": 22
+  },
+  "structureEvaluation": {
+    "type": "document-structure",
+    "results": {
+      "baseline": 80,
+      "details": [
+        {
+          "dimension": "purposeCoverage",
+          "level": "good",
+          "topic": "Find answers fast",
+          "description": "Clear mapping to fast-lookup content via /spec (formal field reference) and /api (categorized utilities); /getting-started aids initial task. Lacks explicit quick-reference indexes and per-field/per-function examples to reach end-to-end excellence.",
+          "line": 0
+        },
+        {
+          "dimension": "purposeCoverage",
+          "level": "critical",
+          "topic": "Understand the system",
+          "description": "No dedicated modules for Architecture, Concepts, or Design Rationale; only /overview provides a high-level summary without diagrams, trade-offs, or rationale—blocking this purpose.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "good",
+          "topic": "Developers integrating",
+          "description": "Strong entry points for engineers (/getting-started, /api, /spec) with clear categorization. Missing code-first examples, recipes, and error-handling patterns reduces immediate copy-paste utility.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "critical",
+          "topic": "Technical decision makers",
+          "description": "Absent role-targeted modules (Architecture overview, comparison tables, trade-offs, roadmap). Decision-makers lack high-level-first pathways with drill-downs.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "excellent",
+          "topic": "Breadth of spec and API coverage",
+          "description": "Comprehensive taxonomy across blocklet.yml (core, people, distribution, execution, interfaces, composition, UI, monetization, security) and all utility families under /api, matching requested comprehensive depth.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Examples and snippets",
+          "description": "No explicit example sections within /spec or per-function examples in /api; limits advanced and edge-case clarity and slows task completion.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Error and validation reference",
+          "description": "Missing a consolidated Errors/Validation section (common Joi errors, validation messages, remediation steps), which is crucial for fast diagnosis and comprehensive coverage.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Versioning and compatibility",
+          "description": "No modules for version matrix, schema evolution, deprecations, or changelog, creating maintenance and upgrade blind spots under a comprehensive scope.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Architecture and rationale depth",
+          "description": "Lacks conceptual architecture, decision records (ADRs), and data-flow narratives to explain why and how the system works—key to the requested understanding purpose.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "Structural hygiene",
+          "description": "Consistent titles, paths, and parentId hierarchy (/spec, /api, and their children) indicate clean navigation and low risk of broken references.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Searchability aids",
+          "description": "No A–Z index, glossary, or tag-based indices for fields/functions; adding these would significantly improve findability for reference use.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Security model exposition",
+          "description": "Although security-related pages exist (signatures, utilities), there is no overarching security model, threat assumptions, or best practices section for advanced scenarios.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Field naming ambiguity",
+          "description": "The 'Security & Resources' description mentions a 'resource' field; if the canonical key is 'resources', this mismatch can confuse implementers and validators.",
+          "line": 0
+        }
+      ]
+    }
+  },
+  "documentEvaluations": {
+    "type": "document-content",
+    "results": [
+      {
+        "title": "Overview",
+        "description": "Introduces the `@blocklet/meta` library, its purpose in the Blocklet ecosystem, and what developers can achieve with it. Provides a high-level summary of the two main parts: the `blocklet.yml` specification and the utility functions.",
+        "path": "/overview",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Polished, concise technical language with accurate terminology; no noticeable grammar or spelling issues."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Document structure and flow",
+              "line": 0,
+              "description": "Logical progression from Overview → Specification → Utilities → Next steps; the D2 diagram reinforces the narrative and relationships."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "excellent",
+              "topic": "Coverage vs. content plan",
+              "line": 0,
+              "description": "Fully delivers the stated plan: clearly introduces the library, explains purpose in the ecosystem, and summarizes the spec and utility categories with actionable next steps."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting uniformity",
+              "line": 0,
+              "description": "Consistent use of key terms (Blocklet, blocklet.yml) and backticks for field names; capitalization and tone are steady across sections."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Field name presentation",
+              "line": 0,
+              "description": "Some manifest items are in backticks while phrases like “internal services” are not; standardize by quoting actual keys and keeping non-keys as plain text."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Understand the system",
+              "line": 0,
+              "description": "Effectively supports conceptual understanding with a high-level architecture narrative and clear calls-to-action to deeper references."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "Lacks quick-reference artifacts (API list, parameters, examples). Add an at-a-glance function index and minimal code snippets to satisfy fast lookup."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Dual audience fit",
+              "line": 0,
+              "description": "Tone and structure fit both developers and technical decision makers by balancing high-level context and actionable links."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Developer integration needs",
+              "line": 0,
+              "description": "No copy-paste examples (e.g., installation, minimal parse/validate snippet). Include brief code samples to meet engineers’ immediate needs."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Expert reader depth",
+              "line": 0,
+              "description": "Content is primarily introductory; lacks edge cases, performance notes, and compatibility details. Add an advanced section with pitfalls and versioning guidance."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and sectioning",
+              "line": 0,
+              "description": "Clear sectional headers and card links to Getting Started, Spec, and API pages support straightforward navigation."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Anchors and link robustness",
+              "line": 0,
+              "description": "No TOC or in-page anchors for quick jumps; links are relative and unverified here. Add a small TOC, anchor deep links (e.g., to key utilities), and verify link targets. "
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Getting Started",
+        "description": "Provides a concise guide to installing the library and performing a basic task, such as parsing a `blocklet.yml` file, to get users up and running quickly.",
+        "path": "/getting-started",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Polished and concise language with correct grammar; code comments and headings are clear and helpful—no edits needed."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Stepwise flow",
+              "line": 0,
+              "description": "Logical sequence from prerequisites → installation → parse usage → output → next steps with explicit section transitions; no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "excellent",
+              "topic": "Implements quick-start plan",
+              "line": 0,
+              "description": "Delivers installation commands, a runnable code sample with error handling, and expected output—actionable and accurate for a basic task."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Derived fields not explained",
+              "line": 0,
+              "description": "Expected output includes specVersion and path though the text doesn’t state these are added/derived; explicitly document which fields are normalized or injected by parse."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology/style uniformity",
+              "line": 0,
+              "description": "Consistent use of terms (Blocklet, blocklet.yml), code fence titles/icons, and capitalization; only minor stylistic variances."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence language labels",
+              "line": 0,
+              "description": "Nonstandard fence tags ('shell yarn'/'shell npm') may be renderer-specific; standardize to 'bash' with comments or align with your docs tool’s conventions across pages."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Mismatch with selected purposes",
+              "line": 0,
+              "description": "Chosen purposes seek comprehensive reference or architectural understanding; this is a quick-start guide. Add links to a searchable API index with parameter/return tables and an architecture/decision rationale page to fulfill the selected purposes."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers integrating the API",
+              "line": 0,
+              "description": "Code-first, copy-paste example fits integrators. To support technical decision makers, add a brief overview of library scope, validation guarantees, versioning policy, and maintenance/SLAs."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Depth for expert readers",
+              "line": 0,
+              "description": "Content is introductory; experts would expect edge cases (missing/invalid schema), error taxonomy, sync vs async behavior, ESM/TypeScript examples, performance notes. Provide optional deep-dive sections."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and headings",
+              "line": 0,
+              "description": "Clear headings and links to /spec and /api support basic navigation; consider breadcrumbs for context."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "TOC and deep links",
+              "line": 0,
+              "description": "No table of contents or anchor deep-links to specific API functions or error codes; add a TOC and stable anchors to speed expert lookup."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 1,
+              "column": 22,
+              "rule": "lint/style/useNodejsImportProtocol",
+              "severity": "warning",
+              "message": "A Node.js builtin module should be imported with the node: protocol.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 5,
+          "ignoreCount": 0,
+          "errorCount": 1
+        }
+      },
+      {
+        "title": "Blocklet Specification (blocklet.yml)",
+        "description": "A comprehensive reference for all fields in the `blocklet.yml` file. This section acts as the formal specification for developers and tools.",
+        "path": "/spec",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overview prose",
+              "line": 0,
+              "description": "Polished, concise, and fluent English with well-chosen terminology; no grammatical issues detected."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression (context → minimal example → section links → CTA) with no contradictions; transitions are smooth."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "critical",
+              "topic": "Field-by-field specs missing",
+              "line": 0,
+              "description": "Claims to be the definitive reference but does not include actual field definitions (types, constraints, defaults, examples). Add per-field schema tables, validation rules, and examples to fulfill the specification role."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Minimal example usefulness",
+              "line": 0,
+              "description": "The minimal blocklet.yml example is practical and copyable, illustrating the basic structure effectively; consider adding comments for each field and a second example for a non-web interface."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology uniformity",
+              "line": 0,
+              "description": "Consistent use of terms (Blocklet, Blocklet Server, interfaces, requirements) and steady tone/style throughout the page."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence metadata formatting",
+              "line": 0,
+              "description": "Non-standard code fence hint (```yaml blocklet.yml icon=logos:yaml) may not render consistently across environments. Standardize to plain ```yaml or document site-specific syntax."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Find answers fast gap",
+              "line": 0,
+              "description": "Does not provide the comprehensive, searchable reference required (no per-field index, validation matrices, or quick-lookup tables). Add a TOC, field index, and searchable schema tables to meet the purpose."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Understand the system gap",
+              "line": 0,
+              "description": "Limited rationale or architectural context for why fields exist and how Blocklet Server consumes them. Add a short design rationale and data-flow diagram linking fields to runtime behaviors."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Developers and decision-makers needs",
+              "line": 0,
+              "description": "For developers, lacks copy-paste advanced configurations; for decision-makers, lacks comparisons/trade-offs. Provide advanced config snippets and a high-level comparison to similar manifests (e.g., package.json, Docker labels)."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Expert depth mismatch",
+              "line": 0,
+              "description": "Experts expect edge cases and constraints (e.g., allowed protocols, env var precedence, server version compatibility). Add edge cases, constraints, and performance tips per field."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cards cross-links",
+              "line": 0,
+              "description": "Clear card-based navigation to deeper sections supports quick discovery of topics."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing TOC and anchors",
+              "line": 0,
+              "description": "No page-level TOC or anchors for the example fields; add anchors and a TOC to jump to specific properties quickly."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Relative link ambiguity",
+              "line": 0,
+              "description": "Relative link to ./api.md may break outside the site context. Use absolute paths or verify build-time link resolution."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 1,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Core Metadata",
+        "description": "Details the fundamental properties of a blocklet, such as its name, unique identifier (DID), version, title, description, and group.",
+        "path": "/spec/core-metadata",
+        "parentId": "/spec",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall technical prose",
+              "line": 0,
+              "description": "Polished, concise language with consistent technical terminology; no noticeable grammar/spelling issues."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section ordering",
+              "line": 0,
+              "description": "Logical progression from identity to presentation to complete example with a clear follow-up CTA; no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage & examples",
+              "line": 0,
+              "description": "Implements the plan thoroughly (name, DID, version, title, description, group) plus specVersion and logo; includes constraints and YAML examples."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "DID derivation method",
+              "line": 0,
+              "description": "States name-first flow must match a derived DID but does not document the derivation algorithm or provide a CLI/API to compute/verify it."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Undefined MAX_TITLE_LENGTH",
+              "line": 0,
+              "description": "Mentions MAX_TITLE_LENGTH without specifying the numeric limit or linking to a canonical value; reduces actionable clarity."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Group values ambiguity",
+              "line": 0,
+              "description": "Says 'must be one of predefined values' but then 'Valid values include', leaving the list’s exhaustiveness unclear; link or assert canonical enum."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Logo guidance depth",
+              "line": 0,
+              "description": "Lacks recommendations for image format, dimensions, aspect ratio, and max file size; risks inconsistent store/UI rendering."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology/style uniformity",
+              "line": 0,
+              "description": "Consistent capitalization and usage (Blocklet, DID, Blocklet Store, role type) across sections."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Localization mismatch (zh-TW)",
+              "line": 0,
+              "description": "In the zh-TW translation, the description example remains in English; localize examples to match surrounding language."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Localization mismatch (zh)",
+              "line": 0,
+              "description": "In the zh translation, description examples remain in English; align examples with localized text."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast (reference)",
+              "line": 0,
+              "description": "Reference-style structure, constraints, and code snippets support quick lookup for each field."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quick-reference matrix",
+              "line": 0,
+              "description": "No consolidated table listing fields with required/optional, type, defaults, and constraints; add for faster scanning."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Understand the system (rationale)",
+              "line": 0,
+              "description": "Explains why DID/specVersion exist and legacy name-first context, offering minimal but useful rationale."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers and decision makers",
+              "line": 0,
+              "description": "Developers get concrete constraints and examples; decision makers get brief conceptual framing of identity/versioning."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Decision-maker evaluative needs",
+              "line": 0,
+              "description": "Does not reference DID registration workflow, governance, or trust model that architects may need to evaluate."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Expert depth fit",
+              "line": 0,
+              "description": "Assumes competence and includes edge-case notes (CJK length, well-known logo path, role type validation)."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Advanced/edge coverage",
+              "line": 0,
+              "description": "Missing deep dives on DID registration, migration from legacy name-first, and reserved/invalid name cases."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Links and structure",
+              "line": 0,
+              "description": "Clear headings, external links (npm, semver, cjk-length), and a 'Next' cross-link aid navigation."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Unlinked references",
+              "line": 0,
+              "description": "References MAX_TITLE_LENGTH and '/.well-known/blocklet/logo' without anchors to definitive docs; add links for quick jump."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 9,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "People & Ownership",
+        "description": "Explains how to specify the author, contributors, and maintainers of the blocklet using the person schema.",
+        "path": "/spec/people-ownership",
+        "parentId": "/spec",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Polished prose",
+              "line": 0,
+              "description": "Clear, concise sentences with precise terminology; no grammar or spelling errors impede understanding."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Logical sequencing",
+              "line": 0,
+              "description": "Introduces the person schema, then applies it to author/contributors/maintainers with examples; transitions are smooth and non-contradictory."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable examples",
+              "line": 0,
+              "description": "Multiple YAML examples for object and string shorthand forms enable copy-paste usage across all fields."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing explicit Joi schema",
+              "line": 0,
+              "description": "`personSchema` is referenced but the Joi definition is not shown; include the Joi schema snippet to remove ambiguity."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Validation rules unspecified",
+              "line": 0,
+              "description": "No details on email/URL format validation, allowed schemes, or max lengths; specify constraints (e.g., RFC 3986/5322) and examples of valid/invalid inputs."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Helper library usage absent",
+              "line": 0,
+              "description": "`@blocklet/meta` is mentioned but not linked or demonstrated; add a short code sample showing parsing the string shorthand into the object shape and formatting back."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Edge cases not covered",
+              "line": 0,
+              "description": "Lacks guidance on organizations vs individuals, unicode names, duplicates, and normalization/deduplication behavior; clarify expected handling."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "YAML quoting guidance",
+              "line": 0,
+              "description": "String shorthand contains angle brackets/parentheses; advise always quoting such values to avoid YAML parsing pitfalls."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Uniform style and terminology",
+              "line": 0,
+              "description": "Field names and examples are consistently formatted; heading hierarchy and code fence annotations are used uniformly."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Schema naming/casing",
+              "line": 0,
+              "description": "Section titled “Person Schema” while references use backticked `personSchema`; align casing/labeling or provide an explicit mapping note."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "excellent",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "Reference-style layout with concise definitions, schemas, and examples plus a clear CTA link fulfills the searchable reference purpose."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer-focused content",
+              "line": 0,
+              "description": "Code-first YAML examples and schema orientation fit integrators; minimal rationale for decision-makers could be added if needed."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Expert-level density",
+              "line": 0,
+              "description": "Assumes reader competence and stays concise; adding optional deep-dive on validation and edge cases would better serve advanced users."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-link",
+              "line": 0,
+              "description": "Clear headings for anchors and a forward link to Distribution & Links aid navigation within the spec."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing outbound references",
+              "line": 0,
+              "description": "No hyperlink to `@blocklet/meta` docs or a canonical person schema reference; add links and consider a small on-page TOC if the page grows."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 4,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Distribution & Links",
+        "description": "Covers fields related to the blocklet's distribution package (`dist`), source code repository, and associated web links like homepage and documentation.",
+        "path": "/spec/distribution-links",
+        "parentId": "/spec",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose",
+              "line": 0,
+              "description": "Polished, concise technical language with consistent terminology (e.g., Blocklet, Blocklet Store); no grammatical issues detected."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section flow",
+              "line": 0,
+              "description": "Logical progression from distribution to repository, links, promotional assets, and stats; clear CTA to next topic, though transitions between subsections are minimal."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage vs plan",
+              "line": 0,
+              "description": "Fully covers dist, repository, links, promotional assets, and stats with schemas and copy‑pasteable YAML examples; actionable and accurate overall."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Repository schema accuracy",
+              "line": 0,
+              "description": "Allowed values for repository.type include 'https' which is not a VCS type; clarify permissible values (e.g., git, svn) and how URL-only strings are parsed."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "dist edit guidance",
+              "line": 0,
+              "description": "dist is described as auto-generated but not explicitly discouraged from manual edits; add a clear note to avoid user modification to prevent store verification issues."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Validation constraints",
+              "line": 0,
+              "description": "Missing precise constraints such as accepted URL schemes, image formats/size for screenshots, integer vs number for size, and integrity algorithm/format requirements; add a constraints table."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Style uniformity",
+              "line": 0,
+              "description": "Uniform field naming, header casing, and example formatting; consistent use of schema blocks and YAML snippets."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "Reference-first structure with schemas and examples supports quick lookup; could add brief validation/checklists for even faster decision-making."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer focus",
+              "line": 0,
+              "description": "Tone and examples suit developers integrating the product; limited architectural rationale for decision makers but acceptable for reference docs."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Depth/edge cases",
+              "line": 0,
+              "description": "Assumes competent readers and provides concise detail; could add advanced tips (e.g., monorepo directory pitfalls, private repos, integrity generation commands)."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links/CTA",
+              "line": 0,
+              "description": "Clear headings and a 'Next' card guide onward navigation; sections are scannable with predictable anchors implied by headings."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Deep-link anchors/TOC",
+              "line": 0,
+              "description": "No explicit per-field anchor references or TOC shown; ensure auto-generated anchors for each field and a sidebar/TOC for fast jumping."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 6,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Execution & Environment",
+        "description": "Describes how to configure the blocklet's execution environment, including the engine, runtime requirements, environment variables, startup scripts, and timeouts.",
+        "path": "/spec/execution-environment",
+        "parentId": "/spec",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall language and tone",
+              "line": 0,
+              "description": "Concise, technically precise prose with minimal fluff; terminology is clear and consistent, supporting quick comprehension for expert readers."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section ordering and flow",
+              "line": 0,
+              "description": "Logical progression from engine → docker → requirements → environments → scripts → timeout; transitions are implicit but adequate for a reference format."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "excellent",
+              "topic": "Coverage and actionable examples",
+              "line": 0,
+              "description": "All key areas (engine, docker, requirements, environments, scripts, timeout) include examples, constraints, and property descriptions with defaults/ranges where relevant, enabling immediate application."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Engine.source property semantics",
+              "line": 0,
+              "description": "The description says source applies when interpreter is 'blocklet', but examples use source with interpreter 'binary'. Clarify that source supports both binary (path to executable) and blocklet (URL/store reference), with examples for each."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Script execution semantics",
+              "line": 0,
+              "description": "Lifecycle script behavior lacks detail (shell used, working directory, environment variables available, exit code handling, log capture). Add a definitive table specifying runtime shell, cwd, env, non-zero exit behavior, and cross-platform notes."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Docker constraints and files inclusion",
+              "line": 0,
+              "description": "States that image and dockerfile are mutually exclusive and that dockerfile must be included in root files, which are concrete, actionable checks for users."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Count mismatch of key areas (English)",
+              "line": 0,
+              "description": "Text says 'five key areas' but lists six (engine, docker, requirements, environments, scripts, timeout). Fix the count or the list to match."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Hook naming convention mismatch",
+              "line": 0,
+              "description": "Table header claims kebab-case, but includes e2eDev (camelCase). Standardize to kebab-case (e.g., e2e-dev) or explicitly document allowed exceptions."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Localization: zh-TW header in hooks table",
+              "line": 0,
+              "description": "In zh-TW, the hooks table column 'When It Runs' remains English. Translate it to keep localization uniform."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Localization: key areas count across translations",
+              "line": 0,
+              "description": "zh-TW claims five key areas while JA and ZH indicate six. Align the number across all locales and with the English source."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast (reference)",
+              "line": 0,
+              "description": "Strong reference orientation with searchable sections and copyable snippets; to further improve, add quick validation steps or checklists (e.g., 'verify engine vs docker setup', 'validate env var regex') for faster troubleshooting."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers vs. decision makers",
+              "line": 0,
+              "description": "Developers are well-served by code-first examples and constraints. Decision makers would benefit from a short trade-offs note (engine vs docker, portability, operational overhead) to aid planning."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Expert depth and edge cases",
+              "line": 0,
+              "description": "Depth fits expert readers; add edge cases such as behavior when both engine and docker are defined, platform-specific nuances for platform/cpu filtering, and precedence rules to strengthen advanced usage."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings, tables, and cross-link",
+              "line": 0,
+              "description": "Clear headings provide anchors; property tables and the link to Interfaces & Services enable forward navigation. Consider adding anchor links in the property lists for faster intra-page jumps."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "TOC and diagram rendering",
+              "line": 0,
+              "description": "No table of contents and D2 diagrams may not render in all contexts. Add a generated TOC and provide image fallbacks (PNG/SVG) or alt-text for the diagram to ensure universal readability."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 8,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Interfaces & Services",
+        "description": "Details the `interfaces` property for exposing web pages, services, and other endpoints. Also covers the configuration of built-in services like authentication.",
+        "path": "/spec/interfaces-services",
+        "parentId": "/spec",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Clear, concise technical language with consistent phrasing and minimal fluff; easy to scan and understand."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section ordering and flow",
+              "line": 0,
+              "description": "Logical progression from concept to schema, special cases, examples, then services and endpoints; transitions are smooth and non-contradictory."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage versus plan",
+              "line": 0,
+              "description": "Fully covers interfaces schema and auth service configuration with actionable examples; aligns with the stated plan."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Endpoints example missing",
+              "line": 0,
+              "description": "No concrete blocklet.yml example for the endpoints array; add a copy-paste snippet to illustrate path scoping and meta usage."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Interface type enumeration",
+              "line": 0,
+              "description": "Uses 'etc.' when listing interface types; provide a complete, authoritative list to improve reference reliability."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Port object mapping example",
+              "line": 0,
+              "description": "Schema mentions object form with internal/external but lacks a concrete YAML example; add one to prevent misconfiguration."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Well-known interface example",
+              "line": 0,
+              "description": "States prefix constraint for well-known but provides no example; include a minimal did.json example for clarity."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Proxy behavior guidance",
+              "line": 0,
+              "description": "Explains service vs direct briefly but lacks decision guidance and implications (security, middleware bypass); add a comparison and use-cases."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Page groups semantics",
+              "line": 0,
+              "description": "pageGroups is listed without explanation or example; define its purpose, allowed values, and impact."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "ignoreUrls pattern syntax",
+              "line": 0,
+              "description": "Does not specify whether patterns use glob, micromatch, or regex; document syntax, matching rules, and examples."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Schema formatting and structure",
+              "line": 0,
+              "description": "Uniform x-field schema blocks across Interfaces, Services, and Endpoints; consistent code fences and property descriptions."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Capitalization of 'blocklet'",
+              "line": 0,
+              "description": "Mix of 'Blocklet' and 'blocklet' when referring to the product/concept; standardize capitalization to reduce ambiguity."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Searchable reference focus",
+              "line": 0,
+              "description": "Reference-style schema details and examples support quick lookup; could further improve by fully enumerating values and adding more examples."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer and decision-maker fit",
+              "line": 0,
+              "description": "Code-first snippets and clear schema suit engineers; brief conceptual framing aids decision-makers, though no architecture diagram is included."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Expert readership depth",
+              "line": 0,
+              "description": "Dense, assumption-friendly explanations with defaults and constraints; minor missed deep dives (e.g., proxy/security trade-offs)."
+            },
+            {
+              "dimension": "navigability",
+              "level": "meets",
+              "topic": "Headings and next link",
+              "line": 0,
+              "description": "Clear headings and a 'Next' link aid linear navigation; basic but functional."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Anchors/TOC and cross-links",
+              "line": 0,
+              "description": "No visible TOC or intra-page anchors to jump to field definitions; add anchors and cross-links (e.g., from properties to examples)."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 2,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Composition (Components)",
+        "description": "Explains how to compose a blocklet from other blocklets using the `components` property, enabling complex, modular applications.",
+        "path": "/spec/composition",
+        "parentId": "/spec",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Clear, polished technical writing with precise terminology and concise sentences that are easy to scan."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from concept to specification, examples, and dependency resolution; no contradictions detected."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Components spec and examples",
+              "line": 0,
+              "description": "Covers the components schema, source variants (store/url), and provides copy-pasteable YAML and JS examples aligned with the plan."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Edge cases: cycles and failure handling",
+              "line": 0,
+              "description": "No guidance on circular dependencies, resolution failures, retries, or partial installs; add behavior definitions and troubleshooting steps."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Optional components semantics",
+              "line": 0,
+              "description": "Example implies only required dependencies are layered but omits how optional components are resolved/installed and when they appear in layers; clarify inclusion rules."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Version resolution details",
+              "line": 0,
+              "description": "Lacks specifics on semver resolution (e.g., pre-release handling, pinning vs ranges, lockfile behavior) and precedence when both store and url are provided; document rules and examples."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Mount point conflicts",
+              "line": 0,
+              "description": "Does not explain how routing conflicts are resolved when parent and child mountPoints overlap or collide; add precedence, validation, and error messages."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Security/trust for direct URLs",
+              "line": 0,
+              "description": "Missing guidance on authenticity verification (signatures, checksums), allowed protocols, and sandboxing for url-based sources; add security recommendations."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting",
+              "line": 0,
+              "description": "Consistent use of terms (components, parent/child, Blocklet Store) and uniform property naming across sections."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "DID format inconsistency",
+              "line": 0,
+              "description": "Examples mix DID formats (e.g., 'z8iZexample...' vs 'did:app:...'); standardize to one canonical format or explain acceptable variants."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Reference + conceptual goals",
+              "line": 0,
+              "description": "Provides searchable field specs and conceptual framing with examples; could be strengthened by validation checklists or quick lookup tables."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer and decision-maker needs",
+              "line": 0,
+              "description": "Code-first snippets and a high-level diagram suit engineers and architects; add brief trade-offs or comparison notes for decision makers."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Expert reader depth",
+              "line": 0,
+              "description": "Dense, assumption-friendly content; add advanced behaviors (resolution strategy, error matrices) to fully satisfy expert expectations."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing cross-links and anchors",
+              "line": 0,
+              "description": "No links to '@blocklet/meta' API docs or Blocklet Store spec; field anchors/IDs are not referenced; add cross-links and per-field anchors for quick jumps."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and code blocks",
+              "line": 0,
+              "description": "Clear section headers and labeled code snippets make scanning and copy-paste straightforward."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 2,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "UI & Theming",
+        "description": "Covers the `navigation` and `theme` properties for defining a blocklet's contribution to the user interface and overall look and feel.",
+        "path": "/spec/ui-theming",
+        "parentId": "/spec",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose and schema descriptions",
+              "line": 0,
+              "description": "Polished, concise technical language with clear field descriptions and constraints; examples are easy to parse and scan."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section flow",
+              "line": 0,
+              "description": "Logical progression from overview to properties, processing, examples, theming, and next steps; no contradictions observed."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable coverage and examples",
+              "line": 0,
+              "description": "Includes accurate field schema, runtime processing steps, and YAML examples (basic and i18n) enabling implementation, with only minor gaps."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting uniformity",
+              "line": 0,
+              "description": "Property names, code formatting, and section naming remain consistent across the document and translations."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "Reference-style sections with field schemas and examples support quick lookup; headings and example blocks aid scanning."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer-focused guidance",
+              "line": 0,
+              "description": "YAML-first configuration examples and concise guidance suit integrators; high-level behavior notes help planners."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Advanced user depth",
+              "line": 0,
+              "description": "Assumes reader competence and covers nontrivial behaviors (component resolution, path normalization, RBAC visibility) without over-explaining."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-section navigation",
+              "line": 0,
+              "description": "Clear H2/H3 headings and a 'Next: Monetization' card support navigation; code blocks are labeled for quick recognition."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "RBAC roles undefined",
+              "line": 0,
+              "description": "role property lists purpose but does not enumerate allowed values or link to RBAC reference, hindering validation and interoperability."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Icon source unspecified",
+              "line": 0,
+              "description": "icon identifier is not tied to a known icon set or naming convention; readers lack guidance on available icons and syntax."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Component mountPoint details",
+              "line": 0,
+              "description": "mountPoint is referenced in path normalization but not defined or shown where to configure; behavior when a referenced component is missing is unclear."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Merging conflict handling",
+              "line": 0,
+              "description": "Recursive merging and dedup are described conceptually but omit conflict rules (e.g., duplicate ids, ordering precedence, placeholder replacement criteria)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Theme value format and precedence",
+              "line": 0,
+              "description": "Background accepts 'URL/color' but lacks precise formats (hex, rgb(a), gradients) and does not explain theming precedence or merging across composed blocklets."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing cross-links",
+              "line": 0,
+              "description": "References to the 'components' section and RBAC are not hyperlinked; readers cannot jump to the related specifications quickly."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Undefined term 'mountPoint'",
+              "line": 0,
+              "description": "Uses mountPoint (camelCase) in prose without prior definition or example; minor style/terminology gap relative to other well-defined fields."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Design rationale (Understand the system)",
+              "line": 0,
+              "description": "Explains how processing works but not why these design choices were made or their trade-offs, limiting architectural understanding."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Decision-maker artifacts",
+              "line": 0,
+              "description": "Lacks architecture diagram or comparison/trade-off table for evaluators; content skews toward implementers only."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 3,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Monetization",
+        "description": "Details the `payment` and `nftFactory` fields, explaining how to configure pricing, revenue sharing, and NFT-based purchases for a blocklet.",
+        "path": "/spec/monetization",
+        "parentId": "/spec",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language and terminology",
+              "line": 0,
+              "description": "Polished, concise prose with consistent, domain-appropriate terminology; examples are clear and readable."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Undefined acronym 'ITX'",
+              "line": 0,
+              "description": "'ITX' appears in the purchase flow without first-use expansion; define the acronym to remove ambiguity."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section flow",
+              "line": 0,
+              "description": "Logical progression from concept overview to configuration, operational flow, and advanced integrity model with smooth transitions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Field coverage and examples",
+              "line": 0,
+              "description": "Thorough explanation of payment, share, componentPrice, and nftFactory with actionable YAML examples and sequence diagrams."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "componentPrice rules ambiguity",
+              "line": 0,
+              "description": "Inclusivity of parentPriceRange bounds, behavior for overlapping rules, rule evaluation order, and default when range is omitted are not specified."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Single-token price vs array semantics",
+              "line": 0,
+              "description": "States only a single token price is supported while 'price' is an array; clarify constraint (e.g., exactly one entry) and behavior if multiple entries are provided."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Rounding and token decimals",
+              "line": 0,
+              "description": "No guidance on token decimals, precision limits, rounding for percentage shares, and handling of residual amounts during distribution."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting uniformity",
+              "line": 0,
+              "description": "Consistent key naming (payment.price/share/componentPrice), backticks for properties, and stable terminology (DID, NFT, factory)."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Example title decorations leak",
+              "line": 0,
+              "description": "Strings like 'icon=mdi:currency-usd' appear in code block titles; standardize or hide from plain-text renders to avoid visual noise."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "excellent",
+              "topic": "Meets reference and architecture purposes",
+              "line": 0,
+              "description": "Combines schema-like field references for quick lookup with flow diagrams and integrity rationale for system understanding."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Validation steps missing",
+              "line": 0,
+              "description": "Lacks quick checks to validate a setup (e.g., dry-run publish, verifying minted NFT and share payouts, common error messages)."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Dual audience fit",
+              "line": 0,
+              "description": "Provides high-level architecture for decision makers and concrete YAML for engineers; tone assumes technical competence."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Developer execution path gaps",
+              "line": 0,
+              "description": "No CLI/API examples for 'blocklet publish' options, retrieving nftFactory, or sample DID wallet payloads; add copy-paste commands."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Advanced integrity section",
+              "line": 0,
+              "description": "paymentIntegrity and cross-store signatures offer depth appropriate for expert readers evaluating trust and security."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Edge cases and ops guidance",
+              "line": 0,
+              "description": "Missing guidance on refunds, NFT transferability/revocation, post-publish price/share changes, and compatibility implications."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and cross-link",
+              "line": 0,
+              "description": "Clear headings provide anchors; includes a follow-on link to Security & Resources to continue the workflow."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Relative link context",
+              "line": 0,
+              "description": "Relative link './spec-security-resources.md' may break in different builds; specify absolute path or confirm site routing."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 4,
+          "ignoreCount": 2,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Security & Resources",
+        "description": "Explains the `signatures` field for ensuring metadata integrity and the `resource` field for defining and bundling shared assets.",
+        "path": "/spec/security-resources",
+        "parentId": "/spec",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language quality",
+              "line": 0,
+              "description": "Polished, concise technical prose with clear terminology and no noticeable grammar or spelling errors; easy to scan for experts."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section flow and argumentation",
+              "line": 0,
+              "description": "Logical progression from concept (security/resources) to specs and utilities; the sequence diagram reinforces the multi-signature flow with no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of signatures and resource specs",
+              "line": 0,
+              "description": "Meets the plan by defining both fields, providing YAML examples, and listing schema fields via x-field blocks; includes practical API utility examples."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting",
+              "line": 0,
+              "description": "Consistent use of terms (Blocklet, Blocklet Store, signatures/resource), uniform YAML/JS examples, and stable field naming across sections."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "excellent",
+              "topic": "Find answers fast (reference)",
+              "line": 0,
+              "description": "Reference-style structure with field-by-field specs, concise examples, and direct API calls enables quick lookup and immediate application."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers and technical decision makers",
+              "line": 0,
+              "description": "Code-first snippets and clear specs suit engineers; brief conceptual framing supports architects; could add a short note on production considerations for security and interoperability."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Expert reader depth",
+              "line": 0,
+              "description": "Assumes competence and stays dense; could add optional deep-dive references for cryptographic canonicalization and DID/key formats to fully satisfy advanced readers."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and cross-reference",
+              "line": 0,
+              "description": "Clear headings and one relevant cross-link aid navigation; code blocks labeled; minor improvement possible with more cross-links to related specs."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Signature canonicalization and payload definition",
+              "line": 0,
+              "description": "Missing normative description of how the signing payload is constructed (canonicalization, field ordering), and precisely how 'excludes'/'appended' alter the digest. Add an algorithmic spec or reference."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Error handling and return semantics",
+              "line": 0,
+              "description": "verifyMultiSig/signResponse/verifyResponse lack documented error modes, return shapes, and failure examples. Specify exceptions, boolean vs. result objects, and sample failure outputs."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Resource exportApi contract",
+              "line": 0,
+              "description": "exportApi lacks HTTP method(s), request/response schema, pagination/filtering, versioning, and auth requirements. Provide a minimal OpenAPI-style schema and example responses."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "External references for DID/keys",
+              "line": 0,
+              "description": "No links to the DID method spec or public key encoding details (e.g., multibase/base58). Add references to the DID method and key format documentation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "signResponse/verifyResponse example realism",
+              "line": 0,
+              "description": "Example verifies with the same wallet that signed, which may mislead inter-service scenarios. Add an example verifying with the sender’s public key on the recipient side."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Custom x-field tags visibility",
+              "line": 0,
+              "description": "x-field/x-field-group tags appear inline; if the output targets end users, these may confuse. Consider rendering them to tables or adding a note explaining the notation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Resource type limit enforcement",
+              "line": 0,
+              "description": "States a limit of 10 resource types but omits enforcement behavior (validation error vs. warning). Clarify validation and tooling behavior when exceeding the limit."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 4,
+              "column": 16,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This function secureCommunicate is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 4,
+          "ignoreCount": 1,
+          "errorCount": 1
+        }
+      },
+      {
+        "title": "API Reference",
+        "description": "Provides a detailed reference for all the utility functions exported by the `@blocklet/meta` library.",
+        "path": "/api",
+        "parentId": null,
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Intro overview and category blurbs",
+              "line": 0,
+              "description": "Clear, polished prose with precise terminology and no grammatical errors; easy to scan and understand."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Capitalization of 'Blocklet' vs 'blocklet runtimes'",
+              "line": 0,
+              "description": "Inconsistent capitalization of 'Blocklet' (proper noun) vs 'blocklet' in phrases like 'custom blocklet runtimes'; standardize casing to reduce ambiguity."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Page structure and flow",
+              "line": 0,
+              "description": "Logical progression from overview to categorized links; transitions are concise though minimal by design for a reference landing page."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing function-level details on this page",
+              "line": 0,
+              "description": "Claims a 'detailed reference' but provides only category links; add at least brief function lists per category or sample signatures to meet expectations."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Examples and parameters",
+              "line": 0,
+              "description": "No code examples or parameter/return tables on this page; include one quick example per category and link to canonical examples on subpages."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast (index role)",
+              "line": 0,
+              "description": "Card grid aids quick discovery and skimmability; consider adding search hints or common task shortcuts to strengthen goal fulfillment."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Understand the system (architecture/rationale)",
+              "line": 0,
+              "description": "No design rationale or architectural context; add a brief 'How these utilities fit together' link or diagram for evaluators."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Developers integrating the API",
+              "line": 0,
+              "description": "Lacks copy-paste code and usage snippets expected by engineers; add minimal snippets or direct deep links to example sections."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "meets",
+              "topic": "Technical decision makers",
+              "line": 0,
+              "description": "High-level summary is acceptable, but adding a short capability matrix or comparison to adjacent packages would better support evaluation."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Expert readers seeking dense reference",
+              "line": 0,
+              "description": "Content is too high-level for experts looking for edge cases and caveats; surface links to advanced topics (validation rules, crypto caveats)."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Category card links and spec cross-link",
+              "line": 0,
+              "description": "Clear, predictable links to subpages and a pointer to the spec; consider breadcrumbs or a compact TOC for faster intra-section jumps."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Anchors/TOC on page",
+              "line": 0,
+              "description": "No TOC or anchors for quick keyboard navigation; add anchors and a sidebar TOC to improve scan-and-jump behavior."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology across translations",
+              "line": 0,
+              "description": "JA/ZH translations mirror the English structure and terms well; keep titles and slugs synchronized when updating."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Parsing & Validation",
+        "description": "Functions for reading, parsing, and validating `blocklet.yml` files. Includes `parse`, `validateMeta`, `fixAndValidateService`, and other validation helpers.",
+        "path": "/api/parsing-validation",
+        "parentId": "/api",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Clear, concise, and technically precise language throughout; no grammatical issues detected."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Document flow",
+              "line": 0,
+              "description": "Sections follow a consistent pattern (intro → workflow → signature → parameters → returns → examples) with no contradictions, enabling smooth comprehension."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "API coverage and accuracy",
+              "line": 0,
+              "description": "Core functions (parse, validateMeta, fixAndValidateService, validateBlockletEntry) are documented with accurate signatures, parameter details, and runnable examples."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Undefined type reference (TComponent)",
+              "line": 0,
+              "description": "defaultStoreUrl references TComponent but the type is not defined or linked; add a short definition or link to the type to avoid ambiguity."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Filesystem checks in validateMeta",
+              "line": 0,
+              "description": "Options ensureFiles/ensureDist imply filesystem validation but validateMeta lacks a base directory; clarify how paths are resolved or note limitations when not reading from disk."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Entry validation specifics",
+              "line": 0,
+              "description": "validateBlockletEntry does not specify concrete checks for dapp (e.g., required files, accepted engine configurations) or for static (expected directory structure); add explicit criteria and example error messages."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Example property mismatch",
+              "line": 0,
+              "description": "validateMeta example logs validatedMeta.title while the provided rawMeta lacks a title; either log name/version for consistency or include title in rawMeta."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Section formatting",
+              "line": 0,
+              "description": "Uniform use of headings (Signature, Parameters, Returns, Example Usage) and stable terminology across sections."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "excellent",
+              "topic": "Reference purpose fit",
+              "line": 0,
+              "description": "Reference-style signatures, parameter tables, examples, and a workflow diagram directly support quick lookup and practical usage; clear CTA to metadata helpers enhances discoverability."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer and architect needs",
+              "line": 0,
+              "description": "Code-first examples satisfy integrators; high-level workflow and rationale excerpts assist technical decision makers; could add brief trade-offs or diagrams for decision criteria."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Expert depth",
+              "line": 0,
+              "description": "Concise and dense technical detail suits advanced users; consider adding edge cases (e.g., schema options examples, DID validation scenarios) for deeper expertise."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Links and anchors",
+              "line": 0,
+              "description": "Cross-links to spec and helpers are present; consider linking type names (TBlockletMeta, TComponent) and options to anchors or schema docs for faster navigation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 23,
+              "column": 9,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable metaWithValidatedServices is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 1,
+              "column": 18,
+              "rule": "lint/style/useNodejsImportProtocol",
+              "severity": "warning",
+              "message": "A Node.js builtin module should be imported with the node: protocol.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 8,
+          "ignoreCount": 1,
+          "errorCount": 2
+        }
+      },
+      {
+        "title": "Metadata Helpers",
+        "description": "Utilities for fetching and processing blocklet metadata from remote URLs. Includes `getBlockletMetaByUrl` and `getSourceUrlsFromConfig`.",
+        "path": "/api/metadata-helpers",
+        "parentId": "/api",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall clarity and tone",
+              "line": 0,
+              "description": "Concise, professional, and technically precise language throughout; terminology (e.g., protocols, caching, validation) is used aptly and consistently."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Document flow",
+              "line": 0,
+              "description": "Logical progression from intro → core fetching → composition → validation; minor room to add explicit transitions or cross-references between related utilities."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage vs plan",
+              "line": 0,
+              "description": "Implements and exceeds the plan by covering getBlockletMetaByUrl and getSourceUrlsFromConfig plus additional utilities, with runnable examples and clear parameter/return sections."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Type references (TBlockletMeta)",
+              "line": 0,
+              "description": "TBlockletMeta is referenced but not defined or linked; add a type definition snippet or link to its API reference to make examples fully actionable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "validateBlockletMeta details",
+              "line": 0,
+              "description": "Default validateFn is mentioned but its signature, behavior, and possible errors are not documented; provide function signature, expected validation rules, and example of a custom validator."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Error semantics",
+              "line": 0,
+              "description": "Error behaviors are underspecified (e.g., HTTP status handling, JSON parse errors, aggregate error shape from Promise.any); document error types/messages and include a structured error example."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Caching specifics",
+              "line": 0,
+              "description": "LRU cache is noted but lacks configuration details (size/TTL, invalidation strategy, cache keys); include defaults and options to tune or disable cache."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "DID derivation in composition",
+              "line": 0,
+              "description": "Example notes 'DID is derived from the name' without explaining the derivation algorithm; add a brief rule or link to DID derivation docs and edge cases (collisions, normalization)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Runtime/platform support",
+              "line": 0,
+              "description": "Runtime constraints (Node vs browser, ESM/CJS compatibility, required Node version) are not stated; specify supported environments and any polyfills needed (e.g., Promise.any)."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Formatting and structure",
+              "line": 0,
+              "description": "Uniform use of sections, headings, and x-field metadata blocks; consistent protocol and function naming conventions across the document."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Return type precision",
+              "line": 0,
+              "description": "Some returns use Promise<any> while others are specific (Promise<TBlockletMeta>); standardize to precise types and include union shapes (e.g., { meta, url }) where applicable."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "Reference-style with clear parameters/returns and copy‑paste examples; could add a compact summary table or quick‑reference bullets per function for faster scanning."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers and decision makers",
+              "line": 0,
+              "description": "Developers get code-first guidance; however, decision-makers would benefit from brief design trade-offs (e.g., HEAD vs GET for validation, Promise.any rationale) or a small architecture sketch."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Depth for expert readers",
+              "line": 0,
+              "description": "Covers advanced touches (LRU cache, HEAD validation, Promise.any) but lacks deeper operational details (timeouts, retry policy, concurrency controls) valued by experts."
+            },
+            {
+              "dimension": "navigability",
+              "level": "meets",
+              "topic": "Headings and anchors",
+              "line": 0,
+              "description": "Clear heading hierarchy provides basic anchor navigation; no explicit TOC or cross-links included."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing cross-references to types/functions",
+              "line": 0,
+              "description": "No links to TBlockletMeta or validateBlockletMeta definitions and no cross-linking between related helpers; add inline links to type docs and related functions."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "External references",
+              "line": 0,
+              "description": "Mentions Promise.any and HEAD validation without linking to MDN/specs; add authoritative links and note polyfill guidance where relevant."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 5,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Component & State Utilities",
+        "description": "A collection of helper functions for working with blocklet state objects, such as traversing component trees, finding specific components, checking statuses, and extracting information.",
+        "path": "/api/component-state-utilities",
+        "parentId": "/api",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall clarity and tone",
+              "line": 0,
+              "description": "Clear, concise technical prose with consistent terminology; easy to scan for experts."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Code block artifacts",
+              "line": 0,
+              "description": "Inline markers like 'Function Signature icon=logos:typescript' and 'icon=logos:javascript' appear inside code fences, distracting readers; remove or render badges outside code."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section organization",
+              "line": 0,
+              "description": "Logical grouping by task (traversal, search, identity, config, status, etc.) with smooth transitions between sections."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "Wrapper functions context",
+              "line": 0,
+              "description": "Mentions forEachChild/forEachChildSync as wrappers but omits their signatures, breaking local continuity; include brief signatures to maintain flow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage and examples",
+              "line": 0,
+              "description": "Broad feature coverage with actionable examples for core APIs like forEachBlocklet and findComponent."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing signatures",
+              "line": 0,
+              "description": "Several functions lack TypeScript signatures (forEachChild, forEachChildSync, filterComponentsV2, identity/name getters, status checks); add signatures for parity and precision."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Sparse examples",
+              "line": 0,
+              "description": "Many utilities (findComponentById, getSharedConfigObj, findWebInterfacePort, getAppUrl, getBlockletServices) lack usage examples; provide minimal copy-paste snippets."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Undeclared types",
+              "line": 0,
+              "description": "Types like TComponent and TComponentPro are referenced without definition or links; add type aliases or link to the type reference section."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Import path inconsistency",
+              "line": 0,
+              "description": "Narrative refers to '@blocklet/meta' while examples import from '@blocklet/meta/lib/util'; standardize or explain the recommended import path."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and style",
+              "line": 0,
+              "description": "Function names, headings, and table formatting are largely uniform across sections."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Versioned names without rationale",
+              "line": 0,
+              "description": "Versioned identifiers (filterComponentsV2, resourcesV2) appear without explanation; add notes on differences and migration guidance."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Type naming inconsistency",
+              "line": 0,
+              "description": "Use of both TComponent and TComponentPro without context may confuse; clarify when each type applies."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "excellent",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "Reference-style layout, concise descriptions, and targeted examples support quick lookup and copy‑paste use."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer orientation",
+              "line": 0,
+              "description": "Code-first examples, clear signatures, and practical utilities suit engineers integrating the SDK."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Decision-maker needs",
+              "line": 0,
+              "description": "Limited architectural rationale or trade-offs; add brief context or links for evaluators and planners."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Expert density",
+              "line": 0,
+              "description": "Assumes competence and avoids over-explaining; depth generally matches advanced users."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Edge cases and performance",
+              "line": 0,
+              "description": "Lacks guidance on traversal performance (parallel vs concurrencyLimit), error handling, and large-tree behavior; add tips and caveats."
+            },
+            {
+              "dimension": "navigability",
+              "level": "meets",
+              "topic": "Headings and structure",
+              "line": 0,
+              "description": "Clear section headings provide basic navigation and likely support an auto-generated TOC."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Language variants co-located",
+              "line": 0,
+              "description": "Multiple translations are embedded inline, increasing scroll and search noise; provide language toggles or separate pages with anchors."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Cross-links and anchors",
+              "line": 0,
+              "description": "Summary tables and function lists lack per-function anchors and cross-links to definitions; add anchors and link entries for faster jumping."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 6,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "DID & Wallet Utilities",
+        "description": "Functions for handling DIDs and wallets within the blocklet context, including creating blocklet-specific DIDs, generating wallets, and extracting user information.",
+        "path": "/api/did-wallet-utilities",
+        "parentId": "/api",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language clarity",
+              "line": 0,
+              "description": "Concise, polished phrasing with consistent technical terminology; easy to scan and understand."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section flow and structure",
+              "line": 0,
+              "description": "Logical progression from blocklet identity to wallet generation to user helpers; examples placed directly under corresponding APIs."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage vs. plan",
+              "line": 0,
+              "description": "Implements the plan with actionable API references and runnable examples for core functions; parameters/returns documented."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "WalletObject shape unspecified",
+              "line": 0,
+              "description": "Return type is described as 'WalletObject' but its schema (fields, methods, types, error behavior) is not defined; hampers integration without peeking into SDK."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Underspecified type parameter 'DIDType'",
+              "line": 0,
+              "description": "getApplicationWallet mentions type: DIDType|'default'|'eth'|'ethereum' but the DIDType enum/variants are not documented."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "toBlockletDid determinism and validation",
+              "line": 0,
+              "description": "Does not specify how the DID is derived (algorithm, hash, encoding), determinism guarantees, or error conditions for invalid inputs."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "getBlockletInfo secret derivation",
+              "line": 0,
+              "description": "'secret' is described as a derived secret hash without stating source inputs or algorithm, limiting reproducibility and security review."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "getBlockletInfo appUrl provenance",
+              "line": 0,
+              "description": "'appUrl' is listed but its resolution order (env, blocklet.yml fields, server config) is not explicitly defined."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "User helpers examples coverage",
+              "line": 0,
+              "description": "No example usage for getConnectedAccounts or getSourceProviders; the table lists them but code only shows a subset."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Security guidance omissions",
+              "line": 0,
+              "description": "Handling of secret keys (env var naming, rotation, storage, least-privilege guidance) is not addressed; important for production use."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Formatting and headings",
+              "line": 0,
+              "description": "Uniform heading hierarchy, parameter/return blocks, and code example style across sections."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "'SK' vs 'secret key' terminology",
+              "line": 0,
+              "description": "Abbreviation 'SK' and the phrase 'secret key' are used interchangeably; recommend standardizing to one term."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "'passportColor' term across locales",
+              "line": 0,
+              "description": "English uses 'passport' while zh-TW implies 'digital wallet' and zh uses '通行证'; terminology should be aligned across translations."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Parameter naming vs. type",
+              "line": 0,
+              "description": "toBlockletDid parameter named 'name' but type allows Buffer; suggest a neutral name like 'input' to avoid implying string-only."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "excellent",
+              "topic": "Find answers fast (reference)",
+              "line": 0,
+              "description": "API-centric reference with clear parameter/return docs and copy-paste examples directly supports quick lookup and implementation."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers vs. decision makers",
+              "line": 0,
+              "description": "Well-suited for engineers with code-first examples; lacks higher-level architecture/trade-off notes for technical decision makers."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Expert reader depth",
+              "line": 0,
+              "description": "Dense, assumes competence; could be strengthened with explicit edge cases, error codes, and performance/compatibility notes."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and cross-link",
+              "line": 0,
+              "description": "Clear section anchors and a concluding cross-link to Security Utilities aid navigation within the doc set."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "TOC and code fence portability",
+              "line": 0,
+              "description": "No table of contents; code fences include titles/icons in language tag which may not render outside the site’s tooling."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Relative link robustness",
+              "line": 0,
+              "description": "Link to './api-security-utilities.md' assumes specific structure; consider verifying or adding absolute doc route for reliability."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 5,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Security Utilities",
+        "description": "Functions for cryptographic operations, such as signing responses, verifying signatures, and managing multi-signature verification for metadata.",
+        "path": "/api/security-utilities",
+        "parentId": "/api",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language quality",
+              "line": 0,
+              "description": "Clear, concise technical prose with consistent terminology (e.g., signature, wallet, payload) and no noticeable grammatical errors."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section ordering and flow",
+              "line": 0,
+              "description": "Functions progress from simple (sign/verify) to complex (multi-sig, vault) with examples placed directly after descriptions; overall logical flow is strong."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "verifyVault error handling example",
+              "line": 0,
+              "description": "Example wraps verifyVault in try/catch while throwOnError defaults to false; this can mislead readers about when exceptions are thrown. Show both modes explicitly."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing type references",
+              "line": 0,
+              "description": "Types WalletObject, TBlockletMeta, and VaultRecord are referenced but not defined or linked; readers cannot see required fields or shapes."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Mutation semantics of signResponse",
+              "line": 0,
+              "description": "Unclear whether signResponse mutates the input object by adding $signature or returns a new object; this impacts immutability expectations."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Delegation details in verifyMultiSig",
+              "line": 0,
+              "description": "Mentions JWT-based delegation but omits required claims, validation steps (issuer/audience/exp), and trust model; insufficient for implementation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Diagnostic output on verification failure",
+              "line": 0,
+              "description": "verifyResponse/verifyMultiSig/verifyVault only document boolean/string outcomes without enumerating failure reasons; reduces debuggability. Suggest structured result or error codes."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Cryptographic specifics",
+              "line": 0,
+              "description": "Hash/signature algorithms, curve, digest, and encoding (e.g., hex/base64) are not specified; interoperability and security review are hindered."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Import path inconsistency",
+              "line": 0,
+              "description": "verifyMultiSig example imports from '@blocklet/meta/lib/verify-multi-sig' while others import from '@blocklet/meta'; standardize on public API import path."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Parameter naming for app identifier",
+              "line": 0,
+              "description": "Parameter named appPid but examples use appDid and description says application's DID; unify naming and meaning across text and code."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "excellent",
+              "topic": "Find answers fast (reference)",
+              "line": 0,
+              "description": "Provides per-function parameter tables, return types, and copy-pasteable examples; highly searchable and task-oriented."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers integrating the API",
+              "line": 0,
+              "description": "Code-first examples and precise descriptions suit engineers; however, there is limited architecture/trade-off context for decision makers."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Decision-maker perspective",
+              "line": 0,
+              "description": "Lacks high-level comparison, risks, and trade-offs for multi-sig and vault approaches that technical decision makers often need."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Expert reader depth",
+              "line": 0,
+              "description": "Covers advanced topics (multi-sig, chained trust) succinctly; could add edge cases (ordering guarantees, clock skew, replay) and performance notes."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing cross-links",
+              "line": 0,
+              "description": "No links to type definitions, blocklet.yml schema, DID/wallet docs, or related modules; add anchors and references for quick navigation."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Diagram rendering fallback",
+              "line": 0,
+              "description": "D2 code blocks provided without note or fallback; include rendered images or link to diagrams to avoid broken visuals in unsupported renderers."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 4,
+          "ignoreCount": 2,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Navigation Utilities",
+        "description": "Functions for parsing and processing the `navigation` property from a blocklet's metadata and state to build dynamic user interfaces.",
+        "path": "/api/navigation-utilities",
+        "parentId": "/api",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Clear, polished technical language with precise terminology (e.g., navigation items, components, sections) and concise explanations; easy to scan and understand."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Core Processing Flow and structure",
+              "line": 0,
+              "description": "Logical progression from overview to processing diagram to API details and examples; no contradictions; transitions are explicit and reinforce understanding."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "parseNavigation and key helpers coverage",
+              "line": 0,
+              "description": "Primary API (parseNavigation) and two helpers (flattenNavigation, nestNavigation) are documented with parameters and examples that are actionable for implementation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Undocumented exports (deepWalk, splitNavigationBySection, filterNavigation, joinLink)",
+              "line": 0,
+              "description": "Several exported helpers are only described at a high level without parameter/return details or examples; add signatures, options, constraints, and minimal usage snippets to make them immediately usable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing type/interface definitions",
+              "line": 0,
+              "description": "Shapes for NavigationItem, ComponentItem, and the blocklet state are referenced but not defined; provide TypeScript interfaces (including optional fields, enums like section, and example objects) to reduce ambiguity."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Promised features lack guidance (i18n, duplicate/access filtering)",
+              "line": 0,
+              "description": "The doc claims i18n handling and duplicate/inaccessible item filtering, but offers no examples or configuration details; include examples (e.g., localized titles, visibility rules, auth/role checks) and how conflicts are resolved."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Section formatting and patterns",
+              "line": 0,
+              "description": "Parameter/return sections are consistently structured; headings, code blocks, and callouts follow a uniform pattern that aids scanning."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "flattenNavigation depth semantics",
+              "line": 0,
+              "description": "States 'depth: number' where 'A depth of 1 means full flattening,' which conflicts with typical expectations; clarify the flattening model with a truth table (depth values vs output) and state the actual default explicitly."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "ID normalization in example output",
+              "line": 0,
+              "description": "Example shows input id 'home' becoming '/home' without explaining the ID patching rule; document ID generation/normalization (prefixing, path joining, uniqueness strategy) to avoid surprises."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast & Understand the system",
+              "line": 0,
+              "description": "Balances reference (parameters, examples) with system understanding (processing diagram). To fully meet the ‘find answers fast’ goal, add a quick-reference table summarizing all helpers and options."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer-centric tone and artifacts",
+              "line": 0,
+              "description": "Code-first examples and precise descriptions match integrators’ needs; architects get a high-level diagram. Could further help decision makers with brief notes on trade-offs or extensibility points."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Expert depth and optional detail",
+              "line": 0,
+              "description": "Concise, assumes competence, and focuses on advanced tasks; add a short section with edge cases (absolute vs relative links, missing components, multi-section items) to better serve advanced readers."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Anchors and cross-links",
+              "line": 0,
+              "description": "Clear headings and a forward link to URL/Path utilities aid flow. Consider adding a mini-TOC and intra-page links (e.g., from helper list to detailed sections) for faster jumping."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 3,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "URL & Path Utilities",
+        "description": "Helpers for creating URL-friendly strings and validating URL paths, useful for generating clean and valid routes.",
+        "path": "/api/url-path-utilities",
+        "parentId": "/api",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language and tone",
+              "line": 0,
+              "description": "Clear, concise, and technically precise language throughout; terminology is consistent and easy to parse for engineers."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Structure and section ordering",
+              "line": 0,
+              "description": "Logical flow from recommended utilities to stricter checks and then deprecated APIs; minor opportunity to add a short intro summary per function group to strengthen transitions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage and examples",
+              "line": 0,
+              "description": "Implements the plan with actionable descriptions, parameters, returns, and copy-paste examples for each function; mostly accurate and useful."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Uppercase handling mismatch",
+              "line": 0,
+              "description": "urlPathFriendly examples preserve uppercase letters, while isValidUrlPath regex only allows lowercase a–z. Clarify policy (e.g., enforce lowercase, or update regex to include A–Z) and align examples accordingly."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "ASCII claim vs actual allowed set",
+              "line": 0,
+              "description": "Text says 'ASCII only' yet regex restricts to [a-z0-9/\\-._], excluding valid ASCII letters A–Z and some safe punctuation. Specify exact allowed set and rationale; update regex description or pattern."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "checkLink query/hash and relative-path semantics",
+              "line": 0,
+              "description": "Behavior for query strings, fragments, and relative paths without leading '/' is unspecified. Document whether '/a?b=c#d' and 'a/b' are accepted, with examples and precise rules."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "'Segment' vs 'path' terminology",
+              "line": 0,
+              "description": "isValidUrlPath says 'path segment' but the regex allows '/', implying full path. Standardize wording to 'path' or restrict slashes if truly a segment."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Export style within module",
+              "line": 0,
+              "description": "Examples mix default export (urlPathFriendly) and named exports (isValidUrlPath, checkLink) from the same module without explanation. Note export patterns or present a consistent import style block."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Deprecated section formatting and guidance",
+              "line": 0,
+              "description": "Consistent deprecation callouts and clear migration guidance to the new utilities."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "excellent",
+              "topic": "Find answers fast (reference)",
+              "line": 0,
+              "description": "Reference-style API docs with signatures, parameter blocks, return types, and concise examples directly support fast lookup and usage."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers integrating the API",
+              "line": 0,
+              "description": "Code-first, copy-paste examples and module paths suit engineers; could be strengthened with TypeScript signatures and a quick-reference table."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Expert reader depth",
+              "line": 0,
+              "description": "Includes patterns and constraints succinctly, matching expert expectations without over-explaining basics."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Edge cases and advanced guidance",
+              "line": 0,
+              "description": "Missing notes on Unicode normalization, percent-encoding, dot-segments ('.'/'..'), trailing periods, and Windows-reserved characters. Add a brief 'Edge cases' subsection."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and section anchors",
+              "line": 0,
+              "description": "Clear H2/H3 headings per function and a distinct 'Deprecated' section improve scanning and linking."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "TOC and intra-doc cross-links",
+              "line": 0,
+              "description": "No quick TOC or cross-links (e.g., from deprecated APIs to replacements). Add a mini TOC and 'See also' links for faster navigation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 5,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable cleanPath is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 10,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable cleanedExtras is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 15,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable noSlashes is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 4,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable result1 is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 8,
+              "column": 7,
+              "rule": "lint/correctness/noUnusedVariables",
+              "severity": "warning",
+              "message": "This variable result2 is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 6,
+          "ignoreCount": 0,
+          "errorCount": 2
+        }
+      },
+      {
+        "title": "File Utilities",
+        "description": "Low-level functions for reading, writing, and locating `blocklet.yml` files on the filesystem, and custom Joi extensions for file validation.",
+        "path": "/api/file-utilities",
+        "parentId": "/api",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Concise, polished technical language with consistent terminology and clear parameter/return descriptions enhances quick comprehension."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Document flow",
+              "line": 0,
+              "description": "Logical progression from file handlers to Joi extensions with clean sectioning; transitions are implicit but clear."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "select() selection order",
+              "line": 0,
+              "description": "Behavior when both blocklet.yml and blocklet.yaml exist is not specified; selection precedence is unclear for users."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "read() error handling",
+              "line": 0,
+              "description": "Missing detail on how parse errors, missing files, or malformed YAML are surfaced (throw vs. return), limiting actionable guidance."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "update() write semantics",
+              "line": 0,
+              "description": "No information on atomic writes, comment preservation, indentation/line-ending configuration, or failure modes; impacts reliability and diffs."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "TBlockletMeta reference",
+              "line": 0,
+              "description": "Type TBlockletMeta is referenced but not linked or defined; readers cannot verify expected schema/fields."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "ESM/CJS mismatch in example",
+              "line": 0,
+              "description": "fileExtension example uses import syntax (ESM) with __dirname (CJS-only), causing runtime errors in Node ESM without additional setup."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "fileExtension API surface",
+              "line": 0,
+              "description": "Only the exists() rule is demonstrated; lacks enumeration of other available rules/options, reducing completeness for reference use."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "select() error message specificity",
+              "line": 0,
+              "description": "Example error message mentions only 'blocklet.yml' though the function searches both .yml and .yaml; may mislead users."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence info strings",
+              "line": 0,
+              "description": "Fences like '```javascript Joi Schema with fileExtension icon=logos:javascript' include extra labels that may break standard Markdown highlighting/rendering."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Custom Joi type casing",
+              "line": 0,
+              "description": "Inconsistent naming conventions between file() (lowercase) and DID() (uppercase); consider standardizing or explaining the distinction."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Error message capitalization",
+              "line": 0,
+              "description": "Message uses 'did' lowercase while the type name is 'DID()'; minor capitalization inconsistency."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "Reference-style sections with parameters/returns and copyable examples support quick lookup; minor gaps remain in API exhaustiveness."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developer focus",
+              "line": 0,
+              "description": "Code-first, concise tone and JS examples fit integrator needs; TypeScript types and advanced options could further improve fit."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Expert expectations",
+              "line": 0,
+              "description": "Lacks edge cases and advanced notes (Windows path case-sensitivity, symlinks, concurrent writes, performance), below expert-level depth."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Sections and links",
+              "line": 0,
+              "description": "Clear function-level headings and cross-links (Joi site, Parsing & Validation) aid navigation; anchors likely generated from headings."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Localized code fences",
+              "line": 0,
+              "description": "JA and ZH translations retain nonstandard fence labels; ensure uniform, renderer-compatible formatting across locales."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 4,
+              "column": 1,
+              "rule": "lint/style/useConst",
+              "severity": "warning",
+              "message": "This let declares a variable that is only assigned once.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 2,
+              "column": 18,
+              "rule": "lint/style/useNodejsImportProtocol",
+              "severity": "warning",
+              "message": "A Node.js builtin module should be imported with the node: protocol.",
+              "source": "biome-lint",
+              "level": "minor"
+            },
+            {
+              "file": "code.js",
+              "line": 2,
+              "column": 8,
+              "rule": "lint/correctness/noUnusedImports",
+              "severity": "warning",
+              "message": "This import is unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 6,
+          "ignoreCount": 0,
+          "errorCount": 2
+        }
+      },
+      {
+        "title": "Miscellaneous Utilities",
+        "description": "A collection of other useful utilities, including communication channel helpers and identity icon (Blockies) generation.",
+        "path": "/api/misc-utilities",
+        "parentId": "/api",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Concise, polished wording and consistent terminology make the reference easy to read; only minor stylistic nits."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Section flow and logical structure",
+              "line": 0,
+              "description": "Clear organization from overview to APIs and examples; no contradictions and smooth progression across utilities."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of channel utilities and Blockies",
+              "line": 0,
+              "description": "Core APIs are documented with parameters, returns, and runnable examples; content is largely accurate and actionable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "parseChannel examples gap",
+              "line": 0,
+              "description": "Missing parse examples for APP and EVENT_BUS types; add sample inputs and returned object shapes to complete coverage."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Channel format specification",
+              "line": 0,
+              "description": "No formal spec or regex for channel formats (DID, app public, eventbus, relay, component); add patterns/validation rules and allowed characters (e.g., topic constraints)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Error handling details",
+              "line": 0,
+              "description": "parseChannel mentions throwing on invalid input but lacks error type, message schema, and example invalid cases; document specific failure modes."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Blockies behavior and constraints",
+              "line": 0,
+              "description": "createBlockiesSvg lacks notes on determinism, input constraints (empty/very short strings), color palette/algorithm, and performance guidance; add these to aid expert use."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Import guidance",
+              "line": 0,
+              "description": "Examples import from '@blocklet/meta/lib/util' without noting top-level import or ESM/CJS usage; clarify recommended import paths and tree-shaking considerations."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence language specifiers",
+              "line": 0,
+              "description": "Nonstandard code block headers (e.g., ```javascript Parsing Various Channels icon=...); standardize to language-only fences with separate captions to ensure tooling compatibility."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Unused import in examples",
+              "line": 0,
+              "description": "CHANNEL_TYPE is imported but not used in the parse examples; remove or demonstrate usage for consistency."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and type names",
+              "line": 0,
+              "description": "Channel type names (APP, COMPONENT, RELAY, EVENT_BUS, DID) are used consistently across lists and examples."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Find answers fast",
+              "line": 0,
+              "description": "Reference-style documentation with copy-paste examples aligns with quick lookup; could further improve with edge-case notes and quick validation checklists."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Developers integrating API",
+              "line": 0,
+              "description": "Code-first presentation and concise descriptions suit engineers; adding constraints and failure modes would better serve production integration."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Expert-level depth",
+              "line": 0,
+              "description": "Lacks advanced details (limits, performance, determinism, validation edge cases) expected by expert readers; add deep-dive notes or links."
+            },
+            {
+              "dimension": "navigability",
+              "level": "meets",
+              "topic": "Headings and basic structure",
+              "line": 0,
+              "description": "Headings and sections are clear; adding cross-links (e.g., to DID spec, related modules) and anchors for each function would enhance navigation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [
+            {
+              "file": "code.js",
+              "line": 1,
+              "column": 24,
+              "rule": "lint/correctness/noUnusedImports",
+              "severity": "warning",
+              "message": "Several of these imports are unused.",
+              "source": "biome-lint",
+              "level": "minor"
+            }
+          ],
+          "totalCount": 6,
+          "ignoreCount": 2,
+          "errorCount": 1
+        }
+      }
+    ]
+  }
+}

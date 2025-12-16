@@ -1,0 +1,2911 @@
+{
+  "documentInfo": {
+    "projectName": "AIGNE WebSmith",
+    "projectDesc": "AIGNE WebSmith is a powerful, AI-driven website generation tool built on the AIGNE Framework.",
+    "projectLogo": "https://websmith.aigne.io/.well-known/service/blocklet/logo",
+    "documentPurpose": [
+      "getStarted",
+      "completeTasks"
+    ],
+    "targetAudienceTypes": [
+      "endUsers"
+    ],
+    "readerKnowledgeLevel": "Reader Knowledge Level - Is a total beginner, starting from scratch : New to this domain/technology entirely \nContent: Define terms, explain concepts, assume nothing.\nStructure: Linear progression, prerequisite checks.\nTone: Patient, educational, confidence-building.",
+    "documentationDepth": "balancedCoverage",
+    "targetAudience": "End users (non-technical)"
+  },
+  "metadata": {
+    "version": "0.1.0",
+    "generatedBy": "AIGNE Doc Smith",
+    "generatedAt": "2025-10-11T01:47:12.819Z",
+    "documentCount": 24
+  },
+  "structureEvaluation": {
+    "type": "document-structure",
+    "results": {
+      "baseline": 80,
+      "details": [
+        {
+          "dimension": "purposeCoverage",
+          "level": "excellent",
+          "topic": "Quickstart (<30 min)",
+          "description": "Dedicated onboarding pathway maps directly to the goal: Overview → Getting Started → Installation → Preparing Your Content → Your First Website, promising a first site in under 30 minutes with a single command and a simple config.",
+          "line": 0
+        },
+        {
+          "dimension": "purposeCoverage",
+          "level": "good",
+          "topic": "Complete specific tasks",
+          "description": "Core Tasks section cleanly decomposes workflows (generate, publish, update, translate, themes, components, chat, prefs, history, clear) into task-focused modules. Lacks per-task troubleshooting and sample scenarios, preventing an Excellent rating.",
+          "line": 0
+        },
+        {
+          "dimension": "audienceCoverage",
+          "level": "minor",
+          "topic": "End users (non-technical) fit",
+          "description": "Content is command-line centric (CLI, config files). For non-technical users who expect UI-first, the structure lacks explicit no-code pathways, screenshots, and role labels. The 'chat' flow is still a CLI command, which may intimidate this audience.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "Layered depth progression",
+          "description": "Clear progression from high-level Overview to actionable Getting Started to task-oriented Core Tasks and finally Reference; aligns with Balanced coverage request.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "Publishing pathways clarity",
+          "description": "Publishing is split into Cloud, existing infra, and new dedicated site, enabling users to pick the route that matches their context with minimal confusion.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "good",
+          "topic": "Reference presence",
+          "description": "Reference includes Command Line Reference and Changelog, supporting deeper exploration and version awareness expected in Balanced coverage.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Missing configuration schema",
+          "description": "No configuration file schema/spec or examples under Reference. For task reliability and advanced use, a formal config reference is needed.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Lack of troubleshooting/FAQ",
+          "description": "No centralized Troubleshooting or FAQ to cover common errors (install issues, auth, DNS propagation, build failures), reducing practical resilience of workflows.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Path–title mismatch",
+          "description": "Title 'Clearing Workspace and Data' vs path '/core-tasks/clearing-generated-content' are semantically misaligned; rename one for consistency and findability.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "IA nesting inconsistency",
+          "description": "'Updating Website Structure' is nested under 'Updating Website Content'; structure changes are conceptually separate from content edits and merit a sibling placement.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Title casing inconsistency",
+          "description": "Module 'Publish to your own website' uses sentence case while adjacent publishing titles use title case; minor hygiene issue affecting polish.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Missing prerequisites/system requirements",
+          "description": "Installation lacks explicit OS support, minimum versions, dependencies, and network/proxy notes, which commonly block first-run success for new users.",
+          "line": 0
+        },
+        {
+          "dimension": "depthCoverage",
+          "level": "minor",
+          "topic": "Examples gallery/templates absent",
+          "description": "Balanced coverage requests multiple examples; there is no gallery of sample configs or templates to accelerate adoption and illustrate variations.",
+          "line": 0
+        }
+      ]
+    }
+  },
+  "documentEvaluations": {
+    "type": "document-content",
+    "results": [
+      {
+        "title": "Overview",
+        "description": "Provides a high-level introduction to AIGNE WebSmith, explaining what it does, its key features, and how it helps users automatically create professional websites.",
+        "path": "/overview",
+        "parentId": "",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overview and features prose",
+              "line": 0,
+              "description": "Polished, concise language with clear sentences and consistent tone; easy to scan and understand."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Overall structure and flow",
+              "line": 0,
+              "description": "Logical progression from Overview → Key Features → How It Works → Who it’s for → Next Steps with explicit CTA; numbering in workflow reinforces sequence."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "excellent",
+              "topic": "Alignment to content plan",
+              "line": 0,
+              "description": "Fully covers what the tool does, core features, and how it helps; includes concrete generate/publish commands and a next-step link to start."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Command formatting",
+              "line": 0,
+              "description": "Commands are inline code in text but single-quoted in the diagram; recommend standardizing to inline code formatting for consistency across contexts."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Selected purposes vs. page type",
+              "line": 0,
+              "description": "Chosen purposes emphasize quick start or task completion, while this page is an overview; relies on external Getting Started to fulfill purpose. Add a mini quick-start checklist or inline ‘try it now’ box to better meet the purpose."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "CLI reliance for non-technical users",
+              "line": 0,
+              "description": "Non-technical audience may be intimidated by terminal commands; include copy-paste snippets, expected output, or note about a simple installer/GUI alternative to reduce friction."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Raw D2 diagram block",
+              "line": 0,
+              "description": "Exposed D2 code can confuse end users; replace with a rendered diagram image or a simple numbered flow graphic."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Lack of visuals/screenshots",
+              "line": 0,
+              "description": "No screenshots or previews to anchor expectations for non-technical readers; add a sample generated page preview and a publish confirmation screenshot."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Unexplained terms",
+              "line": 0,
+              "description": "Terms like “SEO-optimized,” “responsive,” and “components” appear without definitions; add brief explanations or a tooltip/glossary link."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Unintroduced concepts",
+              "line": 0,
+              "description": "References to “AIGNE Framework” and “AI agents” lack context; add one-line descriptions or links to foundational pages."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "CTA and sectioning",
+              "line": 0,
+              "description": "Clear sectional headings and a single, focused CTA to Getting Started; consider adding links to template gallery or feature deep dives for optional exploration."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Capitalization/hyphenation",
+              "line": 0,
+              "description": "Inconsistent styling: “AI-driven” (overview) vs. “AI-Powered” (card title). Standardize capitalization and hyphenation rules."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Getting Started",
+        "description": "Guides new users through the essential first steps, from installation to generating and viewing their first website in under 30 minutes.",
+        "path": "/getting-started",
+        "parentId": "",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language quality",
+              "line": 0,
+              "description": "Plain, polished sentences with clear promises (e.g., under 30 minutes); error-free grammar and easy-to-scan phrasing."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section flow",
+              "line": 0,
+              "description": "Logical progression from overview to process, to next steps via cards, then summary/next actions; transitions are explicit."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "Process diagram labeling",
+              "line": 0,
+              "description": "In the D2 diagram, the arrow label 'Define Your Website’s Goal' conflicts with Stage 2 'Preparing Your Content'; align phrasing to avoid confusion."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "meets",
+              "topic": "Scope of this page",
+              "line": 0,
+              "description": "Acts as a high-level gateway to installation/content prep/first run; appropriate overview but lacks in-page actionable steps by design."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Working example visibility",
+              "line": 0,
+              "description": "No quick example command or minimal 'hello world' preview on this page; add a one-command example and expected output to reinforce quick start."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Terminology expansion",
+              "line": 0,
+              "description": "Uses 'CLI Tool' in diagram without nearby first-use expansion while elsewhere 'Command Line Interface (CLI)' is used; standardize first-use expansion and subsequent acronym use."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Stage naming consistency",
+              "line": 0,
+              "description": "Diagram arrow label ('Define Your Website’s Goal') does not match Stage 2 ('Preparing Your Content'); unify terminology across labels and descriptions."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Link format style",
+              "line": 0,
+              "description": "Cards use clean route paths while the summary links to './core-tasks.md'; standardize to route-style links to match the rest of the doc set."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Get started quickly CTA",
+              "line": 0,
+              "description": "Clear calls-to-action via three cards that map to the minimal path to first success; supports rapid onboarding."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Validation of success",
+              "line": 0,
+              "description": "No immediate success criteria on this page (e.g., 'You should see your site at http://localhost:...'); add a short validation note to cement the quick-start outcome."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Tone for non-technical users",
+              "line": 0,
+              "description": "Reassuring tone ('no prior coding knowledge') and simple wording fit end users new to the domain."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Technical-looking diagram code",
+              "line": 0,
+              "description": "The raw D2 code block may intimidate non-technical readers; replace with a rendered diagram or simple graphic."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Acronym clarity",
+              "line": 0,
+              "description": "'CLI' appears in the diagram without context; ensure the first in-body mention expands the acronym before using it standalone."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Complexity control",
+              "line": 0,
+              "description": "Breaks the journey into three simple stages and highlights one-command generation, matching beginner expectations."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Prerequisites visibility",
+              "line": 0,
+              "description": "No upfront checklist (OS support, internet access, account login) is provided; add a brief prerequisites box to prevent beginner roadblocks."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Card-based navigation",
+              "line": 0,
+              "description": "Prominent cards with clear titles/icons link directly to the next steps, aiding quick navigation."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Core Tasks link target",
+              "line": 0,
+              "description": "Relative link to './core-tasks.md' may break once built; use the published route (e.g., '/core-tasks/') to ensure reliability."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Diagram interactivity",
+              "line": 0,
+              "description": "Process diagram steps are not clickable; consider linking each stage in the diagram to its corresponding page for faster access."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Installation",
+        "description": "Provides step-by-step instructions on how to install the AIGNE CLI, which is required to use WebSmith.",
+        "path": "/getting-started/installation",
+        "parentId": "/getting-started",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose and command formatting",
+              "line": 0,
+              "description": "Clear, concise sentences with no grammar or spelling errors; terminology is used consistently and code blocks are properly formatted, making the text easy to read."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section ordering and transitions",
+              "line": 0,
+              "description": "Logical flow from prerequisites to installation (global/local) and then to next steps; transitions are clear and there are no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Install coverage and actionable commands",
+              "line": 0,
+              "description": "Provides precise npm commands for both global and local installation, mentions npx usage, and links to a next-step tutorial, enabling immediate action."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing Node.js version support statement",
+              "line": 0,
+              "description": "No stated minimum/recommended Node.js version (e.g., LTS). Add supported versions to prevent user incompatibilities and installation failures."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing post-install verification",
+              "line": 0,
+              "description": "Lacks a quick validation step (e.g., run `aigne --version` and expected output). Include a verify step to confirm a successful install before proceeding."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "“Step-by-step guide” phrasing vs. actual content",
+              "line": 0,
+              "description": "Intro promises a “step-by-step guide” but the section presents a brief overview with few explicit steps. Either add numbered steps per OS or adjust wording to match scope."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Get started quickly",
+              "line": 0,
+              "description": "Minimal install instructions and a clear call to action (“Next Steps”) support fast onboarding; adding a validation step and time estimate would further streamline success."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Non-technical end users",
+              "line": 0,
+              "description": "Assumes familiarity with CLI, npm, and terminals, conflicting with a non-technical audience. Add plain-language definitions, OS-specific GUI install guidance for Node, screenshots, and a simple explanation of opening/using a terminal."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Total beginner expectations",
+              "line": 0,
+              "description": "Does not define core terms (CLI, npm, global vs local), nor explain basic actions (opening a terminal, navigating to project root). Provide a glossary, step-by-step OS-specific instructions, and optional expandable explanations."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Links and headings",
+              "line": 0,
+              "description": "External Node.js link and a clear next-step cross-link improve flow; headings are scoped and predictable. Consider adding an explicit “Verify installation” subsection for quicker navigation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 2,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Preparing Your Content",
+        "description": "Explains what kind of content and information you should have ready to help the AI generate the best possible website for your needs.",
+        "path": "/getting-started/preparing-your-content",
+        "parentId": "/getting-started",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language clarity",
+              "line": 0,
+              "description": "Polished, concise plain language with well-structured sentences and no grammar issues; acronyms like CTAs are defined in place."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from purpose to blueprint, then source materials, checklist, and next steps; transitions explain why each step matters."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage vs content plan",
+              "line": 0,
+              "description": "Explains what to prepare (rules, audience, locale/style, docs, media) with a useful YAML example and actionable checklist; could add a complete sample config and a concrete folder example to be instantly actionable."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Product naming",
+              "line": 0,
+              "description": "Uses both “AIGNE WebSmith” and “WebSmith”; standardize the product name or define the short form once to avoid ambiguity."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence syntax",
+              "line": 0,
+              "description": "Code block uses ```yaml my-website.yaml which is a nonstandard info string and may affect rendering; use ```yaml and mention the filename in text or a caption."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Get started quickly / task completion",
+              "line": 0,
+              "description": "Supports quick progress with a summary checklist and a Next Steps link; to better optimize for speed, include a downloadable starter pack or copy-pasteable blueprint template."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Non-technical end users",
+              "line": 0,
+              "description": "References YAML configuration and project folders without UI-based guidance or screenshots; add plain-language definitions and UI alternatives to suit non-technical users."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Total beginner assumptions",
+              "line": 0,
+              "description": "Assumes familiarity with YAML and directory organization; add a short “What is YAML?” note, prerequisites, and step-by-step instructions for pointing WebSmith to the folder."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and anchors",
+              "line": 0,
+              "description": "Clear section headings and a forward link to “Your First Website” aid navigation; consider a small TOC and verify the relative link path resolves correctly."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Media asset guidance depth",
+              "line": 0,
+              "description": "Media prep lacks specifics like preferred formats, aspect ratios, alt-text guidance, and naming conventions; add concrete recommendations (e.g., SVG/PNG for logos, 16:9 hero images) to reduce rework."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 1,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Your First Website",
+        "description": "A quick, hands-on tutorial that walks you through creating a simple configuration file and using a single command to generate a complete website.",
+        "path": "/getting-started/your-first-website",
+        "parentId": "/getting-started",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Clear, concise language with well-structured steps and correctly formatted code blocks makes the text easy to read."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Stepwise flow and transitions",
+              "line": 0,
+              "description": "Logical progression from prerequisites to configuration, generation, review, and next steps; transitions are clear."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "Working directory clarity",
+              "line": 0,
+              "description": "Instruction to be in the same directory as the config is given, but after interactive init the guide does not explicitly tell users to cd into the created folder."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Plan coverage",
+              "line": 0,
+              "description": "Delivers hands-on guidance: two ways to create a config, a single generate command, and where outputs appear."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "--input syntax ambiguity",
+              "line": 0,
+              "description": "Example uses '--input @my-website.yaml' without explaining the '@' prefix; this may be incorrect or tool-specific and can confuse users."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Lack of validation/preview",
+              "line": 0,
+              "description": "No quick way to verify success (e.g., preview command or sample output) is provided after generation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Output directory customization",
+              "line": 0,
+              "description": "Mentions default output 'aigne-web-smith/pages' but does not show how to configure or change it in the YAML template."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Output format expectation",
+              "line": 0,
+              "description": "Says pages are 'typically in YAML format' without clarifying how these become a website; a one-line explanation of the publishing/compilation step would help."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and commands",
+              "line": 0,
+              "description": "Consistent use of commands ('aigne web ...') and core terms (configuration file, generate, pages)."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Product naming vs directory",
+              "line": 0,
+              "description": "Mix of 'AIGNE WebSmith' and folder 'aigne-web-smith' may appear inconsistent; a brief note on naming conventions would prevent confusion."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Field names across methods",
+              "line": 0,
+              "description": "Interactive prompts list 'Language', 'Website Scale', 'Data Sources', while the manual template uses 'locale' and omits the others; align fields or mark optionality."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Get started quickly and task completion",
+              "line": 0,
+              "description": "Minimal steps, runnable commands, and a clear CTA to publishing support quick start and a concrete workflow."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Speed cues and expectations",
+              "line": 0,
+              "description": "Does not state expected time-to-complete (<30 minutes) or set clear success criteria, which would reinforce the quick-start goal."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Jargon without definitions",
+              "line": 0,
+              "description": "Uses CLI/terminal/YAML/flag/locale terms without plain-language definitions, which can challenge non-technical end users."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Lack of visuals/UI path",
+              "line": 0,
+              "description": "No screenshots or UI-driven alternative for true non-technical users; everything is command-line based."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Terminal fundamentals assumed",
+              "line": 0,
+              "description": "Assumes users know how to open a terminal, navigate directories, and verify CLI installation; add brief basics or links."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "YAML concept and validation",
+              "line": 0,
+              "description": "Does not explain what YAML is or how to validate syntax; a short definition and a linting tip would help beginners."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and structure",
+              "line": 0,
+              "description": "Includes links to Installation and Publishing guides and uses clear section headings, aiding navigation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 4,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Core Tasks",
+        "description": "Explains how to perform common day-to-day operations with WebSmith, such as publishing your site, updating content, and managing translations.",
+        "path": "/core-tasks",
+        "parentId": "",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Polished, concise sentences with clear wording and no detectable grammar or spelling issues; keep this tone throughout."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Page flow",
+              "line": 0,
+              "description": "Logical progression from overview to workflow diagram to task links; transitions state what the reader will find next, maintaining a clear sequence."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Actionability of core tasks",
+              "line": 0,
+              "description": "Overview lists tasks but provides no step-by-step examples on this page; add 1–2 minimal examples (e.g., sample commands and expected output) under each core task to make it actionable at-a-glance."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Workflow coverage",
+              "line": 0,
+              "description": "The 'Standard Workflow' covers generate/update/publish but omits other stated core tasks (translate, theme, component); expand the diagram or clarify it depicts the minimal loop only."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Product and CLI naming",
+              "line": 0,
+              "description": "Brand is 'WebSmith' while commands shown are 'aigne web ...'; align names (e.g., 'websmith ...') or briefly explain the relationship between WebSmith and Aigne to avoid confusion."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Terminology – site vs website",
+              "line": 0,
+              "description": "The document alternates between 'site' and 'website'; choose one term and standardize across headings and body text."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "'Core Tasks' scope vs workflow",
+              "line": 0,
+              "description": "Section title suggests a cohesive set, yet items like prefs/history/clear are operational utilities not reflected in the main workflow; group secondary utilities under a separate subsection to maintain framing."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Purpose—Complete specific tasks",
+              "line": 0,
+              "description": "Card-based links map well to common workflows; add a 'Start here: build and publish in 5 minutes' CTA and a simple validation step (e.g., confirm live URL) to better support quick success."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "CLI-first approach for non-technical users",
+              "line": 0,
+              "description": "Commands and code blocks may overwhelm non-technical end users; provide a UI-based alternative or clearly state that the CLI is required with reassurance and simple guidance."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Unexplained jargon",
+              "line": 0,
+              "description": "Terms like 'configuration file' and 'component library' appear without definitions; add short, plain-language definitions or tooltips on first use."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Beginner-friendly artifacts",
+              "line": 0,
+              "description": "No screenshots or visual confirmations are provided; include at least one screenshot or short clip showing the result of generate/publish for confidence building."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Prerequisite linkage",
+              "line": 0,
+              "description": "Text says 'Once you have completed the initial setup' but lacks a direct link; add a 'Prerequisites' callout linking to Getting Started before the workflow."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Concept introductions",
+              "line": 0,
+              "description": "'Generate', 'update', and 'publish' are not explained in plain terms; add one-sentence definitions to anchor beginner understanding."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Outcome and time expectations",
+              "line": 0,
+              "description": "No 'What you'll achieve' or time estimate is provided; add a short outcome statement and typical time (e.g., 10–15 minutes) to set expectations."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links via cards",
+              "line": 0,
+              "description": "The card grid offers clear, scannable links with titles and icons, aiding quick navigation to specific tasks."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Reference link target",
+              "line": 0,
+              "description": "'Command Line Reference' points to a .md file path; link to the published route (pretty URL) to avoid 404s in production."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Diagram fallback/accessibility",
+              "line": 0,
+              "description": "D2 diagram may not render in all contexts and lacks alt text; provide a short caption or text summary and a static image fallback for accessibility."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Generating a Website",
+        "description": "Details the 'generate' command and explains how to define your website requirements in the configuration file for the AI to build.",
+        "path": "/core-tasks/generating-a-website",
+        "parentId": "/core-tasks",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Polished, concise language with consistent terminology; sentences are easy to follow and free of grammatical errors."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Document structure and flow",
+              "line": 0,
+              "description": "Clear progression from introduction to command usage, configuration schema, step-by-step example, and summary; step headings provide explicit transitions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of generate command and config",
+              "line": 0,
+              "description": "Explains command purpose, usage, aliases, input file pattern, and key YAML parameters; includes a complete example and actionable steps to run generation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing output verification and preview",
+              "line": 0,
+              "description": "Does not explain where generated files are placed or how to preview/view the site locally; add an explicit 'Where files go' note and a 'Preview your site' step (e.g., open index.html or run preview command)."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting uniformity",
+              "line": 0,
+              "description": "Consistent use of command names, flags, and camelCase config keys; code blocks and section headings follow a uniform style."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "glossary field type description",
+              "line": 0,
+              "description": "Field lists data-type as 'string' but text says it can be 'a list' or '@file'; clarify accepted types (string vs array vs file reference) and provide canonical examples to avoid config errors."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Task completion focus",
+              "line": 0,
+              "description": "Guides users through a concrete workflow (write config, run command, review output) with a worked YAML example and a clear next step (publish)."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Missing prerequisites and success criteria",
+              "line": 0,
+              "description": "Lacks a 'Before you begin' checklist (e.g., install aigne CLI, login/auth, supported OS) and success validation (expected console output, generated path); add these to ensure users can finish in <30 minutes confidently."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Mismatch with non-technical end users",
+              "line": 0,
+              "description": "Relies on terminal commands, YAML editing, and filesystem concepts without UI alternatives or plain-language scaffolding; provide a GUI-based path with screenshots or reframe for technical users."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner readiness",
+              "line": 0,
+              "description": "Assumes familiarity with CLI, YAML, and file paths; lacks definitions and step-zero guidance (how to create a YAML file, where to run commands, what 'workspace' means); add definitions, screenshots, and micro-steps."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and next-step cue",
+              "line": 0,
+              "description": "Includes links to 'Your First Website' and 'Publishing Your Website' plus a 'Next' pointer, supporting linear navigation through the workflow."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Unlinked reference to Pages Kit",
+              "line": 0,
+              "description": "Mentions 'Pages Kit' and 'Project ID' without a hyperlink; add a link to the Pages Kit setup/Project ID documentation to prevent a navigation dead-end."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 5,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Publishing Your Website",
+        "description": "Learn about the different options available for publishing your website, from the free WebSmith Cloud to your own custom domain.",
+        "path": "/core-tasks/publishing-your-website",
+        "parentId": "/core-tasks",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose",
+              "line": 0,
+              "description": "Clear, concise sentences with correct grammar and natural phrasing; terminology mostly well chosen. No immediate readability blockers."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression (overview → options → process → getting started → summary) with smooth transitions; no contradictions in the sequence."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Options overview coverage",
+              "line": 0,
+              "description": "Accurately introduces the three publishing paths and the interactive CLI flow; includes the key command to initiate publishing."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing validation step",
+              "line": 0,
+              "description": "No guidance on how to confirm a successful publish (e.g., expected CLI output, where to find the site URL). Add a short 'Verify deployment' step with example output and how to retrieve the URL."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Prerequisites not explicit",
+              "line": 0,
+              "description": "Prerequisites (installed AIGNE CLI, being signed in/authorized, having a generated site) are not explicitly listed. Add a 'Before you begin' checklist with quick checks."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Option naming inconsistency",
+              "line": 0,
+              "description": "Cards say 'Publish to Your Own Website' and 'New Dedicated Website' while the diagram/prompts say 'Existing Website' and 'New Website'. Standardize labels across cards, diagram, and prompts."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Product/term references",
+              "line": 0,
+              "description": "Mix of 'AIGNE WebSmith', 'WebSmith', and 'AIGNE CLI' with 'CLI' not expanded. Define CLI on first use and pick a consistent brand form (e.g., 'AIGNE WebSmith' then 'WebSmith')."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Get started quickly (<30 min)",
+              "line": 0,
+              "description": "Lacks a minimal numbered happy path and success criteria. Include a 'Quick start: WebSmith Cloud' section with 3–5 steps, time estimate, and a final 'You should see...' validation."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Non-technical wording",
+              "line": 0,
+              "description": "Uses technical terms ('CLI', 'infrastructure', 'integrate') without plain-language explanations. Replace or define terms briefly (e.g., 'CLI (command-line tool)') and reduce jargon."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner concepts and assumptions",
+              "line": 0,
+              "description": "Assumes comfort with terminals and concepts like 'custom domain' and 'hosting'. Add one-line explanations and links to brief intros; mention how to open the terminal."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "CTA link mismatch",
+              "line": 0,
+              "description": "Final CTA links to './core-tasks-publishing-your-website-cloud.md' while cards use '/core-tasks/publishing-your-website/cloud'. Align URLs and verify they resolve (200)."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cards as clear CTAs",
+              "line": 0,
+              "description": "x-cards present scannable choices with icons and links, aiding quick navigation to detailed guides."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 1,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Publish to WebSmith Cloud",
+        "description": "Learn how to publish your website to the free WebSmith Cloud hosting.",
+        "path": "/core-tasks/publishing-your-website/cloud",
+        "parentId": "/core-tasks/publishing-your-website",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Language is generally clear and fluent with short sentences and plain wording, aiding quick scanning by beginners."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Grammar in platform selection text",
+              "line": 0,
+              "description": "Phrase 'Your pages will be public accessible' should be 'publicly accessible'; fix to avoid distracting error."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Pluralization in Step 4 bullets",
+              "line": 0,
+              "description": "'Bundling your page and content files' should be 'pages' to match the rest of the document."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Step-by-step flow",
+              "line": 0,
+              "description": "Clear linear sequence (Prerequisites → Steps 1–4 → Review) with explicit transitions and outcomes; no contradictions detected."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "critical",
+              "topic": "Missing installation and account setup",
+              "line": 0,
+              "description": "Prerequisites omit how to install the 'aigne' CLI and how to create/sign in to a WebSmith account; beginners cannot execute commands without these steps. Add OS-specific install commands and an 'Create your WebSmith account' step before publishing."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Validation of success",
+              "line": 0,
+              "description": "Includes realistic sample CLI output with live URLs, enabling users to verify deployment success."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Alias usage clarity",
+              "line": 0,
+              "description": "States aliases 'pub' and 'p' exist but does not show exact commands (e.g., 'aigne web pub', 'aigne web p'); add concrete examples to avoid guesswork."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Structured step headings",
+              "line": 0,
+              "description": "Consistent 'Step X' titling improves predictability and scanning."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence annotations",
+              "line": 0,
+              "description": "Mixed formatting ('```bash Command Line icon=lucide:terminal' vs '```bash') can confuse renderers; standardize code blocks to a single style."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Brand and product naming",
+              "line": 0,
+              "description": "Uses 'WebSmith Cloud', 'WebSmith', and 'AIGNE WebSmith' without clarification; define the tool (CLI) vs service (cloud) once and use consistently."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Task focus and calls-to-action",
+              "line": 0,
+              "description": "Concise steps, clear prompts, and a success check align with quick-start and task completion goals."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Prerequisite gaps slow first-time success",
+              "line": 0,
+              "description": "Lack of install/sign-up steps undermines the '<30 minutes' objective; add a minimal setup section or link to 'Install AIGNE CLI' to preserve speed."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Non-technical end-user mismatch",
+              "line": 0,
+              "description": "Guide relies entirely on terminal/CLI, assumes comfort with developer workflows, and lacks UI guidance or screenshots; provide a GUI path or add visual, click-by-click aids tailored to non-technical users."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner assumptions",
+              "line": 0,
+              "description": "Assumes understanding of 'terminal', 'project root', 'CLI', and authorization flows; add brief definitions and onboarding pointers to match total-beginner needs."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Term explanations",
+              "line": 0,
+              "description": "Terms like 'slug' and 'authorization credentials' appear without explanation; add inline tooltips or footnotes with one-line definitions."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Useful cross-links",
+              "line": 0,
+              "description": "Provides links to alternative deployment targets and to 'Updating Website Content', aiding discovery of adjacent tasks."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Lack of quick-jump anchors/TOC",
+              "line": 0,
+              "description": "No Table of Contents or step anchors for rapid navigation; add per-step anchors or a mini-TOC for easier jumping, especially on mobile."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 2,
+          "ignoreCount": 2,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Publish to your own website",
+        "description": "Learn how to publish your website to your own existing website infrastructure.",
+        "path": "/core-tasks/publishing-your-website/custom",
+        "parentId": "/core-tasks/publishing-your-website",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Publishing Options string",
+              "line": 0,
+              "description": "Grammar issue: 'public accessible' should be 'publicly accessible' in the options list to improve clarity."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Structure and step order",
+              "line": 0,
+              "description": "Logical flow from prerequisites to numbered steps, then troubleshooting and next steps; transitions are clear. Consider adding brief step intros to further smooth transitions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "excellent",
+              "topic": "Core publishing workflow",
+              "line": 0,
+              "description": "Covers prerequisites, clear CLI steps with prompts, example success output, and troubleshooting with causes/solutions—actionable and accurate for the described workflow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Post-publish validation and security",
+              "line": 0,
+              "description": "No explicit post-publish verification checklist (e.g., open a published URL, hard refresh, check media) or token security note (e.g., do not share/commit ~/.aigne/web-smith-connected.yaml). Add a quick validation section and a short security reminder."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Option naming consistency",
+              "line": 0,
+              "description": "Step 3 says 'After selecting the custom option' while the UI label is 'Your existing website.' Use the exact label consistently to prevent confusion."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Brand/product naming",
+              "line": 0,
+              "description": "Variations like 'AIGNE WebSmith', 'WebSmith Cloud', and 'AIGNE WebSmith CLI' appear. Establish a style guide (primary product name + components) and apply consistently throughout."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code block annotations",
+              "line": 0,
+              "description": "Custom code fence titles like 'Command Line icon=lucide:terminal' may be platform-specific. Standardize to plain fenced code blocks or verified DOCS UI syntax for portability."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Get started quickly / Complete task",
+              "line": 0,
+              "description": "Effectively guides the task end-to-end. To better meet 'get started in <30 minutes,' add a 'Time required' estimate and a preflight checklist to quickly confirm compatibility (website type, Pages Kit installed, URL format)."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Non-technical end users",
+              "line": 0,
+              "description": "Content relies on CLI, DID Wallet auth, and ArcBlock/Blocklet terminology without definitions or UI path. Provide plain-language term definitions, a UI-based alternative (or screenshots), and step-by-step DID Wallet setup guidance to suit non-technical users."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner assumptions",
+              "line": 0,
+              "description": "Assumes an existing ArcBlock Blocklet site with Pages Kit and CLI familiarity. Add links to a beginner setup guide for Blocklet Server and Pages Kit, define key terms, and include a preflight 'How to verify your site is compatible' section."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Step anchors and links",
+              "line": 0,
+              "description": "Numbered steps and external links (Pages Kit install, troubleshooting) aid navigation. Further improve by adding links to DID Wallet setup and a 'Verify Pages Kit is installed' page."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Relative link robustness",
+              "line": 0,
+              "description": "The relative link './core-tasks-updating-website-content.md' may break outside the docs site context. Verify it resolves correctly or convert to an absolute/route link."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 1,
+          "ignoreCount": 3,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Publish to a new dedicated website",
+        "description": "Learn how to create and publish to a new dedicated website with custom domain and hosting.",
+        "path": "/core-tasks/publishing-your-website/new-dedicated-website",
+        "parentId": "/core-tasks/publishing-your-website",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Writing is generally clear and fluent with concise sentences and consistent tone; minor issues do not impede understanding."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Grammar in option list",
+              "line": 0,
+              "description": "Phrase 'public accessible' should be 'publicly accessible' in the option list; fix grammar to improve professionalism."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from overview to step-by-step, publishing output, resume flow, and summary with smooth transitions; no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "critical",
+              "topic": "Custom domain setup omitted",
+              "line": 0,
+              "description": "Guide promises a 'custom domain' but does not include steps for connecting a domain (DNS records, verification, propagation, HTTPS). Add a dedicated section with DNS examples (A/AAAA/CNAME), verification, TLS, and validation steps."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing prerequisites",
+              "line": 0,
+              "description": "No explicit prerequisites checklist (install CLI, log in/create account, have generated pages, payment method ready). Add a short prerequisite box with links to install/login/generate docs."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Validation and troubleshooting",
+              "line": 0,
+              "description": "Lacks post-deploy verification (how to check site is live, expected provisioning time, cache/DNS propagation notes) and basic troubleshooting. Add a quick 'Verify & troubleshoot' section."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Resume incomplete setup",
+              "line": 0,
+              "description": "Provides a clear path to resume prior attempts with saved session, preventing duplicate payments; actionable and useful."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable examples",
+              "line": 0,
+              "description": "Includes realistic command outputs and interactive prompts, helping users recognize success states and progress."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Undefined term 'checkoutId'",
+              "line": 0,
+              "description": "Mentions 'saved checkoutId' without prior introduction or explanation. Define the term or avoid exposing internal identifiers."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology/style uniformity",
+              "line": 0,
+              "description": "Product and process terms (publish, provisioning, deployment steps) are used consistently; formatting of steps and code blocks is uniform."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Task-focused workflow",
+              "line": 0,
+              "description": "Delivers a clear step-by-step path to publish to a new dedicated site, aligning with 'Complete specific tasks' purpose."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quick-start friction",
+              "line": 0,
+              "description": "Absence of prerequisites and time estimates reduces 'get started in <30 minutes' confidence. Add a quick-start checklist and ETA per step."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Non-technical audience mismatch",
+              "line": 0,
+              "description": "Guide relies on CLI/terminal concepts ('output directory', provisioning) and lacks UI alternatives or plain-language explanations; misaligned with non-technical end users."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner assumptions",
+              "line": 0,
+              "description": "Assumes familiarity with terminal, commands, and directory structure; does not define key terms or provide gentle intros. Add definitions, screenshots/UI path, and optional 'no-CLI' route."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and anchors",
+              "line": 0,
+              "description": "Clear H2/H3 headings create natural anchors; sections are scannable and ordered for quick navigation."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing cross-links",
+              "line": 0,
+              "description": "No links to prerequisite guides (install CLI, generate pages) or to a domain configuration page. Add 'See also' links to related docs."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 1,
+          "ignoreCount": 6,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Updating Website Content",
+        "description": "Learn how to use the 'update' command to make changes or provide feedback to refine the content on your existing pages.",
+        "path": "/core-tasks/updating-website-content",
+        "parentId": "/core-tasks",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Clear, concise language with well-structured sentences and headings; terminology around the `update` command is consistent and free of grammar/spelling errors."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Section flow",
+              "line": 0,
+              "description": "Logical progression from overview → workflow → command usage → parameters → summary; transitions are smooth and intent is consistent."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "Workflow vs capability mismatch",
+              "line": 0,
+              "description": "Step 2 mandates selecting an existing page, yet earlier claims include adding a new page or reorganizing site structure; clarify how site-level operations proceed without page selection or describe alternative flow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of core tasks",
+              "line": 0,
+              "description": "Explains how to start the command, provide natural-language feedback, and use parameters (`--feedback`, `--pages`), aligning with the plan to teach using the update command."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Lack of end-to-end example",
+              "line": 0,
+              "description": "No full example session (input → AI response → saved changes) is shown; add a short transcript or copy-paste example to accelerate first success."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing validation steps",
+              "line": 0,
+              "description": "Does not explain how to confirm changes (e.g., preview the site, check modified files, or view diffs); include a simple verification step and link to viewing update history post-run."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Mixed link formats",
+              "line": 0,
+              "description": "Uses both route-style paths (/core-tasks/...) and .md relative links in the same page; standardize link format to avoid confusion and broken builds."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Inconsistent link wording",
+              "line": 0,
+              "description": "Card title uses “Updating Website Structure” while summary link uses “Update Website Structure”; align to a single style (gerund vs imperative)."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Task completion focus",
+              "line": 0,
+              "description": "Supports the 'Complete specific tasks' purpose by outlining the workflow and linking to specialized sub-guides with clear calls-to-action."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Get-started acceleration",
+              "line": 0,
+              "description": "For 'Get started quickly', lacks a quick-start box with a minimal command and expected outcome; add a 2–3 step path and a success check to reach value in minutes."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Non-technical end users",
+              "line": 0,
+              "description": "Assumes comfort with terminal concepts ('project root', 'page paths'); add brief guidance on opening a terminal, navigating to the project folder, and selecting pages in plain language."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner explanatory depth",
+              "line": 0,
+              "description": "Terms like 'interactive session', 'AI agents', and 'prompt' are not defined; include a short glossary or inline explanations and a prerequisite note linking to site creation and CLI install."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-links and cards",
+              "line": 0,
+              "description": "Upfront cards and 'Next/Related Reading' provide clear navigation between related tasks and follow-on actions."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Potential broken summary links",
+              "line": 0,
+              "description": "Relative .md links in Summary may not resolve in production routing; verify and align with site’s link strategy (route paths or content pipeline)."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Local anchors/TOC",
+              "line": 0,
+              "description": "No local TOC or anchor references for key sections (e.g., Update Workflow); adding them would improve quick scanning and in-page navigation for beginners."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 1,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Updating Website Structure",
+        "description": "Learn how to modify the overall structure of your website, such as adding, removing, or reorganizing pages.",
+        "path": "/core-tasks/updating-website-content/updating-website-structure",
+        "parentId": "/core-tasks/updating-website-content",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language clarity",
+              "line": 0,
+              "description": "Prose is clear, concise, and grammatically correct; sentences read naturally and terms are mostly well chosen."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Raw markup blocks",
+              "line": 0,
+              "description": "Visible <x-field-group> and <x-field> tags interrupt reading flow; convert to plain bullet lists or tables for parameters to improve readability."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Logical structure and flow",
+              "line": 0,
+              "description": "Document progresses from concept to workflow to operations and summary with smooth transitions and no major jumps."
+            },
+            {
+              "dimension": "coherence",
+              "level": "minor",
+              "topic": "Command phrasing ambiguity",
+              "line": 0,
+              "description": "Phrase 'not performed with individual commands' followed by 'run the aigne update command' can read as contradictory; clarify that it’s a single interactive command handling multiple changes."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of structural operations",
+              "line": 0,
+              "description": "All four core operations (add/update/move/delete) are documented with parameters and example feedback, enabling actionable use."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing prerequisites",
+              "line": 0,
+              "description": "No mention of installation, account/login, or project setup before running 'aigne update'; add a brief prerequisites section with links to setup/installation."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Sub-page example gap",
+              "line": 0,
+              "description": "Only a top-level 'Add a Page' example is provided; include an example creating a sub-page using parentId to illustrate hierarchy."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Path change implications",
+              "line": 0,
+              "description": "Moving pages and changing paths can break existing links; add a short note on redirects or how AIGNE handles link updates."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Command naming consistency",
+              "line": 0,
+              "description": "Document alternates between 'update' and 'aigne update'; standardize to a single canonical command reference."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Field naming vs. value type",
+              "line": 0,
+              "description": "'parentId'/'newParentId' are described as paths rather than IDs; rename to 'parentPath'/'newParentPath' or explicitly explain the convention."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Terminology for hierarchy",
+              "line": 0,
+              "description": "Uses both 'child pages' and 'sub-pages'; choose one term and use it consistently across sections."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Task completion focus",
+              "line": 0,
+              "description": "Provides a clear workflow and concrete examples that help users execute common structural changes."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Quick-start optimization",
+              "line": 0,
+              "description": "Lacks a rapid 'Try it in 5 minutes' walkthrough and success checklist; add a minimal end-to-end example session to accelerate first success."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Non-technical user mismatch",
+              "line": 0,
+              "description": "Targets non-technical end users yet relies on terminal usage and exposes internal field tags; provide a UI-based path or add gentle terminal guidance and screenshots."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Unexplained jargon",
+              "line": 0,
+              "description": "Terms like 'metadata' and 'hierarchy' appear without plain-language definitions; add brief explanations or a small glossary."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Assumed tooling knowledge",
+              "line": 0,
+              "description": "Assumes familiarity with terminal and that AIGNE is installed; include definitions of 'terminal' and a prerequisites panel for beginners."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Path concept explanation",
+              "line": 0,
+              "description": "Explains URL path requirements (must start with '/'), which helps novices avoid common mistakes."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Sectioning and cross-link",
+              "line": 0,
+              "description": "Clear headings for each operation and a cross-link to 'Updating Page Content' support browsing related tasks."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing contextual links",
+              "line": 0,
+              "description": "No links to installation/get-started or command reference for 'aigne update'; add these to prevent dead ends for new users."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Updating Page Content",
+        "description": "Learn how to refine the content and details within an individual webpage.",
+        "path": "/core-tasks/updating-website-content/updating-page-content",
+        "parentId": "/core-tasks/updating-website-content",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language clarity",
+              "line": 0,
+              "description": "Prose is polished, concise, and free of grammatical errors; instructions read naturally and are easy to follow."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Flow and structure",
+              "line": 0,
+              "description": "Clear progression from scope to steps, capabilities, and examples; separation from website-structure tasks avoids contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Task coverage and examples",
+              "line": 0,
+              "description": "Covers the intended task thoroughly with step-by-step flow and four practical examples that map to common modifications (update/add/delete/move)."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Prerequisites missing",
+              "line": 0,
+              "description": "No prerequisites section (e.g., installing Aigne CLI, having a project, how to open the project’s root). Add a short checklist with links to setup/install."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Verification of results",
+              "line": 0,
+              "description": "Lacks a simple “How to preview/verify changes” step (e.g., run dev server, open page in browser, confirm section updated). Add a verify step after the update."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Finding page identifiers",
+              "line": 0,
+              "description": "Does not explain how to identify/select page paths (e.g., where '/home' comes from). Add guidance on where page names/paths are listed in the tool or project."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Undo and troubleshooting",
+              "line": 0,
+              "description": "No guidance on reverting/undoing changes or re-running with refined feedback. Add a brief rollback/troubleshooting subsection."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and action labels",
+              "line": 0,
+              "description": "Key terms like “section” are defined and used consistently; action names in the table align with example phrasing."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence formatting",
+              "line": 0,
+              "description": "Nonstandard code fence labels (e.g., “```bash Aigne CLI icon=…```”, “```text Feedback Prompt```”) may not render consistently. Standardize to ```bash``` and ```text``` with captions outside fences."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Complete specific tasks",
+              "line": 0,
+              "description": "Well-aligned with task completion via concrete steps and examples; could be stronger with explicit success criteria and a final call-to-action to verify results."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Get started quickly gaps",
+              "line": 0,
+              "description": "For zero-to-working in <30 minutes, lacks prerequisites and a quick validation path. Add a brief “Before you start” box and a timed quick-check workflow."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "good",
+              "topic": "Plain language for end users",
+              "line": 0,
+              "description": "Generally avoids deep technical internals and uses approachable, UI-like phrasing for actions and feedback examples."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Jargon without explanation",
+              "line": 0,
+              "description": "Terms like “project root directory,” “attributes/properties,” and “content structure” may confuse non-technical users. Add brief definitions or tooltips."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Assumed prior setup",
+              "line": 0,
+              "description": "Assumes CLI installed and a project exists without stating so. Add a starter note linking to setup to match total-beginner needs."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Concept definitions",
+              "line": 0,
+              "description": "Mentions “hero section,” “properties,” etc., without defining them. Include a short glossary or parenthetical explanations."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-reference to structure guide",
+              "line": 0,
+              "description": "Provides a relevant link to the structure-update guide to keep users on-task and avoid scope confusion."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Anchors and See also",
+              "line": 0,
+              "description": "No anchors or “See also” links for related tasks (previewing changes, undo, troubleshooting). Add quick-jump anchors and a related-links block at the end."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 1,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Translating Your Content",
+        "description": "Explains how to use the 'translate' command to automatically create different language versions of your website pages.",
+        "path": "/core-tasks/translating-your-content",
+        "parentId": "/core-tasks",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose",
+              "line": 0,
+              "description": "Clear, concise, and grammatically sound writing throughout; terminology is simple and consistent within sections, making the document easy to read."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from concept to interactive usage, parameters, examples, and supported languages; minor improvement would be to add an explicit 'Before you begin' then 'Do' then 'Verify' flow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of translate workflow",
+              "line": 0,
+              "description": "Explains what the command does, basic interactive run, parameter list, examples, and a supported languages table—enough to execute the core task."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing prerequisites",
+              "line": 0,
+              "description": "No 'Before you begin' section (install CLI, sign in, have a WebSmith project with a primary language configured). Add a short prerequisites checklist with links and a quick validation step."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Lack of output structure detail",
+              "line": 0,
+              "description": "States translations are saved in language-specific directories but does not show the directory/file pattern (e.g., /fr/about-us.md). Add concrete path examples to help users locate results quickly."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "--feedback parameter example",
+              "line": 0,
+              "description": "Parameter is described but not exemplified. Provide a concrete example (e.g., adjusting tone or correcting a term) to make it immediately actionable."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Formatting and sectioning",
+              "line": 0,
+              "description": "Headings, lists, code blocks with titles, and the language table are consistently formatted; parameter descriptions use a uniform pattern."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Product naming variation",
+              "line": 0,
+              "description": "Mixes 'AIGNE WebSmith', 'WebSmith', and 'WebSmith AI' (in glossary example). Standardize branding and clarify if 'WebSmith AI' is intentional or a placeholder."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Completing a specific task",
+              "line": 0,
+              "description": "Effectively supports the task-oriented purpose with step-by-step CLI flow and examples. To better meet 'Get started quickly', add prerequisites and a 5–10 minute quick path with a verification step."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Non-technical end users",
+              "line": 0,
+              "description": "Document is CLI-centric with terms like 'command-line parameters' and 'arrays', lacking UI flow, screenshots, or non-technical guidance. Provide a GUI path or highly guided copy-paste steps with visuals and minimal jargon."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Jargon and assumptions",
+              "line": 0,
+              "description": "Uses terms such as 'array of page paths' and 'language codes' without definition. Add brief explanations, examples of codes, and tooltips or a reference link."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Terminal usage assumptions",
+              "line": 0,
+              "description": "Assumes readers know how to open a terminal and run commands. Add a short note on opening the terminal and where to run the command (project root)."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Cross-references and anchors",
+              "line": 0,
+              "description": "Clear section headings and a helpful 'Next steps' link to publishing. Consider adding a short TOC or in-page anchors for quick jumps in longer pages."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 4,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Managing Themes",
+        "description": "Covers how to use the 'theme' command to generate and apply different visual styles and color schemes to your website.",
+        "path": "/core-tasks/managing-themes",
+        "parentId": "/core-tasks",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Clear, concise language",
+              "line": 0,
+              "description": "Polished prose with simple sentences and consistent terminology; commands and steps are easy to read without grammatical issues."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from generating to applying a theme; distinct Process and Usage sections per task; no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Task coverage for generate/apply",
+              "line": 0,
+              "description": "Explains commands, prompts, alias, parameters, and success flow. Minor gaps: lacks sample output/screenshots and a quick validation step (how to confirm the theme is live). Add a short example transcript and a post-apply check."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Capitalization inconsistency",
+              "line": 0,
+              "description": "In the Apply section, 'Apply to Website' capitalizes 'Website' while elsewhere it is lowercase. Standardize capitalization of common nouns."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Mixed formatting components",
+              "line": 0,
+              "description": "Markdown content is mixed with <x-field-group> custom tags, which may appear inconsistent in styling. Either render parameters as standard Markdown/table or explain that the component will render a parameter table."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Complete specific tasks quickly",
+              "line": 0,
+              "description": "Step-by-step commands and a clear CTA to the publishing guide align with quick task completion. To fully optimize for quick start, add a brief prerequisites checklist and estimated time-to-complete."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Mismatch with non-technical end users",
+              "line": 0,
+              "description": "Content assumes comfort with terminal commands, YAML, and config files; lacks UI-based path, screenshots, or business-outcome framing. Provide a UI workflow (if available) or add a non-technical on-ramp with screenshots and glossary."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Prerequisites and definitions",
+              "line": 0,
+              "description": "No prerequisite section (install CLI, sign in/auth, connect site, ensure themes folder exists). Define terms like YAML and config file, and reference how to open a terminal. Add links to installation/auth/config guides."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing cross-links for key references",
+              "line": 0,
+              "description": "Mentions aigne.config.yaml and themes directory but provides no links to configuration or project-structure docs. Add links to install, configuration, and authentication pages for quick access."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and cross-reference",
+              "line": 0,
+              "description": "Clear headings per task and a closing link to the publishing guide support basic navigation and next steps."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 3,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Managing Components",
+        "description": "Explains how to use the 'component' command to pull and update the component library used to build your website's visual elements.",
+        "path": "/core-tasks/managing-components",
+        "parentId": "/core-tasks",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language clarity",
+              "line": 0,
+              "description": "Polished, clear prose with concise sentences and consistent tone makes the instructions easy to read."
+            },
+            {
+              "dimension": "coherence",
+              "level": "good",
+              "topic": "Flow and structure",
+              "line": 0,
+              "description": "Logical progression from overview to command syntax, parameters, step-by-step process, and summary; transitions are clear though a brief 'Before you begin' segue would strengthen flow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable steps and examples",
+              "line": 0,
+              "description": "Covers command syntax, alias, parameter, sample output, confirmation prompts, file effects, and next command, enabling execution with minimal friction."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing prerequisites checklist",
+              "line": 0,
+              "description": "No explicit 'Before you begin' section (install AIGNE CLI/WebSmith, ensure a Pages Kit project exists, correct working directory, required permissions), which can block first-run success."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Post-update verification",
+              "line": 0,
+              "description": "Lacks a validation step after regeneration (e.g., preview site, confirm new components appear in generated pages), reducing user confidence the update worked."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and command naming",
+              "line": 0,
+              "description": "Consistent references to WebSmith, Pages Kit, and the component pull command, including the 'comp' alias."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Hyphenation of 'built-in'",
+              "line": 0,
+              "description": "Inconsistent use of 'built-in' vs 'builtin' (e.g., 'built-in components file' vs 'builtin-component-library.yaml'); standardize wording to avoid confusion."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Completing the specific task",
+              "line": 0,
+              "description": "Directly supports the 'Complete specific tasks' purpose with clear calls-to-action (pull, confirm, regenerate) and a copy-pasteable example URL."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Technical jargon for non-technical users",
+              "line": 0,
+              "description": "Terms like 'synchronize', 'library', 'atomic/composite', and 'workspace/output directories' may be unfamiliar to end users; add brief plain-language explanations."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "CLI-only guidance",
+              "line": 0,
+              "description": "Assumes comfort with the command line; include brief OS-agnostic cues (e.g., 'Open Terminal/Command Prompt', run from project folder) for non-technical users."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Undefined component categories",
+              "line": 0,
+              "description": "'Atomic' vs 'composite' components are not defined; provide a one-sentence explanation suited to beginners."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner prerequisites",
+              "line": 0,
+              "description": "No setup guidance for total beginners (accounts, installing the CLI, logging in, obtaining the pull URL step-by-step), risking failure to start."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and cross-reference",
+              "line": 0,
+              "description": "Clear headings, numbered steps, and a cross-link to 'Generating a Website' support navigation; parameter and syntax sections are easy to locate."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 3,
+          "ignoreCount": 3,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Using the Interactive Chat",
+        "description": "Learn how to use the 'chat' command to interactively build and modify your website in a conversational way.",
+        "path": "/core-tasks/using-the-interactive-chat",
+        "parentId": "/core-tasks",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language",
+              "line": 0,
+              "description": "Polished, fluent prose with clear sentences and no grammatical issues; commands and examples are easy to follow."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure & flow",
+              "line": 0,
+              "description": "Logical progression from overview to how it works, starting the session, capabilities, example, and exit; transitions are clear and consistent."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage vs. plan",
+              "line": 0,
+              "description": "Delivers a practical intro to using the chat command with an end-to-end example (generate, update, publish). To strengthen, add a short prerequisite checklist and a quick validation step after launch."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Terminology: AI assistant vs. AI agent",
+              "line": 0,
+              "description": "Uses 'AI agent', 'AI assistant', and 'assistant' interchangeably. Standardize to a single term (e.g., 'AI assistant') and introduce any alternates once on first use."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence formatting metadata",
+              "line": 0,
+              "description": "The example block starts with '```bash Command Line icon=lucide:terminal', which mixes language hint with UI metadata and may not render correctly. Use a plain code fence (```bash) and move captions/icons to surrounding text or component."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Get started quickly / Complete tasks",
+              "line": 0,
+              "description": "Provides a one-command start and a realistic conversation that covers common tasks. Add a brief 'You should see...' validation snippet after running the command to fully realize quick-start intent."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Non-technical end users",
+              "line": 0,
+              "description": "Relies on terminal usage and assumes familiarity with CLI concepts. Add OS-specific guidance for opening a terminal, plain-language definitions, and optional screenshots to better suit non-technical users."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Prerequisites checklist",
+              "line": 0,
+              "description": "Missing basics for beginners: installing the AIGNE WebSmith CLI, signing in/authentication, and configuring a Pages Kit project. Add a short checklist with links before 'aigne web chat'."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Opening the terminal",
+              "line": 0,
+              "description": "Does not explain how to open a terminal on macOS/Windows/Linux. Provide simple OS-specific steps (e.g., Spotlight → Terminal; Windows → Terminal/PowerShell) to accommodate total beginners."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Validation and troubleshooting",
+              "line": 0,
+              "description": "No expected output or error guidance. Add the initial greeting as expected output and common fixes (e.g., 'command not found' → install CLI, auth errors → run login, network issues → retry)."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Define product terms",
+              "line": 0,
+              "description": "Terms like 'WebSmith', 'CLI', and 'Pages Kit' are not defined. Add short one-line definitions or a glossary callout on first mention."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and cross-links",
+              "line": 0,
+              "description": "Clear section headings and relevant 'Further Reading' links support task flow. Consider adding a Quickstart anchor link from the top to 'Starting an Interactive Session' for faster access."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 2,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Managing Preferences",
+        "description": "Explains how to use the 'prefs' command to view, manage, and clear saved user preferences to customize WebSmith's behavior.",
+        "path": "/core-tasks/managing-preferences",
+        "parentId": "/core-tasks",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall prose clarity",
+              "line": 0,
+              "description": "Clear, concise sentences with plain language; emoji legend is explained. Minor jargon remains (e.g., 'flag') without brief definition for absolute beginners."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Logical flow",
+              "line": 0,
+              "description": "Strong sequence from concept (what a preference is) to actions (list, toggle, remove) with smooth transitions and no contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Coverage of tasks",
+              "line": 0,
+              "description": "Covers core operations (list/toggle/remove) with concrete commands and sample output, aligning with the stated plan."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Prerequisites",
+              "line": 0,
+              "description": "No prerequisites section (e.g., 'Have WebSmith installed' and 'At least one saved preference exists'). Add a short prerequisites note to prevent first-run confusion."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Interactive mode examples",
+              "line": 0,
+              "description": "Interactive modes are mentioned but lack a screenshot or sample text of the checklist UI. Provide a brief example to set user expectations."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Post-action verification",
+              "line": 0,
+              "description": "After toggle/remove, no explicit 'verify' step is shown. Suggest adding 'Run websmith prefs --list to confirm status' after each action."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Safety and recovery",
+              "line": 0,
+              "description": "Removal is marked 'permanent' but there is no guidance on backup/export or recovery. Add a warning callout and, if available, steps to export or undo changes."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence formatting",
+              "line": 0,
+              "description": "Nonstandard code fence annotations like 'bash Command icon=lucide:terminal' and 'text Example Output' may render inconsistently. Standardize to ```bash and plain fenced blocks with captions in text."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology uniformity",
+              "line": 0,
+              "description": "Consistent use of 'preference', 'scope', 'toggle', 'remove'; emoji status usage matches legend and table."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Complete specific tasks",
+              "line": 0,
+              "description": "Effectively guides users through common preference-management tasks. Add brief validation steps to fully close the loop for each action."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Non-technical audience fit",
+              "line": 0,
+              "description": "Audience expects UI-focused guidance; content is CLI-centric and uses terms like 'flag'. Consider adding brief definitions, a glossary note, or a simple UI/path (if available) to reduce friction."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "good",
+              "topic": "Beginner suitability",
+              "line": 0,
+              "description": "Defines 'preference' and components (status, scope, ID, paths) with plain explanations. Slightly advanced CLI assumptions remain but are manageable with small clarifications."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Sectioning and cross-link",
+              "line": 0,
+              "description": "Clear headings and one relevant cross-link to related content aid navigation. Consider a small 'See also' list for adjacent tasks if available."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 5,
+          "ignoreCount": 1,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Viewing Update History",
+        "description": "Learn how to use the 'history' command to review a log of all previous updates made to your website content and structure.",
+        "path": "/core-tasks/viewing-update-history",
+        "parentId": "/core-tasks",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "good",
+              "topic": "Overall prose",
+              "line": 0,
+              "description": "Clear, concise sentences with correct grammar and smooth flow; easy to scan and understand."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Jargon: 'hash'",
+              "line": 0,
+              "description": "Uses the term 'Hash' without definition; for clarity, define it in plain language (e.g., 'a short ID code') where first introduced."
+            },
+            {
+              "dimension": "readability",
+              "level": "minor",
+              "topic": "Jargon: 'relative timestamp'",
+              "line": 0,
+              "description": "Phrase 'relative timestamp' is technical; replace with simpler wording like 'when the update happened (e.g., 5 minutes ago)'."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Document structure",
+              "line": 0,
+              "description": "Logical progression from concept → command → sample output → field breakdown → aliases → summary; transitions are clear and consistent."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Core task coverage",
+              "line": 0,
+              "description": "Explains what history is, how to run the command, shows realistic sample output, and breaks down each field accurately."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Prerequisites and context",
+              "line": 0,
+              "description": "No prerequisites are listed (e.g., AIGNE installed, being in a project folder). Add a short 'Before you start' with checks like 'aigne --version' and 'run from your site folder'."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Empty-state and troubleshooting",
+              "line": 0,
+              "description": "Missing guidance for 'no history yet' scenarios. Add a note: 'If you see no entries, create one with aigne update and re-run history view'."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology consistency",
+              "line": 0,
+              "description": "Terms like 'page', 'structure', and field names are used consistently across the explanation and sample output."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Code fence language tags",
+              "line": 0,
+              "description": "Sample output block is tagged as 'bash' though it’s not a command; switch to 'text' for output to avoid confusion."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Decorative emoji in output",
+              "line": 0,
+              "description": "Including '📜' in sample output may not match a consistent, professional style. Consider removing or clarifying it’s decorative and not part of actual CLI output."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Task-centric guidance",
+              "line": 0,
+              "description": "Directly supports the task of viewing update history with a runnable command and an interpretable example."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Validation step/call-to-action",
+              "line": 0,
+              "description": "Lacks an explicit 'Try it' validation step. Add a callout: 'Run the command now; you should see entries listed newest first'."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Non-technical audience fit",
+              "line": 0,
+              "description": "References to Git and technical terms ('hash', 'relative timestamp') may alienate non-technical users. Replace with plain-language explanations and avoid assuming Git familiarity."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Beginner assumptions",
+              "line": 0,
+              "description": "Assumes comfort with terminals and project context. Add step-by-step basics: 'Open your terminal', 'Navigate to your website folder', and brief term definitions."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Headings and sectioning",
+              "line": 0,
+              "description": "Clear headings (Viewing the History Log, Understanding the Output, Command Aliases) provide obvious anchors and scanning points."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Potential broken link",
+              "line": 0,
+              "description": "Link './core-tasks-updating-website-content-updating-website-structure.md' appears misnamed; verify path (likely './core-tasks-updating-website-structure.md') and fix."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 2,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Clearing Workspace and Data",
+        "description": "Shows you how to use the 'clear' command to safely remove generated files, workspace data, or the entire configuration.",
+        "path": "/core-tasks/clearing-generated-content",
+        "parentId": "/core-tasks",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Clarity and tone",
+              "line": 0,
+              "description": "Polished, concise sentences; commands and outputs are easy to scan; consistent grammar with no typos."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Logical progression from overview → usage → targets → examples → parameters; transitions make actions predictable."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Actionable examples",
+              "line": 0,
+              "description": "Provides interactive and non-interactive examples with realistic outputs, enabling users to complete common cleanup tasks."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Parameters syntax missing",
+              "line": 0,
+              "description": "Parameters section lists internal field names (e.g., tmpDir, outputDir) without actual CLI flag syntax (e.g., --tmp-dir), reducing practical usability."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Validation and safety checks",
+              "line": 0,
+              "description": "Lacks verification steps (e.g., confirm directories removed) and recovery guidance (e.g., backups or version control) despite destructive operations."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Target naming mismatch",
+              "line": 0,
+              "description": "Interactive checklist uses spaced labels ('generated pages', 'website configuration') while arguments/table use camelCase ('generatedPages', 'websiteConfig'); standardize or explain mapping."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Parameter presentation format",
+              "line": 0,
+              "description": "Use of x-field/x-field-group components departs from the rest of the document style and may confuse readers; present parameters as a simple options list with example flags."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Naming consistency across sections",
+              "line": 0,
+              "description": "Mix of 'generated pages' in text vs 'generatedPages' in table/examples; pick one naming convention and apply it consistently."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "good",
+              "topic": "Task completion focus",
+              "line": 0,
+              "description": "Clear commands for clearing specific or all targets align with 'Complete specific tasks' and include a follow-up action to re-initialize config."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Non-technical end user mismatch",
+              "line": 0,
+              "description": "Assumes comfort with CLI and filesystem paths; lacks UI-based steps, screenshots, or plain-language scaffolding expected for non-technical users."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner prerequisites missing",
+              "line": 0,
+              "description": "No guidance on opening a terminal, navigating to the project folder, what a 'project' is, or risk/backup warnings; terms like 'output directory' and 'assets' are unexplained."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing cross-links",
+              "line": 0,
+              "description": "References such as 'aigne web init' are not linked to their docs; adding links or a 'See also' section would improve navigation."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 3,
+          "ignoreCount": 3,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Reference",
+        "description": "Provides detailed reference material, including a complete list of commands, version history, and licensing information.",
+        "path": "/reference",
+        "parentId": "",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Language clarity",
+              "line": 0,
+              "description": "Polished, concise sentences with consistent terminology (e.g., product and license names); no typos or awkward phrasing detected."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Structure and flow",
+              "line": 0,
+              "description": "Clear progression: purpose statement -> resource cards -> licensing; explicit transition ('The reference materials are organized…') maintains logical flow without contradictions."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Missing detailed reference content",
+              "line": 0,
+              "description": "Relative to the plan, this page does not surface any command list, parameters, or examples; it only links out. Include a brief index of top commands or a sample snippet to provide immediate actionable value."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Lack of practical examples",
+              "line": 0,
+              "description": "No concrete examples or usage snippets are provided. Add at least one typical command invocation and a short explanation to make the reference immediately usable."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Terminology and formatting",
+              "line": 0,
+              "description": "Consistent use of product name, headings, and list formatting. Minor improvement: replace vague 'official Elastic License 2.0 URL' with a standardized, explicit hyperlink to maintain reference style consistency."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Get started quickly",
+              "line": 0,
+              "description": "Does not deliver a <30-minute quick-start path, validation steps, or a minimal working example. Provide a concise CTA block with 1–3 steps and a success check, or embed quick-start links with expected outcomes."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Complete specific tasks",
+              "line": 0,
+              "description": "No task-based workflows or step-by-step instructions are present. Add links or inline flows for common tasks (e.g., 'Create your first project') with prerequisites, steps, and verification."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Non-technical end users",
+              "line": 0,
+              "description": "Emphasis on command-line and licensing terms without plain-language explanations or UI alternatives mismatches a non-technical audience. Add a glossary, simplified summaries, and UI-focused paths where possible."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Total beginner assumptions",
+              "line": 0,
+              "description": "Assumes familiarity with reference structures and licensing concepts; lacks definitions and prerequisite checks. Add a 'Before you begin' section, define key terms (command, alias, parameter), and provide context for licensing."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Internal cross-links and cards",
+              "line": 0,
+              "description": "Functional navigation via cards to Command Line Reference and Changelog plus links to Getting Started/Core Tasks. Consider adding a short on-page TOC for quicker scanning."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Missing external license link",
+              "line": 0,
+              "description": "Mentions 'official Elastic License 2.0 URL' but does not provide the actual link. Insert the direct URL with clear anchor text to ensure users can verify terms."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Command Line Reference",
+        "description": "A comprehensive guide to all available commands and their parameters, for users who want to explore advanced capabilities.",
+        "path": "/reference/command-line-reference",
+        "parentId": "/reference",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall prose quality",
+              "line": 0,
+              "description": "Clear, concise sentences and correct grammar throughout; command descriptions and examples are easy to parse."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Document structure and flow",
+              "line": 0,
+              "description": "Logical progression from summary table to main commands and management commands; consistent sectioning with Usage/Parameters/Examples improves flow."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "good",
+              "topic": "Command coverage and examples",
+              "line": 0,
+              "description": "Most core commands include purposes, usage, and at least one example, enabling practical application."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "generate parameters ambiguity",
+              "line": 0,
+              "description": "The required 'rules' parameter is documented but the actual flag syntax is unclear (e.g., is it --rules?); '--input' is referenced but not defined as a parameter. Add explicit flags and types for 'rules' and 'input'."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Incomplete options for interactive commands",
+              "line": 0,
+              "description": "'update', 'translate', 'chat', 'theme apply', and 'history view' lack option/flag references. If no options exist, state 'No options'; otherwise document available flags and non-interactive modes."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Security/auth details for component pull",
+              "line": 0,
+              "description": "'component pull' mentions URLs with authentication secrets but provides no guidance or warnings on secret handling. Add guidance on environment variables, token scopes, and avoiding secrets in shell history."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "minor",
+              "topic": "Validation steps absent",
+              "line": 0,
+              "description": "After 'generate' and 'publish', no verification steps are provided (e.g., how to confirm pages are live). Add expected outputs and post-run checks."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Parameter flag style inconsistency",
+              "line": 0,
+              "description": "Reference to '--input' without a corresponding parameter entry creates mismatch with the x-field list. Standardize by documenting all flags that appear in examples."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Action vs flag pattern in 'prefs'",
+              "line": 0,
+              "description": "'prefs' uses flags like --list/--remove/--toggle as 'Actions' while other areas use subcommands (e.g., theme generate/apply). Align patterns or explicitly note this command is flag-driven rather than subcommand-driven."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Alias presentation gaps",
+              "line": 0,
+              "description": "Aliases are listed in the summary but not reiterated in command sections or examples (e.g., 'component' alias 'comp'). Consider adding alias mentions near each command's Usage."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Get started quickly",
+              "line": 0,
+              "description": "Document is a reference, not a quick-start. It lacks a 15–30 minute path with prerequisites, install steps, first run, and a publish verification. Add a Quick Start recipe at the top."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Task-oriented workflows",
+              "line": 0,
+              "description": "Common workflows (e.g., 'Translate whole site to Spanish', 'Update homepage copy') are not presented as step-by-step tasks. Add 2–3 guided scenarios with commands and expected outcomes."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "minor",
+              "topic": "Outcome validation",
+              "line": 0,
+              "description": "No concrete success criteria for tasks (e.g., 'You should see ... in terminal/Pages Kit'). Add post-task validation checkpoints."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Non-technical end users",
+              "line": 0,
+              "description": "Assumes CLI fluency and knowledge of 'Pages Kit', 'components', and 'themes'. Provide plain-language explanations, screenshots or GUI alternatives, and avoid jargon where possible."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "Term explanations",
+              "line": 0,
+              "description": "Key terms (Pages Kit, WebSmith, component library, locale) lack short definitions. Add a brief glossary or inline tooltips/notes."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "minor",
+              "topic": "UI-oriented guidance",
+              "line": 0,
+              "description": "Instructions are command-centric without UI parallels. If a UI exists, link to equivalent steps or indicate that chat mode can be used as a simpler entry point."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Prerequisites and installation",
+              "line": 0,
+              "description": "No installation or setup instructions (install CLI, authentication, project setup). Add a prerequisites section and a first-run configuration guide."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Interactive prompts clarity",
+              "line": 0,
+              "description": "Commands marked 'interactive' do not show example prompts or sample flows. Include a short transcript and how to cancel/confirm operations."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "minor",
+              "topic": "Concept scaffolding",
+              "line": 0,
+              "description": "Beginners are not given context for locales, themes, components, or preferences. Add brief context sections before advanced usage."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Command Summary as overview",
+              "line": 0,
+              "description": "The summary table provides an effective at-a-glance index of available subcommands."
+            },
+            {
+              "dimension": "navigability",
+              "level": "meets",
+              "topic": "Anchors and cross-links",
+              "line": 0,
+              "description": "Headings are present but the summary table does not link to sections and there's no TOC. Add anchor links from the summary to sections and an auto-generated TOC for longer pages."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 17,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      },
+      {
+        "title": "Changelog",
+        "description": "Lists all the updates, bug fixes, and new features that have been added to AIGNE WebSmith over time.",
+        "path": "/reference/changelog",
+        "parentId": "/reference",
+        "documentEvaluation": {
+          "baseline": 80,
+          "details": [
+            {
+              "dimension": "readability",
+              "level": "excellent",
+              "topic": "Overall language clarity",
+              "line": 0,
+              "description": "Polished release-note prose with clear bullet items; no grammar errors; consistent tense and tone across entries."
+            },
+            {
+              "dimension": "coherence",
+              "level": "excellent",
+              "topic": "Reverse chronological ordering",
+              "line": 0,
+              "description": "Logical flow by newest-to-oldest with clear 'Features'/'Bug Fixes' subsections; readers can track version progression without ambiguity."
+            },
+            {
+              "dimension": "contentQuality",
+              "level": "excellent",
+              "topic": "Coverage vs plan",
+              "line": 0,
+              "description": "Fully implements the plan to list updates over time; includes scope tags and issue links that make changes traceable and actionable."
+            },
+            {
+              "dimension": "consistency",
+              "level": "good",
+              "topic": "Formatting and headings",
+              "line": 0,
+              "description": "Uniform version headers, dates, and subsection labels; consistent bullet style and capitalization with only minor deviations."
+            },
+            {
+              "dimension": "consistency",
+              "level": "minor",
+              "topic": "Link pattern inconsistency",
+              "line": 0,
+              "description": "v1.0.0 links to the repo root instead of a tag/compare page like other versions; standardize to a tag or compare URL for consistency."
+            },
+            {
+              "dimension": "navigability",
+              "level": "good",
+              "topic": "Deep links to diffs/issues",
+              "line": 0,
+              "description": "Version titles link to GitHub compare pages and issue references are clickable, enabling quick drill-down into changes."
+            },
+            {
+              "dimension": "navigability",
+              "level": "minor",
+              "topic": "Scanability/TOC",
+              "line": 0,
+              "description": "No TOC or 'Highlights' summary; add a top 'What’s new' section and optional TOC to improve scanning for long histories."
+            },
+            {
+              "dimension": "purposeAlignment",
+              "level": "critical",
+              "topic": "Mismatch with selected purposes",
+              "line": 0,
+              "description": "Changelog does not help users get started or complete tasks; add links at the top to a Getting Started guide and task-based tutorials, or include brief upgrade notes/use-impact callouts."
+            },
+            {
+              "dimension": "audienceAlignment",
+              "level": "critical",
+              "topic": "Non-technical audience mismatch",
+              "line": 0,
+              "description": "Content targets technical readers (terms like CLI, YAML, schema, CI/beta) and lacks UI-oriented outcomes; add plain-language summaries per release highlighting user-visible changes and steps."
+            },
+            {
+              "dimension": "knowledgeLevelAlignment",
+              "level": "critical",
+              "topic": "Beginner comprehension",
+              "line": 0,
+              "description": "Assumes familiarity with versioning, GitHub, and technical jargon; add brief definitions/glossary and context for key terms (e.g., component library, agent, schema validation) or link to explanations."
+            }
+          ]
+        },
+        "codeEvaluation": {
+          "baseline": 100,
+          "details": [],
+          "totalCount": 0,
+          "ignoreCount": 0,
+          "errorCount": 0
+        }
+      }
+    ]
+  }
+}
