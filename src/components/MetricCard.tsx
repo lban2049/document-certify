@@ -16,6 +16,7 @@ interface MetricCardProps {
   icon?: ReactNode;
   showProgress?: boolean;
   className?: string;
+  onClick?: (e: React.MouseEvent<HTMLDivElement>) => void;
 }
 
 const statusConfig = {
@@ -56,6 +57,7 @@ export function MetricCard({
   icon,
   showProgress = false,
   className,
+  onClick = (e) => {},
 }: MetricCardProps) {
   const config = statusConfig[status];
   const StatusIcon = config.icon;
@@ -63,7 +65,7 @@ export function MetricCard({
   const percentage = showProgress ? Math.min(numericValue / maxValue, 1) * 100 : numericValue;
 
   return (
-    <Card className={cn('glass-card hover-lift border-0 relative overflow-hidden group', className)}>
+    <Card className={cn('glass-card hover-lift border-0 relative overflow-hidden group', className)} onClick={onClick}>
       {/* Status Color Indicator */}
       <div
         className={cn(

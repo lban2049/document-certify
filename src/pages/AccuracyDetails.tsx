@@ -164,7 +164,7 @@ export default function AccuracyDetails({ reportData: reportRawData }: { reportD
             </CardHeader>
             <CardContent>
               <div className="space-y-4">
-                {accuracyData.issues.slice(0, expand ? -1 : 5).map((issue, index) => {
+                {accuracyData.issues.slice(0, expand ? undefined : 5).map((issue, index) => {
                   const config = getSeverityConfig(issue.severity);
                   const Icon = config.icon;
 

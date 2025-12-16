@@ -10,10 +10,10 @@ const levelSortMap = {
 
 const levelScoreMap = {
   excellent: 10,
-  good: 2,
+  good: 5,
   meets: 0,
   critical: -10,
-  minor: -2,
+  minor: -5,
 };
 
 const severityScoreMap = {
@@ -28,10 +28,10 @@ export function formatNumber(num) {
   return Math.min(Math.max(0, Math.round(num * 10) / 10), 100);
 }
 
-function getDocumentCodeScore(item) {
+function getDocumentCodeScore(item, baseline = 80) {
   const sum = item.details.reduce((acc, cur) => {
     return acc + (severityScoreMap[cur.severity] || 0);
-  }, item.baseline);
+  }, baseline);
 
   return sum;
 }
@@ -39,7 +39,7 @@ function getDocumentCodeScore(item) {
 export function getCodeSample(report) {
   const { documentEvaluations } = report;
   const sum = documentEvaluations.results.reduce((acc, cur) => {
-    return acc + getDocumentCodeScore(cur.codeEvaluation);
+    return acc + getDocumentCodeScore(cur.codeEvaluation, 100);
   }, 0);
   return {
     score: formatNumber(sum / documentEvaluations.results.length),
@@ -47,7 +47,7 @@ export function getCodeSample(report) {
 }
 export function getAccuracy(report) {
   return {
-    weight: config.accuracyWeight,
+    weight: config.accuracy.weight,
     score: getCodeSample(report).score,
   };
 }
@@ -78,8 +78,10 @@ export function getReadability(report) {
   const metric = getReadabilityMetrics(report);
 
   return {
-    weight: config.readabilityWeight,
-    score: formatNumber(metric.reduce((acc, cur) => acc + cur.score, 0) / metric.length),
+    weight: config.readability.weight,
+    score: formatNumber(
+      metric.reduce((acc, cur) => acc + (cur.score * config.readability.dimension[cur.key]) / 100, 0),
+    ),
   };
 }
 
@@ -97,9 +99,16 @@ function getDocumentStructureScore(item) {
 export function getStructure(report) {
   const metric = getStructureMetrics(report);
 
+  const score = formatNumber(
+    metric.reduce((acc, cur) => {
+      const item = (cur.score * config.structure.dimension[cur.key]) / 100;
+      return acc + item;
+    }, 0),
+  );
+
   return {
-    weight: config.structureWeight,
-    score: formatNumber(metric.reduce((acc, cur) => acc + cur.score, 0) / metric.length),
+    weight: config.structure.weight,
+    score,
   };
 }
 
@@ -177,6 +186,28 @@ export function getReadabilityIssues(report) {
   return details.filter((x) => ['minor', 'critical'].includes(x.level));
 }
 
+function calculateScore(list) {
+  const result = {};
+  list.forEach((x) => {
+    const filename = x.fileName;
+    if (!result[filename]) result[filename] = [];
+    result[filename].push(x);
+  });
+  const filenames = Object.keys(result);
+  const scores = [];
+  filenames.forEach((x) => {
+    const itemList = result[x];
+    const itemScore = itemList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline);
+    scores.push(itemScore);
+  });
+  const resultScore = formatNumber(
+    scores.reduce((acc, cur) => {
+      return acc + cur;
+    }, 0) / scores.length,
+  );
+  return resultScore;
+}
+
 export function getReadabilityMetrics(report) {
   // {
   //   name: 'Active Voice Ratio',
@@ -193,7 +224,7 @@ export function getReadabilityMetrics(report) {
   const readabilityList = getDimonsionDetails(details, ['readability']);
   const coherenceList = getDimonsionDetails(details, ['coherence']);
   const contentQualityList = getDimonsionDetails(details, ['contentQuality']);
-  const translationQualityList = getDimonsionDetails(details, ['translationQuality']);
+  // const translationQualityList = getDimonsionDetails(details, ['translationQuality']);
   const consistencyList = getDimonsionDetails(details, ['consistency']);
   const purposeAlignmentList = getDimonsionDetails(details, ['purposeAlignment']);
   const audienceAlignmentList = getDimonsionDetails(details, ['audienceAlignment']);
@@ -201,69 +232,77 @@ export function getReadabilityMetrics(report) {
 
   return [
     {
-      name: 'Readability',
+      name: `Readability (${config.readability.dimension.readability}%)`,
       key: 'readability',
-      score: formatNumber(readabilityList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      // score: formatNumber(readabilityList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      score: calculateScore(readabilityList),
       target: 80,
       unit: '',
       description: 'Language clarity, grammar, spelling, and fluency',
     },
     {
-      name: 'Coherence',
+      name: `Coherence (${config.readability.dimension.coherence}%)`,
       key: 'coherence',
-      score: formatNumber(coherenceList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      // score: formatNumber(coherenceList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      score: calculateScore(coherenceList),
       target: 80,
       unit: '',
       description: 'Logical flow, transitions, and absence of contradictions',
     },
     {
-      name: 'Content Quality',
+      name: `Content Quality (${config.readability.dimension.contentQuality}%)`,
       key: 'contentQuality',
-      score: formatNumber(contentQualityList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      // score: formatNumber(contentQualityList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      score: calculateScore(contentQualityList),
       target: 80,
       unit: '',
       description: 'Coverage, accuracy, examples, and actionable detail relative to the plan',
     },
+    // FIXME: @zhanghan use another way to evaluate translationQuality
+    // {
+    //   name: 'Translation Quality',
+    //   key: 'translationQuality',
+    //   score: formatNumber(
+    //     translationQualityList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline),
+    //   ),
+    //   target: 80,
+    //   unit: '',
+    //   description: 'Fidelity, terminology, and fluency versus source',
+    // },
     {
-      name: 'Translation Quality',
-      key: 'translationQuality',
-      score: formatNumber(
-        translationQualityList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline),
-      ),
-      target: 80,
-      unit: '',
-      description: 'Fidelity, terminology, and fluency versus source',
-    },
-    {
-      name: 'Consistency',
+      name: `Consistency (${config.readability.dimension.consistency}%)`,
       key: 'consistency',
-      score: formatNumber(consistencyList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      // score: formatNumber(consistencyList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      score: calculateScore(consistencyList),
       target: 80,
       unit: '',
       description: 'Terminology, style, formatting, and references',
     },
     {
-      name: 'Purpose Alignment',
+      name: `Purpose Alignment (${config.readability.dimension.purposeAlignment}%)`,
       key: 'purposeAlignment',
-      score: formatNumber(purposeAlignmentList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      // score: formatNumber(purposeAlignmentList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      score: calculateScore(purposeAlignmentList),
       target: 80,
       unit: '',
       description: 'Relevance to user-selected purposes',
     },
     {
-      name: 'Audience Alignment',
+      name: `Audience Alignment (${config.readability.dimension.audienceAlignment}%)`,
       key: 'audienceAlignment',
-      score: formatNumber(audienceAlignmentList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      // score: formatNumber(audienceAlignmentList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      score: calculateScore(audienceAlignmentList),
       target: 80,
       unit: '',
       description: 'Tone, assumptions, and artifacts for target persona(s)',
     },
     {
-      name: 'Knowledge Level Alignment',
+      name: `Knowledge Level Alignment (${config.readability.dimension.knowledgeLevelAlignment}%)`,
       key: 'knowledgeLevelAlignment',
-      score: formatNumber(
-        knowledgeLevelAlignmentList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline),
-      ),
+      // score: formatNumber(
+      //   knowledgeLevelAlignmentList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline),
+      // ),
+      score: calculateScore(knowledgeLevelAlignmentList),
       target: 80,
       unit: '',
       description: 'Depth versus reader expertise',
@@ -281,9 +320,7 @@ function getDimonsionDetails(details = [], dimensions = []) {
 
 export function getStructureDetails(report) {
   const details = getDetails(report);
-  const list = details.filter((x) =>
-    ['navigability', 'purposeCoverage', 'audienceCoverage', 'depthCoverage'].includes(x.dimension),
-  );
+  const list = details.filter((x) => ['purposeCoverage', 'audienceCoverage', 'depthCoverage'].includes(x.dimension));
 
   list.sort((a, b) => {
     return levelSortMap[b.level] - levelSortMap[a.level];
@@ -298,40 +335,44 @@ export function getStructureIssues(report) {
 
 export function getStructureMetrics(report) {
   const details = getDetails(report);
-  const navigabilityList = getDimonsionDetails(details, ['navigability']);
+  // const navigabilityList = getDimonsionDetails(details, ['navigability']);
   const purposeCoverageList = getDimonsionDetails(details, ['purposeCoverage']);
   const audienceCoverageList = getDimonsionDetails(details, ['audienceCoverage']);
   const depthCoverageList = getDimonsionDetails(details, ['depthCoverage']);
 
   return [
+    // {
+    //   name: 'Navigability',
+    //   key: 'navigability',
+    //   // score: formatNumber(navigabilityList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+    //   score: calculateScore(navigabilityList),
+    //   target: 80,
+    //   unit: '',
+    //   description: 'Link accuracy, anchor availability, and cross-reference integrity',
+    // },
     {
-      name: 'Navigability',
-      key: 'navigability',
-      score: formatNumber(navigabilityList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
-      target: 80,
-      unit: '',
-      description: 'Link accuracy, anchor availability, and cross-reference integrity',
-    },
-    {
-      name: 'Purpose Coverage',
+      name: `Purpose Coverage (${config.structure.dimension.purposeCoverage}%)`,
       key: 'purposeCoverage',
-      score: formatNumber(purposeCoverageList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      // score: formatNumber(purposeCoverageList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      score: calculateScore(purposeCoverageList),
       target: 80,
       unit: '',
       description: 'Evaluate every selected purpose, paying special attention to declared priorities',
     },
     {
-      name: 'Audience Coverage',
+      name: `Audience Coverage (${config.structure.dimension.audienceCoverage}%)`,
       key: 'audienceCoverage',
-      score: formatNumber(audienceCoverageList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      // score: formatNumber(audienceCoverageList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      score: calculateScore(audienceCoverageList),
       target: 80,
       unit: '',
       description: 'Review each audience group defined in the repo configuration or user request',
     },
     {
-      name: 'Depth Coverage',
+      name: `Depth Coverage (${config.structure.dimension.depthCoverage}%)`,
       key: 'depthCoverage',
-      score: formatNumber(depthCoverageList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      // score: formatNumber(depthCoverageList.reduce((acc, cur) => acc + levelScoreMap[cur.level] * scale, baseline)),
+      score: calculateScore(depthCoverageList),
       target: 80,
       unit: '',
       description: 'Check both depth alignment and structural hygiene',

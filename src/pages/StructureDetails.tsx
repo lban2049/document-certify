@@ -173,7 +173,7 @@ export default function StructureDetails({ reportData: reportRawData }: { report
     excellent: 'Excellent',
   };
   const dimensionLabels = {
-    navigability: 'Navigability',
+    // navigability: 'Navigability',
     purposeCoverage: 'Purpose Coverage',
     audienceCoverage: 'Audience Coverage',
     depthCoverage: 'Depth Coverage',
@@ -199,7 +199,7 @@ export default function StructureDetails({ reportData: reportRawData }: { report
         </div>
 
         {/* Metrics Overview */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {structureData.metrics.map((metric) => {
             // const Icon = metric.icon;
             // const completedCount = metric.present || metric.working || metric.reachable || 0;
@@ -330,7 +330,7 @@ export default function StructureDetails({ reportData: reportRawData }: { report
           </CardHeader>
           <CardContent>
             <div className="space-y-4">
-              {structureData.issues.slice(0, expand ? -1 : 5).map((issue, index) => {
+              {structureData.issues.slice(0, expand ? undefined : 5).map((issue, index) => {
                 const config = getSeverityConfig(issue.severity);
                 const Icon = config.icon;
 
@@ -373,7 +373,6 @@ export default function StructureDetails({ reportData: reportRawData }: { report
                 </div>
               ) : null}
             </div>
-
             {/* <div className="mt-6 pt-4 border-t border-border">
               <Button asChild>
                 <Link to="/recommendations">

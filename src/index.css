@@ -201,9 +201,12 @@ All colors MUST be HSL.
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
-  .hover-lift:hover {
+  .hover-lift:hover, .hover-lift.active {
     transform: translateY(-4px);
     box-shadow: var(--shadow-float);
+  }
+  .hover-lift.active .group-hover\:opacity-5{
+    opacity: 0.05;
   }
 }
 

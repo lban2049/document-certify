@@ -32,6 +32,7 @@ import {
 
 export default function ReadabilityDetails({ reportData: reportRawData }: { reportData: object }) {
   const [expand, setExpand] = useState(false);
+  const [choosedMetric, setChosenMetric] = useState<string | null>(null);
 
   const issues = getReadabilityIssues(reportRawData);
   const accuracy = getAccuracy(reportRawData);
@@ -129,12 +130,14 @@ export default function ReadabilityDetails({ reportData: reportRawData }: { repo
     readability: 'Readability',
     coherence: 'Coherence',
     contentQuality: 'Content Quality',
-    translationQuality: 'Translation Quality',
+    // translationQuality: 'Translation Quality',
     consistency: 'Consistency',
     purposeAlignment: 'Purpose Alignment',
     audienceAlignment: 'Audience Alignment',
     knowledgeLevelAlignment: 'Knowledge Level Alignment',
   };
+
+  const issueList = readabilityData.issues.filter((issue) => (choosedMetric ? issue.type === choosedMetric : true));
 
   return (
     <Layout score={calculateWeightedScore}>
@@ -174,6 +177,17 @@ export default function ReadabilityDetails({ reportData: reportRawData }: { repo
                 // icon={<Icon className="h-4 w-4" />}
                 // showProgress={metric.unit === '%'}
                 showProgress={false}
+                onClick={(e) => {
+                  // HACK: 连续点击三次才触发
+                  if (e.detail === 5) {
+                    if (choosedMetric === metric.key) {
+                      setChosenMetric(null);
+                    } else {
+                      setChosenMetric(metric.key);
+                    }
+                  }
+                }}
+                className={choosedMetric === metric.key ? 'active' : ''}
               />
             );
           })}
@@ -253,13 +267,13 @@ export default function ReadabilityDetails({ reportData: reportRawData }: { repo
               <span className="flex items-center space-x-2">
                 <AlertTriangle className="h-5 w-5 text-warning" />
                 <span>Readability Issues</span>
-                <Badge variant="outline">{readabilityData.issues.length} items</Badge>
+                <Badge variant="outline">{issueList.length} items</Badge>
               </span>
             </CardTitle>
           </CardHeader>
           <CardContent>
             <div className="space-y-4">
-              {readabilityData.issues.slice(0, expand ? -1 : 5).map((issue, index) => {
+              {issueList.slice(0, expand || choosedMetric ? undefined : 5).map((issue, index) => {
                 const config = getSeverityConfig(issue.severity);
                 const Icon = config.icon;
 
@@ -299,7 +313,7 @@ export default function ReadabilityDetails({ reportData: reportRawData }: { repo
                   </div>
                 );
               })}
-              {readabilityData.issues.length > 5 ? (
+              {readabilityData.issues.length > 5 && !choosedMetric ? (
                 <div className="flex justify-center !-mb-2">
                   {expand ? (
                     <div className="hover:scale-75 cursor-pointer transition-all" onClick={() => setExpand(!expand)}>
